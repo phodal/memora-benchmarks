@@ -4,6 +4,19 @@ This file records the current interpretation of the checked-in benchmark
 artifacts. It separates reproducible offline measurements from claims about a
 real coding agent.
 
+## Current small Memora PR
+
+PR [#288](https://github.com/phodal/memora/pull/288) keeps the technical-reason
+intent fix and its regression test in the Memora repository. The benchmark
+fixtures and replay outputs remain in this repository. Rust, Windows and macOS
+CI passed for the PR.
+
+The clean five-repository replay for that change is recorded in
+`project_context/navigation-intent-filter.tsv`. It improves the frozen result
+from 7/15 to 8/15 full-source Top-3 cases and from 9/15 to 10/15 location Top-3
+cases. This is a focused improvement and does not satisfy the 90% navigation
+gate by itself.
+
 ## Memora PR replay
 
 The clean replay below uses the Memora PR branch at commit `0c6d5dca` and the
