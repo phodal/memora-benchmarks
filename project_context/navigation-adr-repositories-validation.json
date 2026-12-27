@@ -1,0 +1,62 @@
+[
+  {
+    "name": "log4brains",
+    "upstream": "thomvaill/log4brains",
+    "language": "TypeScript",
+    "head": "17e32021a8c5130386f17e921d4efa6da7709a66",
+    "tree": "a110d8a456041c144bd5dea13488904f2c4a7840",
+    "cases": [
+      {
+        "id": "log4brains-build-search",
+        "family": "implementation",
+        "query": "Locate the implementation that creates a Lunr search index from ADR records and boosts title matches.",
+        "path": "packages/web/nextjs/src/lib-shared/search/Search.ts",
+        "anchor": "static createFromAdrs(adrs: AdrDto[]): Search {"
+      },
+      {
+        "id": "log4brains-load-search",
+        "family": "call-site",
+        "query": "Where does the search instance factory hand a downloaded serialized index to Search.createFromSerializedIndex?",
+        "path": "packages/web/nextjs/src/lib/search/instance.ts",
+        "anchor": "return Search.createFromSerializedIndex(index);"
+      },
+      {
+        "id": "log4brains-slug-test",
+        "family": "test mapping",
+        "query": "Find the test that verifies punctuation and accents are normalized when deriving an ADR slug from a title.",
+        "path": "packages/core/src/adr/domain/AdrSlug.test.ts",
+        "anchor": "it(\"creates from title with complex title\", () => {"
+      }
+    ]
+  },
+  {
+    "name": "all-chat",
+    "upstream": "caesarakalaeii/all-chat",
+    "language": "Go",
+    "head": "0e464add6e22558224315163503ee84c31faa237",
+    "tree": "adf52cf730107aed639ed88c618d359b11301d22",
+    "cases": [
+      {
+        "id": "all-chat-ring-publish",
+        "family": "implementation",
+        "query": "Locate the ring buffer publisher method that attempts an immediate publish and then buffers the payload on failure.",
+        "path": "shared/listener/ring_buffer.go",
+        "anchor": "func (rb *RingBufferPublisher) Publish("
+      },
+      {
+        "id": "all-chat-ring-requeue",
+        "family": "call-site",
+        "query": "Where in drainOneTick is a message put back at the front after the retry fails?",
+        "path": "shared/listener/ring_buffer.go",
+        "anchor": "rb.requeue(item)"
+      },
+      {
+        "id": "all-chat-ring-capacity-test",
+        "family": "test mapping",
+        "query": "Find the test that verifies a full publish retry buffer stays at capacity and counts the dropped message.",
+        "path": "shared/listener/ring_buffer_test.go",
+        "anchor": "func TestRingBufferCapacityOverflow("
+      }
+    ]
+  }
+]

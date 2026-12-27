@@ -1,0 +1,104 @@
+[
+  {
+    "name": "prts-mcp",
+    "upstream": "3aKHP/prts-mcp",
+    "language": "Rust",
+    "head": "93f0d56a9d4c7a2906cc9ffaa3bfd54507baf534",
+    "tree": "953ba52a762d8337e33a7ba0b5e9b3e6ca4e9d64",
+    "cases": [
+      {
+        "id": "prts-redirect-fallback",
+        "query": "已有重定向元数据时是否再查一次？查不到时保留原标题还是把整条结果当作失败？",
+        "current": [
+          "docs/dev/adr/ADR-0009-search-quality-redirect-filtering.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "prts-source-namespace",
+        "query": "配置自定义 GitHub 数据源之后，默认的本地缓存目录怎么隔离？程序会自动接管现有的非空目录吗？",
+        "current": [
+          "docs/dev/adr/ADR-0017-custom-github-data-source.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "prts-bootstrap-release",
+        "query": "第一次发布 Cargo 源码包如何给 crates.io 建立受信任发布？首次发行怎么验证上传的归档？",
+        "current": [
+          "docs/dev/adr/ADR-0019-cargo-source-distribution.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "prts-archive-bundle",
+        "query": "默认的离线备用数据应保留 ZIP 还是解压保存？运行时是否每次都重扫中央目录？",
+        "current": [
+          "docs/dev/adr/ADR-0028-bundled-archive-data-storage.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "prts-deferred-object-storage",
+        "query": "默认的自建对象存储分发源现在是否已启用？Cloudflare R2 和腾讯 COS 是否是当前部署决定？",
+        "current": [],
+        "inactive": [
+          "docs/dev/adr/ADR-0016-self-hosted-object-storage-data-source.md"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "open-bank-oss",
+    "upstream": "JiRaska/open-bank-oss",
+    "language": "Java",
+    "head": "cd924b3b0374c493eabc92859cf2296932077f25",
+    "tree": "c340df2faeee87baa273e3bcc775b1ba18ca38c1",
+    "cases": [
+      {
+        "id": "bank-runner-default",
+        "query": "Does the current CI runner decision call for persistent workers or per-job ephemeral workers? What capacity is kept when idle?",
+        "current": [
+          "docs/adr/0053-ephemeral-scale-to-zero-arc-runners.md"
+        ],
+        "inactive": [
+          "docs/adr/0082-ci-runner-governance.md"
+        ]
+      },
+      {
+        "id": "bank-license-replacement",
+        "query": "Under what license is the platform currently released following the relicensing decision? Is the DCO still used?",
+        "current": [
+          "docs/adr/0123-relicense-to-apache-2.0.md"
+        ],
+        "inactive": [
+          "docs/adr/0012-mpl-license-and-dco.md"
+        ]
+      },
+      {
+        "id": "bank-accepted-ledger-close",
+        "query": "When an accounting day is already open, should another request to open that business date silently succeed, create a row, or report conflict?",
+        "current": [
+          "docs/adr/0294-ledger-close-cycle-posts-natural-key-idempotency.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "bank-deprecated-agent-pr-review",
+        "query": "Is the rule that an independent AI reviewer approves routine non-sensitive PRs still a current project decision?",
+        "current": [],
+        "inactive": [
+          "docs/adr/0154-agent-pr-approval-policy.md"
+        ]
+      },
+      {
+        "id": "bank-proposed-credit-platform",
+        "query": "Has the architecture approved adopting a credit decisioning engine on the ML decisioning platform, or is that approach only proposed?",
+        "current": [],
+        "inactive": [
+          "docs/adr/0142-credit-decisioning-engine.md"
+        ]
+      }
+    ]
+  }
+]

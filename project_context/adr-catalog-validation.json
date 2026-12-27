@@ -1,0 +1,98 @@
+[
+  {
+    "name": "openpickleball",
+    "upstream": "OpenPickleball/backend",
+    "language": "Python",
+    "head": "ba958c4934f13cae5308e258855603eb9e5f1a4d",
+    "tree": "2b196a3867e6fa03386f55c6202baee485456d2c",
+    "cases": [
+      {
+        "id": "openpb-rating-reliability-cap",
+        "query": "Can a player still reach an established rating using only confirmed self-reported games after the launch exception ended?",
+        "current": ["docs/adr/0161-adopt-engine-1-1-0.md"],
+        "inactive": ["docs/adr/0099-self-reported-matches-count-toward-reliability-at-launch.md"]
+      },
+      {
+        "id": "openpb-embeddable-rating-card",
+        "query": "Where may a third-party app display a player's embeddable rating card and what relationship must the player have with the app?",
+        "current": ["docs/adr/0149-rating-card-only-on-linked-apps.md"],
+        "inactive": ["docs/adr/0140-public-rating-card.md"]
+      },
+      {
+        "id": "openpb-owner-rating-change",
+        "query": "When a replay changed a match's effect on my rating, what record should the match page use to show my newest rating change?",
+        "current": ["docs/adr/0166-explain-a-rating-change-from-the-newest-calculation.md"],
+        "inactive": ["docs/adr/0101-rating-change-on-my-matches.md"]
+      },
+      {
+        "id": "openpb-operations-history",
+        "query": "What history retention did the decision for the staff operations dashboard establish for the detailed samples and daily rollups?",
+        "current": ["docs/adr/0165-what-the-operations-dashboard-measures-keeps-and-shows.md"],
+        "inactive": ["docs/adr/0066-staff-operations-page.md"]
+      },
+      {
+        "id": "openpb-reliability-estimate",
+        "query": "When the engine estimates how many additional matches a player needs to build reliability, when is that estimate saved and should the rankings include it?",
+        "current": ["docs/adr/0163-reliability-path-with-every-rating.md"],
+        "inactive": []
+      },
+      {
+        "id": "openpb-proposed-api-reference",
+        "query": "Which accepted decision makes the public Swagger Try It Out feature for write operations available only outside production?",
+        "current": [],
+        "inactive": ["docs/adr/0129-api-reference-page.md"]
+      }
+    ]
+  },
+  {
+    "name": "objectstack",
+    "upstream": "objectstack-ai/objectstack",
+    "language": "TypeScript",
+    "head": "280bc21ab5f71e361869ea76badad20dfe6cbb14",
+    "tree": "c4e2bc6faa418b6e621e8fcce58135a3da0ade9f",
+    "cases": [
+      {
+        "id": "objectstack-schema-aliases",
+        "query": "Which public type alias names the shape a schema author writes and which names the fully parsed result after defaults and transforms?",
+        "current": ["docs/adr/0122-schema-type-alias-naming-convention.md"],
+        "inactive": []
+      },
+      {
+        "id": "objectstack-recycle-bin-entry",
+        "query": "When a deletion cascades into detail records, does the recycle bin save each row independently or make one restorable snapshot per operation?",
+        "current": ["docs/adr/0148-recycle-bin-separate-store-restore-under-original-ids-retention-in-days.md"],
+        "inactive": []
+      },
+      {
+        "id": "objectstack-composed-cache",
+        "query": "May the server cache a compiled metadata answer when one of its participating sources has no revision counter but a time limit is configured?",
+        "current": ["docs/adr/0156-compiled-metadata-answer-cache-every-source-counts-its-own-changes.md"],
+        "inactive": []
+      },
+      {
+        "id": "objectstack-workday-exceptions",
+        "query": "Where should an administrator record a public holiday or a make-up working day for one organization's working calendar?",
+        "current": ["docs/adr/0157-working-calendars-are-org-editable-runtime-data-resolved-by-code-or-refused.md"],
+        "inactive": []
+      },
+      {
+        "id": "objectstack-hand-lock-writes",
+        "query": "When an editable field is locked for manual editing, are ordinary API updates still allowed and checked by server-side validation?",
+        "current": ["docs/adr/0163-field-write-locks-two-tiers-two-forms-two-levels-ui-prefix-admission.md"],
+        "inactive": []
+      },
+      {
+        "id": "objectstack-withdrawn-metadata-service",
+        "query": "Is the original numbered Metadata Service Architecture decision still in force, and can code use that decision number as its authority?",
+        "current": [],
+        "inactive": ["docs/adr/0001-withdrawn-metadata-service-architecture.md"]
+      },
+      {
+        "id": "objectstack-proposed-page-frame",
+        "query": "Has the project approved one centered app page content column and URL-backed app tab state as an architecture decision?",
+        "current": [],
+        "inactive": ["docs/adr/0167-page-frame-posture-content-column-title-tabs-tone.md"]
+      }
+    ]
+  }
+]

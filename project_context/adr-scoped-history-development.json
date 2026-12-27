@@ -1,0 +1,55 @@
+[
+  {
+    "name": "agents",
+    "upstream": "aguil/agents",
+    "language": "TypeScript",
+    "head": "19884d49b5304dcdc445f268f6a64e5f11f5ceb1",
+    "tree": "ff3a2932f3cb3f22282fe1b62fae1c41467c5b2d",
+    "cases": [
+      {
+        "id": "agents-automatic-context-opt-in",
+        "query": "What two opt-ins does automatic injection of knowledge notes require?",
+        "current": ["docs/adr/0022-knowledge-read-path.md"],
+        "inactive": [],
+        "clause": ["docs/adr/0022-knowledge-read-path.md", 118],
+        "quote_lines": [118, 125],
+        "status_line": [3, 11],
+        "invalidated_clause": ["docs/adr/0022-knowledge-read-path.md", 108],
+        "invalidated_marker": "An absent or empty store yields no artifacts"
+      },
+      {
+        "id": "agents-knowledge-provider-budget",
+        "query": "Where is the knowledge read provider budget declared, and what are the parameters for the note count and byte bounds?",
+        "current": ["docs/adr/0022-knowledge-read-path.md"],
+        "inactive": ["docs/adr/0017-knowledge-governance.md"],
+        "clause": ["docs/adr/0022-knowledge-read-path.md", 126],
+        "quote_lines": [126, 141],
+        "status_line": [3, 11],
+        "invalidated_clause": ["docs/adr/0022-knowledge-read-path.md", 108],
+        "invalidated_marker": "An absent or empty store yields no artifacts"
+      },
+      {
+        "id": "agents-knowledge-admission-order",
+        "query": "What determines the order when potentially eligible knowledge notes compete for the admission budget?",
+        "current": ["docs/adr/0022-knowledge-read-path.md"],
+        "inactive": [],
+        "clause": ["docs/adr/0022-knowledge-read-path.md", 142],
+        "quote_lines": [142, 157],
+        "status_line": [3, 11],
+        "invalidated_clause": ["docs/adr/0022-knowledge-read-path.md", 108],
+        "invalidated_marker": "An absent or empty store yields no artifacts"
+      },
+      {
+        "id": "agents-knowledge-empty-result",
+        "query": "What does a knowledge provider now add to the collected bundle if it admits no notes?",
+        "current": ["docs/adr/0027-knowledge-provider-reports-nothing-admitted.md"],
+        "inactive": [],
+        "clause": ["docs/adr/0027-knowledge-provider-reports-nothing-admitted.md", 90],
+        "quote_lines": [90, 98],
+        "status_line": 3,
+        "invalidated_clause": ["docs/adr/0022-knowledge-read-path.md", 108],
+        "invalidated_marker": "An absent or empty store yields no artifacts"
+      }
+    ]
+  }
+]

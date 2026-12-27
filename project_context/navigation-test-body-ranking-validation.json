@@ -1,0 +1,94 @@
+[
+  {
+    "name": "click",
+    "upstream": "pallets/click",
+    "language": "Python",
+    "head": "874ca2bc1c30d93a4ac6e36a15ed685eafe89097",
+    "tree": "2a2e0a47bf878494db3dd5436114080dd2812dcc",
+    "cases": [
+      {
+        "id": "click-temporary-directories",
+        "family": "test mapping",
+        "query": "Find the test verifying that the CLI test runner leaves its temporary working directory behind when the caller supplies the location.",
+        "path": "tests/test_testing.py",
+        "anchor": "def test_isolated_runner_custom_tempdir("
+      },
+      {
+        "id": "click-return-value",
+        "family": "test mapping",
+        "query": "Find the test that checks a successful command's own return value is available from the runner when standalone mode is turned off.",
+        "path": "tests/test_testing.py",
+        "anchor": "def test_command_standalone_mode_returns_value("
+      }
+    ]
+  },
+  {
+    "name": "chi",
+    "upstream": "go-chi/chi",
+    "language": "Go",
+    "head": "67be7d9cafdaeb4e04e887ff78d09e030ee43b00",
+    "tree": "e8bc801c9d1f13ac224a3ac614b35e5c76634a01",
+    "cases": [
+      {
+        "id": "chi-at-capacity",
+        "family": "test mapping",
+        "query": "Find the test verifying that extra requests receive HTTP 429 while both the concurrency limit and waiting queue are occupied.",
+        "path": "middleware/throttle_test.go",
+        "anchor": "func TestThrottleMaximum("
+      },
+      {
+        "id": "chi-queued-clients-succeed",
+        "family": "test mapping",
+        "query": "Find the test for a concurrency limit and a waiting queue where all forty clients still get a successful response.",
+        "path": "middleware/throttle_test.go",
+        "anchor": "func TestThrottleBacklog("
+      }
+    ]
+  },
+  {
+    "name": "kleur",
+    "upstream": "lukeed/kleur",
+    "language": "JavaScript",
+    "head": "fa3454483899ddab550d08c18c028e6db1aab0e5",
+    "tree": "e6f0aea9a6bd7438168bef520cbce2560df376d3",
+    "cases": [
+      {
+        "id": "kleur-missing-input",
+        "family": "test mapping",
+        "query": "Find the test confirming that the red color formatter preserves both null and undefined arguments.",
+        "path": "test/colors.js",
+        "anchor": "test('nullish',"
+      },
+      {
+        "id": "kleur-boolean-input",
+        "family": "test mapping",
+        "query": "Find the test checking that the red color formatter converts both truth values to colored strings.",
+        "path": "test/colors.js",
+        "anchor": "test('boolean',"
+      }
+    ]
+  },
+  {
+    "name": "log",
+    "upstream": "rust-lang/log",
+    "language": "Rust",
+    "head": "d5ba2cfee9b3b4ca1fcad911b7f59dc79eeee022",
+    "tree": "ff28f7dd51733490e0b4cab092d4fbb23ee3233c",
+    "cases": [
+      {
+        "id": "log-option-names-shadowed",
+        "family": "test mapping",
+        "query": "Find the test that formats values named Some and None from a user-defined enum so they do not collide with the logging macros' own Option variants.",
+        "path": "tests/macros.rs",
+        "anchor": "fn regression_issue_494()"
+      },
+      {
+        "id": "log-display-modifiers",
+        "family": "test mapping",
+        "query": "Find the test covering both the percent shorthand and the named display modifier for key-value fields in logging macros.",
+        "path": "tests/macros.rs",
+        "anchor": "fn kv_display()"
+      }
+    ]
+  }
+]

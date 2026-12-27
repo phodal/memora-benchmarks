@@ -1,0 +1,126 @@
+[
+  {
+    "name": "log4brains",
+    "upstream": "thomvaill/log4brains",
+    "language": "TypeScript",
+    "head": "17e32021a8c5130386f17e921d4efa6da7709a66",
+    "tree": "a110d8a456041c144bd5dea13488904f2c4a7840",
+    "cases": [
+      {
+        "id": "log4brains-adr-identity",
+        "query": "How are architecture decisions uniquely identified after parallel branches are merged?",
+        "current": [
+          "docs/adr/20201016-use-the-adr-slug-as-its-unique-id.md"
+        ],
+        "inactive": [
+          "docs/adr/20200926-use-the-adr-number-as-its-unique-id.md"
+        ],
+        "clause": [
+          "docs/adr/20201016-use-the-adr-slug-as-its-unique-id.md",
+          14
+        ],
+        "quote_lines": [
+          14,
+          15
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "log4brains-search-engine",
+        "query": "Which search library did the project choose for querying documentation in the static build?",
+        "current": [
+          "docs/adr/20201103-use-lunr-for-search.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/20201103-use-lunr-for-search.md",
+          24
+        ],
+        "quote_lines": [
+          24,
+          24
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "log4brains-release-policy",
+        "query": "Which branching workflow governs releases and how are automated beta releases handled?",
+        "current": [
+          "docs/adr/20241217-switch-back-to-github-flow.md"
+        ],
+        "inactive": [
+          "docs/adr/20240926-transition-to-simplified-git-flow.md"
+        ],
+        "clause": [
+          "docs/adr/20241217-switch-back-to-github-flow.md",
+          29
+        ],
+        "quote_lines": [
+          29,
+          31
+        ],
+        "status_line": 3
+      }
+    ]
+  },
+  {
+    "name": "all-chat",
+    "upstream": "caesarakalaeii/all-chat",
+    "language": "Go",
+    "head": "0e464add6e22558224315163503ee84c31faa237",
+    "tree": "adf52cf730107aed639ed88c618d359b11301d22",
+    "cases": [
+      {
+        "id": "all-chat-publish-retry",
+        "query": "How do listeners handle temporary Redis write failures, and what happens when the retry queue fills?",
+        "current": [
+          "docs/adr/0009-ring-buffer-publisher.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0009-ring-buffer-publisher.md",
+          14
+        ],
+        "quote_lines": [
+          14,
+          14
+        ],
+        "status_line": 4
+      },
+      {
+        "id": "all-chat-reconnect-demand",
+        "query": "When the last overlay disconnects, what keeps upstream capture alive for the reconnect window?",
+        "current": [
+          "docs/adr/0014-demand-linger-symmetric-with-pubsub-linger.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0014-demand-linger-symmetric-with-pubsub-linger.md",
+          18
+        ],
+        "quote_lines": [
+          18,
+          18
+        ],
+        "status_line": 4
+      },
+      {
+        "id": "all-chat-frontend-framework",
+        "query": "What language, frontend framework and routing model were adopted for the public overlay and admin dashboard?",
+        "current": [
+          "docs/adr/0005-react-nextjs-frontend.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0005-react-nextjs-frontend.md",
+          14
+        ],
+        "quote_lines": [
+          14,
+          14
+        ],
+        "status_line": 4
+      }
+    ]
+  }
+]

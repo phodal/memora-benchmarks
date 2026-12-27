@@ -1,0 +1,41 @@
+[
+  {
+    "name": "keyturn",
+    "upstream": "optiflowic/keyturn",
+    "language": "Python",
+    "head": "65c7735d19d77c4b98808f903c9288a1c245eb12",
+    "tree": "c1fafb95842ff1510c8ce268f19845c65674ea86",
+    "cases": [
+      {
+        "id": "keyturn-spec-review-cards",
+        "query": "Can the requirements role also update decision cards in the same commit as its specification, and under what rule?",
+        "current": [
+          "docs/adr/0066-requirements-ask-about-the-look-once.md"
+        ],
+        "inactive": [
+          "docs/adr/0032-gate-base-is-where-the-task-branch-left.md"
+        ]
+      },
+      {
+        "id": "keyturn-mvp-stage-order",
+        "query": "After the minimum viable product, what work stages come before the remaining numbered phases, and in which order?",
+        "current": [
+          "docs/adr/0096-three-stages-between-the-mvp-and-the-numbered-phases.md"
+        ],
+        "inactive": [
+          "docs/adr/0025-mvp-first.md"
+        ]
+      },
+      {
+        "id": "keyturn-role-commit-provenance",
+        "query": "Where does the delivery workflow now derive role commit provenance when deciding which commit each role authored?",
+        "current": [
+          "docs/adr/0078-commit-roles-from-the-repository-and-checked-before-the-push.md"
+        ],
+        "inactive": [
+          "docs/adr/0029-role-commits-passed-as-arguments.md"
+        ]
+      }
+    ]
+  }
+]

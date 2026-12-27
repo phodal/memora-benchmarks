@@ -1,0 +1,89 @@
+[
+  {
+    "name": "myriarch",
+    "upstream": "myriarch/myriarch",
+    "language": "Go",
+    "head": "343e93e27503578a9251cfe946efdea1877af4e3",
+    "tree": "5633a479063a9464d54956951310f3a6d9c48cf2",
+    "cases": [
+      {
+        "id": "myriarch-registry-name",
+        "query": "Which name should this project register its MCP server under now that project ownership has changed?",
+        "current": [
+          "docs/adr/0029-host-under-the-myriarch-organization.md"
+        ],
+        "inactive": [
+          "docs/adr/0027-mcp-principles.md"
+        ]
+      },
+      {
+        "id": "myriarch-mermaid-elk",
+        "query": "Is the ELK layout code from the Mermaid dependency shipped in the project's website build?",
+        "current": [
+          "docs/adr/0051-the-website-does-not-ship-the-elk-layout-of-mermaid.md"
+        ],
+        "inactive": [
+          "docs/adr/0038-dependency-license-policy.md"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "openfoundry",
+    "upstream": "CapTrix/openfoundry",
+    "language": "Rust",
+    "head": "090e3f19b6b90fb77c23d779a318957c937067b2",
+    "tree": "8a95ac02a175e3822d3cb6b5aab46a87ed94df69",
+    "cases": [
+      {
+        "id": "openfoundry-bi-edge",
+        "query": "What is the chosen query gateway for BI clients, and what happened to the separate Trino edge?",
+        "current": [
+          "docs/architecture/adr/ADR-0014-retire-trino-flight-sql-only.md"
+        ],
+        "inactive": [
+          "docs/architecture/adr/ADR-0009-internal-query-fabric-datafusion-flightsql.md"
+        ]
+      },
+      {
+        "id": "openfoundry-workflow-substrate",
+        "query": "What replaced the Temporal-on-Cassandra scheduler for pipelines and business workflows?",
+        "current": [
+          "docs/architecture/adr/ADR-0037-foundry-pattern-orchestration.md"
+        ],
+        "inactive": [
+          "docs/architecture/adr/ADR-0021-temporal-on-cassandra-go-workers.md"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "agents",
+    "upstream": "aguil/agents",
+    "language": "TypeScript",
+    "head": "19884d49b5304dcdc445f268f6a64e5f11f5ceb1",
+    "tree": "ff3a2932f3cb3f22282fe1b62fae1c41467c5b2d",
+    "cases": [
+      {
+        "id": "agents-gate-status",
+        "query": "Does an execution-configured harness with no gate infer run status from findings or ignore them?",
+        "current": [
+          "docs/adr/0021-gate-owned-run-status.md"
+        ],
+        "inactive": [
+          "docs/adr/0007-harness-governance-phase-2.md"
+        ]
+      },
+      {
+        "id": "agents-strict-conformance",
+        "query": "If the plan-conformance role returns no verdict for a scheduled acceptance row, how does strict mode change the run outcome?",
+        "current": [
+          "docs/adr/0029-strict-counts-unreported-conformance-rows.md"
+        ],
+        "inactive": [
+          "docs/adr/0025-plan-conformance-role.md"
+        ]
+      }
+    ]
+  }
+]

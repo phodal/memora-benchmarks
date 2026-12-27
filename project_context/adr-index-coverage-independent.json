@@ -1,0 +1,92 @@
+[
+  {
+    "name": "hydraflow",
+    "upstream": "T-Rav/hydraflow",
+    "language": "Python",
+    "head": "f8e9f15722e0728edbd0d98dbd7045e453d9075a",
+    "tree": "665bb7a9ed39003ca6750fbbcd778188d0991671",
+    "cases": [
+      {
+        "id": "hydraflow-issue-isolation",
+        "query": "How should the worker create a separate checkout for an issue without linking its repository metadata to the primary checkout?",
+        "current": ["docs/adr/0112-per-issue-isolation-via-local-git-clone.md"],
+        "inactive": ["docs/adr/0003-git-worktrees-for-isolation.md"]
+      },
+      {
+        "id": "hydraflow-product-track",
+        "query": "What phase should receive a triaged issue after the dedicated product discovery and shaping track was removed?",
+        "current": ["docs/adr/0107-collapse-discover-shape-into-plan.md"],
+        "inactive": ["docs/adr/0031-product-track-architecture.md"]
+      },
+      {
+        "id": "hydraflow-citation-check",
+        "query": "What evidence should make CI fail for drift between architectural decisions and code after retiring the activity-driven caretaker?",
+        "current": ["docs/adr/0136-adr-drift-enforcement-deterministic-citation-gate.md"],
+        "inactive": ["docs/adr/0056-adr-touchpoint-gate-to-caretaker-loop.md"]
+      },
+      {
+        "id": "hydraflow-model-selection",
+        "query": "How can two repositories run under different model providers and CLI harnesses within the same factory?",
+        "current": ["docs/adr/0134-per-repo-model-harness-selection.md"],
+        "inactive": []
+      },
+      {
+        "id": "hydraflow-policy-edit",
+        "query": "What happens if two operators try to save routing policies against the same previously observed revision?",
+        "current": ["docs/adr/0140-revision-safe-policy-workspace-and-operator-write-boundary.md"],
+        "inactive": []
+      },
+      {
+        "id": "hydraflow-unapproved-charter",
+        "query": "Does the project currently require repositories to declare workflow actors and triggers in their charter?",
+        "current": [],
+        "inactive": ["docs/adr/0145-charter-declared-loops.md"]
+      }
+    ]
+  },
+  {
+    "name": "assaytrum",
+    "upstream": "photom/assaytrum",
+    "language": "Rust and TypeScript",
+    "head": "31791c1cb60c6be3029e98cb347778ab92a9c98d",
+    "tree": "ae70b056ce8270fa467fb009c3717fb76bed1a4b",
+    "cases": [
+      {
+        "id": "assaytrum-core-io",
+        "query": "Which layer drives external operations and supplies their results when the library core needs them?",
+        "current": ["docs/adr/0001-the-core-does-no-io-and-the-caller-drives-it.md"],
+        "inactive": []
+      },
+      {
+        "id": "assaytrum-trace-english",
+        "query": "Who owns the tables used to render trace codes in English and where should the renderer live?",
+        "current": ["docs/adr/0112-each-context-owns-its-trace-codes-and-a-table-of-their-english-texts-and-the-english-renderer-sits-in-the-application-layer.md"],
+        "inactive": ["docs/adr/0061-each-context-owns-its-trace-codes-and-the-english-renderer-sits-in-the-application-layer.md"]
+      },
+      {
+        "id": "assaytrum-demo-workspace",
+        "query": "Should the web demo live beside the library or in a separate repository, and which frontend stack was picked?",
+        "current": ["docs/adr/0127-the-demo-lives-in-the-library-workspace-and-uses-typescript-preact-and-vite.md"],
+        "inactive": []
+      },
+      {
+        "id": "assaytrum-trace-wire",
+        "query": "How are streamable trace events encoded, and how is their format documented after splitting the references?",
+        "current": ["docs/adr/0142-trace-events-are-i-json-texts-in-a-json-text-sequence-and-two-reference-pages-describe-them.md"],
+        "inactive": ["docs/adr/0033-trace-events-are-i-json-texts-in-a-json-text-sequence.md"]
+      },
+      {
+        "id": "assaytrum-module-layers",
+        "query": "How does CI enforce which dependencies each bounded context can use across the library layers?",
+        "current": ["docs/adr/0143-the-modules-of-the-assaytrum-crate-are-bounded-contexts-in-five-layers-and-ci-checks-what-each-one-uses.md"],
+        "inactive": ["docs/adr/0059-the-modules-of-the-assaytrum-crate-are-bounded-contexts-in-five-layers.md"]
+      },
+      {
+        "id": "assaytrum-release-notes",
+        "query": "Where do release notes come from in the maintainer-triggered workflow, and which publishing step still happens manually?",
+        "current": ["docs/adr/0146-the-maintainer-starts-a-workflow-that-creates-the-tag-and-the-github-release-with-the-notes-of-the-pull-request-and-uploads-the-package-by-hand.md"],
+        "inactive": ["docs/adr/0145-the-maintainer-starts-a-workflow-that-creates-the-tag-and-the-github-release-and-uploads-the-package-from-the-tag-by-hand.md"]
+      }
+    ]
+  }
+]

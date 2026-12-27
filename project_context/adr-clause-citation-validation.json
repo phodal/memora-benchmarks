@@ -1,0 +1,245 @@
+[
+  {
+    "name": "mozilla-addons",
+    "upstream": "mozilla/addons",
+    "language": "Documentation",
+    "head": "01da915bb1a577c2256a9ec757ab5b16c4b32a6d",
+    "tree": "b9484ba14e1e16f4bf7058ee7209592d0f8b1d0b",
+    "cases": [
+      {
+        "id": "addons-default-branch",
+        "query": "Which default Git branch should a newly created add-ons repository use?",
+        "current": [
+          "docs/adr/0003-name-the-default-branch-main.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0003-name-the-default-branch-main.md",
+          "status_line": 2,
+          "decision_lines": [
+            38,
+            41
+          ]
+        }
+      },
+      {
+        "id": "addons-ci-platform",
+        "query": "Which CI platform should new repositories start on under the shared add-ons policy?",
+        "current": [
+          "docs/adr/0004-use-github-actions-for-ci.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0004-use-github-actions-for-ci.md",
+          "status_line": 2,
+          "decision_lines": [
+            33,
+            37
+          ]
+        }
+      },
+      {
+        "id": "addons-publish-auth",
+        "query": "How do the add-ons repositories authenticate npm publishing from CI?",
+        "current": [
+          "docs/adr/0005-use-trusted-publishing-for-npm.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0005-use-trusted-publishing-for-npm.md",
+          "status_line": 2,
+          "decision_lines": [
+            32,
+            34
+          ]
+        }
+      },
+      {
+        "id": "addons-localization",
+        "query": "Which message format was chosen for translating the Developer Hub frontend in Pinguino?",
+        "current": [
+          "docs/adr/0006-use-fluent-for-pinguino-l10n.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0006-use-fluent-for-pinguino-l10n.md",
+          "status_line": 2,
+          "decision_lines": [
+            34,
+            34
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "testence",
+    "upstream": "kiselas/testence",
+    "language": "Python",
+    "head": "4648f3b69467e81883a9445e0303308575abca6f",
+    "tree": "26240353b6b2ccc99bb4c1cf00bc163fbdc95de5",
+    "cases": [
+      {
+        "id": "testence-runner-model-use",
+        "query": "May the execution runner send requests to a model while executing a test suite?",
+        "current": [
+          "docs/en/adr/0006-no-llm-in-runner.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0006-no-llm-in-runner.md",
+          "status_line": 3,
+          "decision_lines": [
+            14,
+            14
+          ]
+        }
+      },
+      {
+        "id": "testence-healing-approval",
+        "query": "Can a suggested locator repair be applied directly during execution, or does a reviewer have to accept it first?",
+        "current": [
+          "docs/en/adr/0011-heal-as-proposal.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0011-heal-as-proposal.md",
+          "status_line": 3,
+          "decision_lines": [
+            23,
+            25
+          ]
+        }
+      },
+      {
+        "id": "testence-reporting-authority",
+        "query": "If a generated reporting system differs from the event ledger, which artifact is authoritative?",
+        "current": [
+          "docs/en/adr/0013-reporting-as-export.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0013-reporting-as-export.md",
+          "status_line": 3,
+          "decision_lines": [
+            13,
+            13
+          ]
+        }
+      },
+      {
+        "id": "testence-test-bug-proof",
+        "query": "Can a judge classify a failure as a test bug merely because an edited assertion makes the run pass?",
+        "current": [
+          "docs/en/adr/0014-verdict-taxonomy.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0014-verdict-taxonomy.md",
+          "status_line": 3,
+          "decision_lines": [
+            29,
+            30
+          ]
+        }
+      },
+      {
+        "id": "testence-proposed-representation",
+        "query": "Has the ARIA snapshot format been approved as a final choice while the ablation experiment is still pending?",
+        "current": [],
+        "inactive": [
+          "docs/en/adr/0004-dom-representation.md"
+        ],
+        "answer_evidence": {
+          "path": "docs/en/adr/0004-dom-representation.md",
+          "status_line": 3
+        }
+      }
+    ]
+  },
+  {
+    "name": "tolokaforge",
+    "upstream": "Toloka/tolokaforge",
+    "language": "Python",
+    "head": "42c6c7b1302ad0cb61d59eaa5bc178dc858755ba",
+    "tree": "67e5a85a44a497cd5065854148d59277f815240e",
+    "cases": [
+      {
+        "id": "forge-preset-precedence",
+        "query": "Which wins when both the CLI and the saved run configuration specify a model preset overlay?",
+        "current": [
+          "docs/adr/0002-external-model-registry.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0002-external-model-registry.md",
+          "status_line": 3,
+          "decision_lines": [
+            93,
+            95
+          ]
+        }
+      },
+      {
+        "id": "forge-trial-validation",
+        "query": "What does the runner do to validate incoming TrialSpec at the boundary before reconstructing tools?",
+        "current": [
+          "docs/adr/0003-trial-spec-and-trial-result.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0003-trial-spec-and-trial-result.md",
+          "status_line": 3,
+          "decision_lines": [
+            53,
+            53
+          ]
+        }
+      },
+      {
+        "id": "forge-writer-contract",
+        "query": "Is write_trial_bundle kept as a writer implementation detail or promoted to the TrialArtifactWriter Protocol?",
+        "current": [
+          "docs/adr/0004-trial-artifact-writer-seam.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0004-trial-artifact-writer-seam.md",
+          "status_line": 3,
+          "decision_lines": [
+            52,
+            52
+          ]
+        }
+      },
+      {
+        "id": "forge-retrieval-service-optional",
+        "query": "Is the retrieval service URL required in EnvEndpoints when only the basic topology is used?",
+        "current": [
+          "docs/adr/0006-typed-env-endpoints.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/adr/0006-typed-env-endpoints.md",
+          "status_line": 3,
+          "decision_lines": [
+            38,
+            38
+          ]
+        }
+      },
+      {
+        "id": "forge-proposed-image-source",
+        "query": "Has the change to pull published service images by default for wheel consumers already been approved?",
+        "current": [],
+        "inactive": [
+          "docs/adr/0031-pull-vs-build-default-for-service-images.md"
+        ],
+        "answer_evidence": {
+          "path": "docs/adr/0031-pull-vs-build-default-for-service-images.md",
+          "status_line": 3
+        }
+      }
+    ]
+  }
+]

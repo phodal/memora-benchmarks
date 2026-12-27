@@ -1,0 +1,35 @@
+[
+  {
+    "name": "novarocks",
+    "upstream": "NovaRocks/NovaRocks",
+    "language": "Rust",
+    "head": "0086622eedcd61a79c6e3279f490bf36de1e8804",
+    "tree": "a5f53554cd3d829f512b0e6aecba138919c8a2bb",
+    "cases": [
+      {
+        "id": "novarocks-regenerate-docs",
+        "query": "PR 应该重新生成公开参考文档再比较，还是只验证已经提交的页面？CI 会不会改写页面？",
+        "current": ["docs/adr/ADR-0384-rebuild-generated-references-on-pull-requests.md"],
+        "inactive": ["docs/adr/ADR-0188-optional-pr-validation-and-formal-admission.md"]
+      },
+      {
+        "id": "novarocks-default-spark",
+        "query": "默认 SQL 回归需要启动 Spark 容器吗？哪些验证必须放到显式的全量用例里？",
+        "current": ["docs/adr/ADR-0404-keep-the-default-regression-free-of-spark.md"],
+        "inactive": []
+      },
+      {
+        "id": "novarocks-development-catalog-visibility",
+        "query": "开发模式新建目录时，目录在哪一步变得可见，失败后是否会自动重试？",
+        "current": ["docs/adr/ADR-0412-publish-development-catalogs-after-materialization.md"],
+        "inactive": []
+      },
+      {
+        "id": "novarocks-development-runtime-revision",
+        "query": "开发任务复用此前的工作盘时，系统镜像、运行脚本和候选源码分别用什么固定？",
+        "current": ["docs/adr/ADR-0413-pin-development-runtime-scripts-independently-of-system-images.md"],
+        "inactive": []
+      }
+    ]
+  }
+]

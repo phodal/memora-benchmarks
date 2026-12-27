@@ -1,0 +1,21 @@
+[
+  {
+    "name": "openccu-loom",
+    "upstream": "sukramj/openccu-loom",
+    "language": "Go",
+    "head": "51a2a584bf7d089b577627a4c23b78a38934af7d",
+    "tree": "06da0c0a935641c569c67ee7676a1721bfe6324c",
+    "cases": [
+      {
+        "id": "loom-discovery-identifiers",
+        "query": "What does the current local discovery decision specify about advertising which controllers the daemon serves, and how are identifiers formatted?",
+        "current": [
+          "docs/adr/0058-mdns-ccu-serials.md"
+        ],
+        "inactive": [
+          "docs/adr/0021-mdns-self-advertisement.md"
+        ]
+      }
+    ]
+  }
+]

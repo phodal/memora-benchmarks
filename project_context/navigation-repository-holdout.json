@@ -1,0 +1,152 @@
+[
+  {
+    "name": "werkzeug",
+    "upstream": "pallets/werkzeug",
+    "language": "Python",
+    "head": "48d43973bb934b4dd918a071f88c59deea84fdf0",
+    "tree": "20118b75c218fe8085e9aa7e75bf34190ce5691c",
+    "cases": [
+      {
+        "id": "werkzeug-impl",
+        "family": "implementation",
+        "query": "Locate the Range.from_header implementation that rejects malformed HTTP byte-range headers and converts inclusive bounds.",
+        "path": "src/werkzeug/datastructures/range.py",
+        "anchor": "def from_header(cls, value: str | None) -> t.Self | None:"
+      },
+      {
+        "id": "werkzeug-call",
+        "family": "call-site",
+        "query": "Where does send_from_directory delegate to send_file once the resolved path is known to be an existing file?",
+        "path": "src/werkzeug/utils.py",
+        "anchor": "return send_file(path_str, environ, **kwargs)"
+      },
+      {
+        "id": "werkzeug-test",
+        "family": "test mapping",
+        "query": "Find the test that checks a weak entity tag yields a complete response even when the requested If-Range tag text matches.",
+        "path": "tests/test_apply_range.py",
+        "anchor": "def test_if_range_etag("
+      }
+    ]
+  },
+  {
+    "name": "afero",
+    "upstream": "spf13/afero",
+    "language": "Go",
+    "head": "cf0a8f32c7c1f6f46cec975c4af2a30b9246afa2",
+    "tree": "844085144c6f76d40a9072d62dbd9cd208f37840",
+    "cases": [
+      {
+        "id": "afero-impl",
+        "family": "implementation",
+        "query": "Locate the Rename implementation on the base-path filesystem that resolves both original and destination names before delegating.",
+        "path": "basepath.go",
+        "anchor": "func (b *BasePathFs) Rename("
+      },
+      {
+        "id": "afero-call",
+        "family": "call-site",
+        "query": "Where in CopyOnWriteFs.OpenFile does a write-capable open of an existing base file copy it into the writable layer?",
+        "path": "copyOnWriteFs.go",
+        "anchor": "if err = u.copyToLayer(name); err != nil {"
+      },
+      {
+        "id": "afero-test",
+        "family": "test mapping",
+        "query": "Find the test checking that a read-only filesystem wrapper rejects renaming and recursively removing an existing directory.",
+        "path": "readonlyfs_test.go",
+        "anchor": "func TestReadOnlyFsMutations("
+      }
+    ]
+  },
+  {
+    "name": "fastify",
+    "upstream": "fastify/fastify",
+    "language": "JavaScript",
+    "head": "683453c4734ec0e15e11de66d1ce659a232a9776",
+    "tree": "0a005fa7ba8ba2c85e6bcc6000f5556e0f9ceb31",
+    "cases": [
+      {
+        "id": "fastify-impl",
+        "family": "implementation",
+        "query": "Locate the implementation that joins an instance route prefix to a plugin prefix with exactly one slash at their boundary.",
+        "path": "lib/plugin-override.js",
+        "anchor": "function buildRoutePrefix ("
+      },
+      {
+        "id": "fastify-call",
+        "family": "call-site",
+        "query": "Where is buildRoutePrefix called when creating the plugin child instance during encapsulation?",
+        "path": "lib/plugin-override.js",
+        "anchor": "instance[kRoutePrefix] = buildRoutePrefix("
+      },
+      {
+        "id": "fastify-test",
+        "family": "test mapping",
+        "query": "Find the test showing a custom content-type parser is visible to a grandchild plugin without becoming visible to the root.",
+        "path": "test/custom-parser.0.test.js",
+        "anchor": "test('contentTypeParser should support encapsulation',"
+      }
+    ]
+  },
+  {
+    "name": "ripgrep",
+    "upstream": "BurntSushi/ripgrep",
+    "language": "Rust",
+    "head": "496a9db8afade4e21334133af92fabff15f7cf4e",
+    "tree": "f09393cce5b057824c49c6c011e48ea68f62b656",
+    "cases": [
+      {
+        "id": "ripgrep-impl",
+        "family": "implementation",
+        "query": "Locate the walker helper should_skip_entry that turns an ignore match or whitelist match into a boolean skip decision.",
+        "path": "crates/ignore/src/walk.rs",
+        "anchor": "fn should_skip_entry("
+      },
+      {
+        "id": "ripgrep-call",
+        "family": "call-site",
+        "query": "Where does the parallel ignore walker invoke check_symlink_loop with the entry path and depth?",
+        "path": "crates/ignore/src/walk.rs",
+        "anchor": "if let Err(err) = check_symlink_loop(ig, dent.path(), depth)"
+      },
+      {
+        "id": "ripgrep-test",
+        "family": "test mapping",
+        "query": "Find the incremental ignore test showing that explicitly unignored dotfiles and dot-directories are allowed despite hidden filtering.",
+        "path": "crates/ignore/src/incremental.rs",
+        "anchor": "fn gitignore_whitelist_overrides_hidden_filter()"
+      }
+    ]
+  },
+  {
+    "name": "p-limit",
+    "upstream": "sindresorhus/p-limit",
+    "language": "JavaScript",
+    "head": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "tree": "dcc7e576c722ad0f7d474128a704accb0ffc6abd",
+    "cases": [
+      {
+        "id": "p-limit-impl",
+        "family": "implementation",
+        "query": "Locate the queue-clearing implementation that rejects each waiting promise with an abort reason when rejection on clear is enabled.",
+        "path": "index.js",
+        "anchor": "const abortError = AbortSignal.abort().reason;"
+      },
+      {
+        "id": "p-limit-call",
+        "family": "call-site",
+        "query": "Where does limitFunction instantiate the concurrency limiter before exposing a wrapped callable?",
+        "path": "index.js",
+        "anchor": "const limit = pLimit(options);"
+      },
+      {
+        "id": "p-limit-test",
+        "family": "test mapping",
+        "query": "Find the test where map rejects as soon as iteration throws but already queued mapping functions still run to completion.",
+        "path": "test.js",
+        "anchor": "test('map rejects immediately with the iterable error and still runs already scheduled tasks'"
+      }
+    ]
+  }
+]

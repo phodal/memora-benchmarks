@@ -1,0 +1,229 @@
+[
+  {
+    "name": "control",
+    "upstream": "guardana/control",
+    "language": "Go",
+    "head": "40cc3f5df9bbfe5a1d8b1dcd515821f0edc296c6",
+    "tree": "699179fd0598947b5c5ecefc1226df6151932997",
+    "cases": [
+      {
+        "id": "control-docs-coverage",
+        "query": "What must a technical guide declare so that changes to the implementation can make the guide require review?",
+        "current": [
+          "docs/adr/0015-documentation-structure-and-checks.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0015-documentation-structure-and-checks.md",
+          30
+        ],
+        "quote_lines": [
+          30,
+          37
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "control-scenario-fixtures",
+        "query": "How should a new worked example represent the actions to run and the expected decisions so the same scenario can be used by different entry points?",
+        "current": [
+          "docs/adr/0022-scenarios-are-data.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0022-scenarios-are-data.md",
+          48
+        ],
+        "quote_lines": [
+          48,
+          61
+        ],
+        "status_line": 3
+      }
+    ]
+  },
+  {
+    "name": "fences",
+    "upstream": "BrighterCommand/Fences",
+    "language": "C#",
+    "head": "6a43853f1c6af809d29f84ab65bf056dc42171e8",
+    "tree": "d7a738d24c7aa743dc05e47a9557ef60dd154e88",
+    "cases": [
+      {
+        "id": "fences-distribution",
+        "query": "Why does the project distribute its own renamed resilience package rather than propagate its upstream dependency to consumers?",
+        "current": [
+          "docs/adr/0002-fork-polly-as-fences.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0002-fork-polly-as-fences.md",
+          59
+        ],
+        "quote_lines": [
+          59,
+          78
+        ],
+        "status_line": [
+          4,
+          21
+        ]
+      },
+      {
+        "id": "fences-sync-gate",
+        "query": "What must the maintainers verify before inspecting or porting changes from the parent project?",
+        "current": [
+          "docs/adr/0003-upstream-polly-sync-process.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0003-upstream-polly-sync-process.md",
+          44
+        ],
+        "quote_lines": [
+          44,
+          45
+        ],
+        "status_line": [
+          4,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "name": "construction",
+    "upstream": "datadrivenconstruction/OpenConstructionERP",
+    "language": "Python/TypeScript",
+    "head": "79461a202c65a502e2637797dba31328719eca82",
+    "tree": "cc17546c59c0268a5b44a1a1569b18ac1d4f2516",
+    "cases": [
+      {
+        "id": "construction-analytics-layout",
+        "query": "Which data should stay in the relational store and where should the large analytical datasets for individual BIM snapshots live?",
+        "current": [
+          "docs/adr/001-snapshot-storage-model.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/001-snapshot-storage-model.md",
+          66
+        ],
+        "quote_lines": [
+          66,
+          68
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "construction-canonical-ingestion",
+        "query": "Should backend analysis load a native IFC parser for model comparisons or work on a common representation across design formats?",
+        "current": [
+          "docs/adr/002-no-ifcopenshell-ddc-canonical-only.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/002-no-ifcopenshell-ddc-canonical-only.md",
+          23
+        ],
+        "quote_lines": [
+          23,
+          23
+        ],
+        "status_line": 3
+      }
+    ]
+  },
+  {
+    "name": "adrkit",
+    "upstream": "mbeacom/adrkit",
+    "language": "TypeScript",
+    "head": "6df07742914734ee353858607505f60b1ef931da",
+    "tree": "4b51c013d6d3e06f4059ded3e57ba2f06120f7e7",
+    "cases": [
+      {
+        "id": "adrkit-write-authority",
+        "query": "If the database and version-controlled decision documents disagree, which is authoritative and can the web app write decisions to the database?",
+        "current": [
+          "docs/adr/0004-git-is-source-of-truth-database-is-an-index.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0004-git-is-source-of-truth-database-is-an-index.md",
+          51
+        ],
+        "quote_lines": [
+          51,
+          58
+        ],
+        "status_line": 5
+      },
+      {
+        "id": "adrkit-inbound-annotations",
+        "query": "May scanning source annotations cause a nonzero result from decision checks or CI?",
+        "current": [
+          "docs/adr/0022-scan-inbound-markers-in-check-and-ci-without-giving-them-exit-code-authority.md"
+        ],
+        "inactive": [
+          "docs/adr/0021-resolve-inbound-source-annotations-without-changing-the-schema.md"
+        ],
+        "clause": [
+          "docs/adr/0022-scan-inbound-markers-in-check-and-ci-without-giving-them-exit-code-authority.md",
+          81
+        ],
+        "quote_lines": [
+          81,
+          83
+        ],
+        "status_line": 5
+      }
+    ]
+  },
+  {
+    "name": "jig",
+    "upstream": "ramboz/jig",
+    "language": "Python",
+    "head": "00e197ec32a7713102f2110906f231f90bdb0b26",
+    "tree": "4082702d6185d9def5a5dbd677bb39c16fce2ca3",
+    "cases": [
+      {
+        "id": "closed-spec-drift",
+        "query": "When a closed spec or live routing guide no longer reflects how the system works, should the text be revised or should an amendment be appended?",
+        "current": [
+          "docs/decisions/adr-0010-amendment-scope-records-vs-live-prose.md"
+        ],
+        "inactive": [
+          "docs/decisions/adr-0008-closed-spec-drift-policy.md"
+        ],
+        "clause": [
+          "docs/decisions/adr-0010-amendment-scope-records-vs-live-prose.md",
+          109
+        ],
+        "quote_lines": [
+          109,
+          123
+        ],
+        "status_line": 10
+      },
+      {
+        "id": "contracts-skill",
+        "query": "Should the contracts skill remain a deliberate stub or provide guidance about architectural decisions?",
+        "current": [
+          "docs/decisions/adr-0005-contracts-as-judgment-skill.md"
+        ],
+        "inactive": [
+          "docs/decisions/adr-0002-contracts-stays-deferred.md"
+        ],
+        "clause": [
+          "docs/decisions/adr-0005-contracts-as-judgment-skill.md",
+          60
+        ],
+        "quote_lines": [
+          60,
+          64
+        ],
+        "status_line": 10
+      }
+    ]
+  }
+]

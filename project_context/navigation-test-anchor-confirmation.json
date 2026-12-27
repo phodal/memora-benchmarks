@@ -1,0 +1,71 @@
+[
+  {
+    "name": "cachetools",
+    "upstream": "tkem/cachetools",
+    "language": "Python",
+    "head": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+    "tree": "39730ba2903705368fee9bc113531be491771a8a",
+    "cases": [
+      {
+        "id": "cachetools-zero-lock",
+        "family": "test mapping",
+        "query": "Find the test for `cached` showing that a cache with no capacity still uses the supplied mutex twice.",
+        "path": "tests/test_cached.py",
+        "anchor": "def test_zero_size_cache_decorator_lock("
+      },
+      {
+        "id": "cachetools-zero-condition",
+        "family": "test mapping",
+        "query": "Find the test for `cached` checking that a condition still coordinates a wrapper whose cache cannot store any entries.",
+        "path": "tests/test_cached.py",
+        "anchor": "def test_zero_size_cache_decorator_cond("
+      }
+    ]
+  },
+  {
+    "name": "zerolog",
+    "upstream": "rs/zerolog",
+    "language": "Go",
+    "head": "dd2dc84a02da50a7832b3a628655ac9df9c1b847",
+    "tree": "4ea9a589a8ce304aa6a7bf0f1da075032e4adf30",
+    "cases": [
+      {
+        "id": "zerolog-stacked-context",
+        "family": "test mapping",
+        "query": "Find the test for `Logger.With` showing that a derived logging context adds a field while retaining the field set on its parent.",
+        "path": "log_test.go",
+        "anchor": "func TestStackedWiths("
+      },
+      {
+        "id": "zerolog-reset-context",
+        "family": "test mapping",
+        "query": "Find the test for `Logger.With` checking that clearing a context discards its earlier fields before later fields are logged.",
+        "path": "log_test.go",
+        "anchor": "func TestWithReset("
+      }
+    ]
+  },
+  {
+    "name": "p-retry",
+    "upstream": "sindresorhus/p-retry",
+    "language": "JavaScript",
+    "head": "ac3c4cdb7f015e1f71825e4274e2323a49b615eb",
+    "tree": "492d0bc8e14b0a69b2cafa02ba93e835ffe53f5d",
+    "cases": [
+      {
+        "id": "p-retry-callback-order",
+        "family": "test mapping",
+        "query": "Find the test for `pRetry` checking that a zero time budget still reports the failure after the retry-consumption decision, without calling the retry predicate.",
+        "path": "test.js",
+        "anchor": "test('shouldConsumeRetry runs before onFailedAttempt when maxRetryTime is exhausted'"
+      },
+      {
+        "id": "p-retry-frozen-callbacks",
+        "family": "test mapping",
+        "query": "Find the test for `pRetry` verifying that the two decision and failure callbacks get separate immutable context objects.",
+        "path": "test.js",
+        "anchor": "test('retry context object is immutable'"
+      }
+    ]
+  }
+]

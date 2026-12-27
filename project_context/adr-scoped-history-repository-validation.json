@@ -1,0 +1,35 @@
+[
+  {
+    "name": "qianning-agent",
+    "upstream": "Qian-Ning/QianNing-Agent",
+    "language": "TypeScript and Rust",
+    "head": "7a6163d9d12c43757559c05bcc84e9c8fc263778",
+    "tree": "0eb569617e708880f8df6c84a4362cb579aa0379",
+    "cases": [
+      {
+        "id": "qianning-multi-folder-project-group",
+        "query": "After the logical project group decision, how should multiple selected workspace directories appear in the project list?",
+        "current": ["docs/adr/0249-chatgpt-style-logical-project-groups.md"],
+        "inactive": ["docs/adr/0233-renderer-owned-multi-folder-project-creation.md"]
+      },
+      {
+        "id": "qianning-bundled-fonts",
+        "query": "Does the app still bundle its own global UI font families, and where may users choose replacement fonts?",
+        "current": ["docs/adr/0298-remove-bundled-fonts.md"],
+        "inactive": ["docs/adr/0083-custom-global-ui-font.md"]
+      },
+      {
+        "id": "qianning-settings-destination-count",
+        "query": "Which additional Settings destinations replaced the previously frozen five-destination arrangement?",
+        "current": ["docs/adr/0036-settings-ia-ai-and-shortcuts-tabs.md"],
+        "inactive": ["docs/adr/0026-project-archive-in-settings.md"]
+      },
+      {
+        "id": "qianning-in-window-menu",
+        "query": "What is the decision on rendering the legacy application menubar inside Windows and Linux app windows?",
+        "current": ["docs/adr/0025-menu-free-windows-linux-chrome.md"],
+        "inactive": ["docs/adr/0021-platform-application-chrome.md"]
+      }
+    ]
+  }
+]

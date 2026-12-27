@@ -1,0 +1,29 @@
+[
+  {
+    "name": "librosa", "upstream": "librosa/librosa", "language": "Python",
+    "head": "180e8e6eb8f958fa6b20b8cba389f7945d508247",
+    "tree": "7880ebffa6ad039baa7c5793f75166cbb7016792",
+    "cases": [
+      {"id": "librosa-negative-bandwidth", "family": "test mapping", "query": "Find the test that expects an error when constructing a recurrence matrix with a negative bandwidth.", "path": "tests/test_segment.py", "anchor": "def test_recurrence_bad_bandwidth():"},
+      {"id": "librosa-lag-filter-argument", "family": "test mapping", "query": "Locate the test for a time-lag filter that applies an identity operation to the second positional argument.", "path": "tests/test_segment.py", "anchor": "assert np.allclose(X, dpos1(None, X))"}
+    ]
+  },
+  {
+    "name": "raft", "upstream": "hashicorp/raft", "language": "Go",
+    "head": "773bcaa2009bf059c5c06457b9fccd156d5e91e7",
+    "tree": "49eb1032726b8d519242337abc8a4b3675e9b56e",
+    "cases": [
+      {"id": "raft-handler-direct", "family": "test mapping", "query": "Find the test that registers a heartbeat handler and checks that an append request uses the fast path.", "path": "net_transport_test.go", "anchor": "func TestNetworkTransport_Heartbeat_FastPath(t *testing.T) {"},
+      {"id": "raft-listener-retries", "family": "test mapping", "query": "Locate the test that bounds how often the transport retries accepting connections and logs the failures.", "path": "net_transport_test.go", "anchor": "func TestNetworkTransport_ListenBackoff(t *testing.T) {"}
+    ]
+  },
+  {
+    "name": "badger", "upstream": "dgraph-io/badger", "language": "Go",
+    "head": "6b796b3ebec3ff006fcb1b425836cd784651e9fd",
+    "tree": "5b84243f3b1c58a8bb653a227c1edef64ba9b5ee",
+    "cases": [
+      {"id": "badger-merging-duplicates", "family": "test mapping", "query": "Find the test checking which values win for duplicate keys when merging four iterators in forward order.", "path": "y/iterator_test.go", "anchor": "func TestMergeMore(t *testing.T) {"},
+      {"id": "badger-descending-seek", "family": "test mapping", "query": "Locate the test checking that seeking a reverse merge iterator returns the requested key and the earlier keys in descending order.", "path": "y/iterator_test.go", "anchor": "func TestMergeIteratorSeekReversed(t *testing.T) {"}
+    ]
+  }
+]

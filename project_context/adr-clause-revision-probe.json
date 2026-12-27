@@ -1,0 +1,59 @@
+[
+  {
+    "name": "testence",
+    "upstream": "kiselas/testence",
+    "language": "Python",
+    "head": "4648f3b69467e81883a9445e0303308575abca6f",
+    "tree": "26240353b6b2ccc99bb4c1cf00bc163fbdc95de5",
+    "cases": [
+      {
+        "id": "testence-amended-fsync",
+        "query": "When is the run ledger synced to disk under default durability? Is fsync required after every event?",
+        "current": [
+          "docs/en/adr/0037-ledger-durability-per-test.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0037-ledger-durability-per-test.md",
+          "status_line": 3,
+          "decision_lines": [
+            27,
+            32
+          ]
+        },
+        "historical_evidence": {
+          "path": "docs/en/adr/0003-evidence-format.md",
+          "lines": [
+            27,
+            28
+          ],
+          "retired_text": "fsync per event"
+        }
+      },
+      {
+        "id": "testence-retained-encoding",
+        "query": "What encoding and newline behavior are required for the versioned event ledger on all platforms?",
+        "current": [
+          "docs/en/adr/0003-evidence-format.md"
+        ],
+        "inactive": [],
+        "answer_evidence": {
+          "path": "docs/en/adr/0003-evidence-format.md",
+          "status_line": 5,
+          "decision_lines": [
+            27,
+            28
+          ]
+        },
+        "historical_evidence": {
+          "path": "docs/en/adr/0003-evidence-format.md",
+          "lines": [
+            27,
+            28
+          ],
+          "retired_text": "fsync per event"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "name": "more-itertools",
+    "upstream": "more-itertools/more-itertools",
+    "tag": "v10.5.0",
+    "head": "4998a257373f36e91edef7324572ed8df10f39d1",
+    "tree": "01d16c1df03e210676ca0b3443025354a7200c88",
+    "language": "Python",
+    "cases": [
+      {"id": "mi-call", "family": "call-site", "query": "Where does the lazy ichunked iterator create its next child iterator from the shared source?", "path": "more_itertools/more.py", "anchor": "chunk, materialize_next = _ichunk(iterable, n)"},
+      {"id": "mi-test", "family": "test mapping", "query": "Find the test that consumes a later ichunked child before the earlier child and verifies both results.", "path": "tests/test_more.py", "anchor": "self.assertEqual(''.join(chunk_2), '4567')"},
+      {"id": "mi-impl", "family": "implementation", "query": "Which runtime implementation handles a fill value and steps by more than one element between overlapping windows?", "path": "more_itertools/more.py", "anchor": "def windowed(seq, n, fillvalue=None, step=1):"}
+    ]
+  },
+  {
+    "name": "boltons",
+    "upstream": "mahmoud/boltons",
+    "tag": "24.0.0",
+    "head": "992a58c1036fcf4d52cbf3313b6217b7c07b11d9",
+    "tree": "2221d1b43fdb69b4d0bcc6d6782ae79c2ae2818f",
+    "language": "Python",
+    "cases": [
+      {"id": "bo-call", "family": "call-site", "query": "Where is the generator result materialized into a list by the windowed convenience API?", "path": "boltons/iterutils.py", "anchor": "return list(windowed_iter(src, size, fill=fill))"},
+      {"id": "bo-test", "family": "test mapping", "query": "Find the test for discarding odd elements with the visitor callback to remap.", "path": "tests/test_iterutils.py", "anchor": "def test_item_drop(self):"},
+      {"id": "bo-impl", "family": "implementation", "query": "Locate the iterator that actually yields sized batches when the caller uses chunked with count.", "path": "boltons/iterutils.py", "anchor": "def chunked_iter(src, size, **kw):"}
+    ]
+  },
+  {
+    "name": "pflag",
+    "upstream": "spf13/pflag",
+    "tag": "v1.0.5",
+    "head": "2e9d26c8c37aae03e3f9d4e90b7116f5accb7cab",
+    "tree": "76f05cac3356f2da61d62d3e0b1a48814b0cf1ab",
+    "language": "Go",
+    "cases": [
+      {"id": "pf-call", "family": "call-site", "query": "Locate the dispatch from parseArgs to the handler for a named option starting with two dashes.", "path": "flag.go", "anchor": "args, err = f.parseLongArg(s, args, fn)"},
+      {"id": "pf-test", "family": "test mapping", "query": "Locate the regression test where disabling interspersed options keeps a later option as positional text.", "path": "flag_test.go", "anchor": "func TestNoInterspersed(t *testing.T) {"},
+      {"id": "pf-impl", "family": "implementation", "query": "Find the receiver method behind parsing a specific FlagSet instance, distinct from the package-level Parse convenience function.", "path": "flag.go", "anchor": "func (f *FlagSet) Parse(arguments []string) error {"}
+    ]
+  },
+  {
+    "name": "bbolt",
+    "upstream": "etcd-io/bbolt",
+    "tag": "v1.3.10",
+    "head": "014b0285ccf8585fa12d7caf7f1288397c8f2185",
+    "tree": "c0cdefb768c4e3c092b72f0107d05a37bd2a4bb8",
+    "language": "Go",
+    "cases": [
+      {"id": "bb-call", "family": "call-site", "query": "Show the call site in DB.View that opens a transaction in read-only mode before the callback runs.", "path": "db.go", "anchor": "t, err := db.Begin(false)"},
+      {"id": "bb-test", "family": "test mapping", "query": "Which regression test asserts that rolling back explicitly inside the managed Update callback panics?", "path": "db_test.go", "anchor": "func TestDB_Update_ManualRollback(t *testing.T) {"},
+      {"id": "bb-impl", "family": "implementation", "query": "Locate the implementation of CreateBucket on the Bucket receiver that creates a nested bucket. The same method on Tx is a wrapper.", "path": "bucket.go", "anchor": "func (b *Bucket) CreateBucket(key []byte) (*Bucket, error) {"}
+    ]
+  },
+  {
+    "name": "json5",
+    "upstream": "json5/json5",
+    "tag": "v2.2.3",
+    "head": "c3a75242772a5026a49c4017a16d9b3543b62776",
+    "tree": "b4fc7a8921d14a86d54a1dfc20c9a66a07b30762",
+    "language": "JavaScript",
+    "cases": [
+      {"id": "j5-call", "family": "call-site", "query": "Where does parse hand the root to internalize after it sees a reviver function?", "path": "lib/parse.js", "anchor": "return internalize({'': root}, '', reviver)"},
+      {"id": "j5-test", "family": "test mapping", "query": "Find the serializer test that verifies forcing the double quote character through the stringify options object.", "path": "test/stringify.js", "anchor": "'uses double quotes if provided'"},
+      {"id": "j5-impl", "family": "implementation", "query": "Locate the implementation that chooses how to quote and escape a string during serialization, including when the caller provides a preferred quote.", "path": "lib/stringify.js", "anchor": "function quoteString (value) {"}
+    ]
+  }
+]

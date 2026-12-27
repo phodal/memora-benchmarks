@@ -1,0 +1,121 @@
+[
+  {
+    "name": "vultron",
+    "upstream": "CERTCC/Vultron",
+    "language": "Python",
+    "head": "0268d768e7be0e43b8f8d0ba4213bbf12d0df908",
+    "tree": "5f8819c971f3335b6f52626a164097a05f9a137c",
+    "cases": [
+      {
+        "id": "vultron-handler-tree-engine",
+        "query": "What behavior tree library is selected for execution inside API handlers, separately from simulation?",
+        "current": [
+          "docs/adr/0008-use-py-trees-for-handler-bt-integration.md"
+        ],
+        "inactive": [
+          "docs/adr/0003-build-custom-python-bt-engine.md"
+        ],
+        "clause": [
+          "docs/adr/0008-use-py-trees-for-handler-bt-integration.md",
+          49
+        ],
+        "quote_lines": [
+          49,
+          61
+        ],
+        "status_line": 2
+      },
+      {
+        "id": "vultron-reporter-introduction",
+        "query": "Which actor first introduces the case manager to a reporter, and which message carries that introduction?",
+        "current": [
+          "docs/adr/0132-the-report-receiver-introduces-the-case-manager-to-the-reporter.md"
+        ],
+        "inactive": [
+          "docs/adr/0041-caseactor-authoritative-case-initialization.md"
+        ],
+        "clause": [
+          "docs/adr/0132-the-report-receiver-introduces-the-case-manager-to-the-reporter.md",
+          58
+        ],
+        "quote_lines": [
+          58,
+          72
+        ],
+        "status_line": 2
+      },
+      {
+        "id": "vultron-specification-kinds",
+        "query": "How is a specification rule assigned its kind when it names a file, library or class?",
+        "current": [
+          "docs/adr/0134-who-must-obey-a-rule-decides-its-spec-kind.md"
+        ],
+        "inactive": [
+          "docs/adr/0038-four-tier-specification-taxonomy.md"
+        ],
+        "clause": [
+          "docs/adr/0134-who-must-obey-a-rule-decides-its-spec-kind.md",
+          53
+        ],
+        "quote_lines": [
+          53,
+          68
+        ],
+        "status_line": 2
+      },
+      {
+        "id": "vultron-site-navigation",
+        "query": "How is top-level documentation navigation organized, and what does the home page link to?",
+        "current": [
+          "docs/adr/0136-organize-the-site-top-level-by-subject-and-reader-not-diataxis-type.md"
+        ],
+        "inactive": [
+          "docs/adr/0102-docs-stakeholder-types-and-invisible-prerequisite-levels.md"
+        ],
+        "clause": [
+          "docs/adr/0136-organize-the-site-top-level-by-subject-and-reader-not-diataxis-type.md",
+          60
+        ],
+        "quote_lines": [
+          60,
+          80
+        ],
+        "status_line": 2
+      },
+      {
+        "id": "vultron-demo-causal-check",
+        "query": "What evidence must a multi-actor demo wait for before moving to a step that depends on an asynchronous effect?",
+        "current": [
+          "docs/adr/0058-causal-gating-in-demo-scenarios.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0058-causal-gating-in-demo-scenarios.md",
+          90
+        ],
+        "quote_lines": [
+          90,
+          99
+        ],
+        "status_line": 2
+      },
+      {
+        "id": "vultron-publish-schedule",
+        "query": "When does the documentation site publication workflow run, and what source revision does it publish?",
+        "current": [
+          "docs/adr/0171-publish-the-site-on-a-weekday-schedule-from-tags.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/0171-publish-the-site-on-a-weekday-schedule-from-tags.md",
+          49
+        ],
+        "quote_lines": [
+          49,
+          55
+        ],
+        "status_line": 2
+      }
+    ]
+  }
+]

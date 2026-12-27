@@ -1,0 +1,50 @@
+[
+  {
+    "name": "cobra",
+    "upstream": "spf13/cobra",
+    "tag": "v1.8.1",
+    "language": "Go",
+    "head": "e94f6d0dd9a5e5738dca6bce03c4b1207ffbc0ec",
+    "tree": "905abb48cfc2a0f990a9043de6b04cae3d12ec4b",
+    "cases": [
+      {
+        "id": "cobra-bash-hidden",
+        "family": "test mapping",
+        "query": "Find the test where Bash completion omits a flag when it is marked hidden.",
+        "path": "bash_completions_test.go",
+        "anchor": "func TestBashCompletionHiddenFlag("
+      },
+      {
+        "id": "cobra-shadowed-persistent",
+        "family": "test mapping",
+        "query": "Locate the test where inherited flags exclude a persistent flag when a child defines a local flag with the same name.",
+        "path": "command_test.go",
+        "anchor": "func TestChildFlagShadowsParentPersistentFlag("
+      }
+    ]
+  },
+  {
+    "name": "attrs",
+    "upstream": "python-attrs/attrs",
+    "tag": "24.2.0",
+    "language": "Python",
+    "head": "6771a04893780166e4b7826b63599f43ac30d00a",
+    "tree": "fd87da6d6b5f54c0a2f6ec95e999d4e8ccb412e2",
+    "cases": [
+      {
+        "id": "attrs-frozen-inheritance",
+        "family": "test mapping",
+        "query": "Find the test where assigning a field on a subclass raises an error when the parent class is frozen.",
+        "path": "tests/test_functional.py",
+        "anchor": "def test_subclassing_frozen_gives_frozen("
+      },
+      {
+        "id": "attrs-inherited-validator",
+        "family": "test mapping",
+        "query": "Locate the test where a generated initializer uses the cached setter when a field validator is inherited.",
+        "path": "tests/test_functional.py",
+        "anchor": "def test_on_setattr_detect_inherited_validators("
+      }
+    ]
+  }
+]

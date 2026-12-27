@@ -1,0 +1,79 @@
+[
+  {
+    "name": "myriarch",
+    "upstream": "myriarch/myriarch",
+    "language": "Go",
+    "head": "343e93e27503578a9251cfe946efdea1877af4e3",
+    "tree": "5633a479063a9464d54956951310f3a6d9c48cf2",
+    "cases": [
+      {
+        "id": "myriarch-release-license-lists",
+        "query": "Which file defines the two dependency license lists, and which list binds Go release builds?",
+        "clause": [
+          "docs/adr/0038-dependency-license-policy.md",
+          42
+        ],
+        "quote_lines": [
+          42,
+          50
+        ],
+        "current": [
+          "docs/adr/0038-dependency-license-policy.md"
+        ],
+        "inactive": [],
+        "invalidated_clause": [
+          "docs/adr/0038-dependency-license-policy.md",
+          83
+        ],
+        "invalidated_marker": "`elkjs` is not excepted",
+        "status_line": 3
+      },
+      {
+        "id": "myriarch-license-exception-rationale",
+        "query": "How does the dependency policy record why an individual package is exempt from license review?",
+        "clause": [
+          "docs/adr/0038-dependency-license-policy.md",
+          67
+        ],
+        "quote_lines": [
+          67,
+          82
+        ],
+        "current": [
+          "docs/adr/0038-dependency-license-policy.md"
+        ],
+        "inactive": [],
+        "invalidated_clause": [
+          "docs/adr/0038-dependency-license-policy.md",
+          83
+        ],
+        "invalidated_marker": "`elkjs` is not excepted",
+        "status_line": 3
+      },
+      {
+        "id": "myriarch-replaced-website-layout",
+        "query": "Does the website bundle ship Mermaid's ELK layout according to the current decision?",
+        "clause": [
+          "docs/adr/0051-the-website-does-not-ship-the-elk-layout-of-mermaid.md",
+          15
+        ],
+        "quote_lines": [
+          15,
+          19
+        ],
+        "current": [
+          "docs/adr/0051-the-website-does-not-ship-the-elk-layout-of-mermaid.md"
+        ],
+        "inactive": [
+          "docs/adr/0038-dependency-license-policy.md"
+        ],
+        "invalidated_clause": [
+          "docs/adr/0038-dependency-license-policy.md",
+          83
+        ],
+        "invalidated_marker": "`elkjs` is not excepted",
+        "status_line": 3
+      }
+    ]
+  }
+]

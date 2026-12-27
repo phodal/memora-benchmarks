@@ -1,0 +1,187 @@
+[
+  {
+    "name": "control",
+    "upstream": "guardana/control",
+    "language": "Go",
+    "head": "40cc3f5df9bbfe5a1d8b1dcd515821f0edc296c6",
+    "tree": "699179fd0598947b5c5ecefc1226df6151932997",
+    "cases": [
+      {
+        "id": "control-docs-coverage",
+        "query": "What must a technical guide declare so that changes to the implementation can make the guide require review?",
+        "current": [
+          "docs/adr/0015-documentation-structure-and-checks.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "control-module-deps",
+        "query": "Which module boundaries keep network and storage dependencies out of the code responsible for making decisions?",
+        "current": [
+          "docs/adr/0007-repository-layout-and-dependency-rule.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "control-scenario-fixtures",
+        "query": "How should a new worked example represent the actions to run and the expected decisions so the same scenario can be used by different entry points?",
+        "current": [
+          "docs/adr/0022-scenarios-are-data.md"
+        ],
+        "inactive": []
+      }
+    ]
+  },
+  {
+    "name": "keyturn",
+    "upstream": "optiflowic/keyturn",
+    "language": "Python",
+    "head": "65c7735d19d77c4b98808f903c9288a1c245eb12",
+    "tree": "c1fafb95842ff1510c8ce268f19845c65674ea86",
+    "cases": [
+      {
+        "id": "keyturn-comment-translation",
+        "query": "How does the localization workflow avoid translating all existing issue comments again when only one comment has been added?",
+        "current": [
+          "docs/adr/0007-github-content-as-local-source-files.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "keyturn-resume-record",
+        "query": "Where does a different agent resume the same task, and at what point is its task progress saved?",
+        "current": [
+          "docs/adr/0011-task-state-file.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "keyturn-adapter-boundary",
+        "query": "Where do host-specific helper files belong when a host requires a hook declaration at the plugin root?",
+        "current": [
+          "docs/adr/0020-tool-specific-files-in-adapters.md"
+        ],
+        "inactive": []
+      }
+    ]
+  },
+  {
+    "name": "fences",
+    "upstream": "BrighterCommand/Fences",
+    "language": "C#",
+    "head": "6a43853f1c6af809d29f84ab65bf056dc42171e8",
+    "tree": "d7a738d24c7aa743dc05e47a9557ef60dd154e88",
+    "cases": [
+      {
+        "id": "fences-distribution",
+        "query": "Why does the project distribute its own renamed resilience package rather than propagate its upstream dependency to consumers?",
+        "current": [
+          "docs/adr/0002-fork-polly-as-fences.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "fences-sync-gate",
+        "query": "What must the maintainers verify before inspecting or porting changes from the parent project?",
+        "current": [
+          "docs/adr/0003-upstream-polly-sync-process.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "fences-coverage-layout",
+        "query": "Which upstream test runner change governs storing separate coverage reports for the different target frameworks?",
+        "current": [
+          "docs/adr/0004-port-xunit-v3.md"
+        ],
+        "inactive": []
+      }
+    ]
+  },
+  {
+    "name": "construction",
+    "upstream": "datadrivenconstruction/OpenConstructionERP",
+    "language": "Python/TypeScript",
+    "head": "79461a202c65a502e2637797dba31328719eca82",
+    "tree": "cc17546c59c0268a5b44a1a1569b18ac1d4f2516",
+    "cases": [
+      {
+        "id": "construction-analytics-layout",
+        "query": "Which data should stay in the relational store and where should the large analytical datasets for individual BIM snapshots live?",
+        "current": [
+          "docs/adr/001-snapshot-storage-model.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "construction-canonical-ingestion",
+        "query": "Should backend analysis load a native IFC parser for model comparisons or work on a common representation across design formats?",
+        "current": [
+          "docs/adr/002-no-ifcopenshell-ddc-canonical-only.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "construction-catalog-matching",
+        "query": "How can a takeoff or drawing element be matched to localized cost catalog items using one shared mechanism?",
+        "current": [
+          "docs/adr/003-vector-match-service.md"
+        ],
+        "inactive": []
+      }
+    ]
+  },
+  {
+    "name": "adrkit",
+    "upstream": "mbeacom/adrkit",
+    "language": "TypeScript",
+    "head": "6df07742914734ee353858607505f60b1ef931da",
+    "tree": "4b51c013d6d3e06f4059ded3e57ba2f06120f7e7",
+    "cases": [
+      {
+        "id": "adrkit-write-authority",
+        "query": "If the database and version-controlled decision documents disagree, which is authoritative and can the web app write decisions to the database?",
+        "current": [
+          "docs/adr/0004-git-is-source-of-truth-database-is-an-index.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "adrkit-evaluator-governance",
+        "query": "What is the current requirement for moving predictable checks to human review and reporting on the first probabilistic check?",
+        "current": [
+          "docs/adr/0027-ratify-the-deterministic-evaluator-and-bind-calibration-reporting-to-the-first-probabilistic-pass.md"
+        ],
+        "inactive": [
+          "docs/adr/0005-deterministic-first-evaluator-with-declarative-escalation.md"
+        ]
+      },
+      {
+        "id": "adrkit-inbound-annotations",
+        "query": "May scanning source annotations cause a nonzero result from decision checks or CI?",
+        "current": [
+          "docs/adr/0022-scan-inbound-markers-in-check-and-ci-without-giving-them-exit-code-authority.md"
+        ],
+        "inactive": [
+          "docs/adr/0021-resolve-inbound-source-annotations-without-changing-the-schema.md"
+        ]
+      },
+      {
+        "id": "adrkit-derived-views",
+        "query": "Can generated agent guidance or diagrams become the place where architecture decisions are maintained?",
+        "current": [
+          "docs/adr/0037-treat-generated-knowledge-systems-as-downstream-read-models-not-decision-authorities.md"
+        ],
+        "inactive": []
+      },
+      {
+        "id": "adrkit-advisory-distribution",
+        "query": "Has the proposal to publish GitHub agentic workflows shared components as an advisory channel been approved?",
+        "current": [],
+        "inactive": [
+          "docs/adr/0061-ship-github-agentic-workflows-shared-components-as-an-advisory-distribution-surf.md"
+        ]
+      }
+    ]
+  }
+]

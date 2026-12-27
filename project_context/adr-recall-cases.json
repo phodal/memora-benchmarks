@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ATLAS", "upstream": "inferstep/ATLAS", "language": "Python",
+    "head": "7304b20ef9855a668e9473c6582123b5a275cc86",
+    "tree": "0778bf8c16a5f3371783652af7ca6fda442e0ad0",
+    "cases": [
+      {"id": "atlas-store", "query": "Where should the lens service persist its pattern, routing, and queue state for offline use?", "current": ["docs/adr/0007-sqlite-state-store.md"], "inactive": ["docs/adr/0002-keep-redis.md"]},
+      {"id": "atlas-local", "query": "What access and deployment assumptions apply when the software is installed locally for just one person?", "current": ["docs/adr/0001-local-single-user-trust-model.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "AdrMcp", "upstream": "Atypical-Consulting/AdrMcp", "language": "C#",
+    "head": "8aefcef47aa53d606e426f0cce025766c6b07128",
+    "tree": "73ef8c7b6160a450184454b96f5e5cecfb9ee0da",
+    "cases": [
+      {"id": "adrmcp-preview", "query": "Should an authoring call change repository files on its first invocation?", "current": ["docs/adr/0002-make-every-mutating-tool-preview-by-default.md"], "inactive": []},
+      {"id": "adrmcp-old", "query": "How do we read legacy decision files whose title and status are written in Markdown instead of header metadata?", "current": ["docs/adr/0005-read-frontmatter-less-nygard-adrs-by-filename-convention.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "spec-guard", "upstream": "spec-family/spec-guard", "language": "TypeScript",
+    "head": "b2d35bbc0440b673698e6b9e72c707111b4e3d75",
+    "tree": "8678c3d60eab7cec277eda8c89297baa120f6a19",
+    "cases": [
+      {"id": "guard-module", "query": "How should dependency checks avoid matching import text inside comments and strings across languages?", "current": ["docs/adr/0008-polyglot-imports.md"], "inactive": []},
+      {"id": "guard-debt", "query": "How can a team adopt an assertion with existing violations while preventing new ones and tracking cleanup?", "current": ["docs/adr/0009-debt-baselines.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "tolokaforge", "upstream": "Toloka/tolokaforge", "language": "Python",
+    "head": "42c6c7b1302ad0cb61d59eaa5bc178dc858755ba",
+    "tree": "67e5a85a44a497cd5065854148d59277f815240e",
+    "cases": [
+      {"id": "forge-presets", "query": "Can an operator add or override model presets without modifying the installed engine?", "current": ["docs/adr/0002-external-model-registry.md"], "inactive": []},
+      {"id": "forge-results", "query": "Which interface owns durable run-level aggregate outputs across trials?", "current": ["docs/adr/0005-run-aggregate-writer-seam.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "txt2crs", "upstream": "moshehbenavraham/txt2crs", "language": "TypeScript",
+    "head": "cbf9d2a95d782e502a81b78d4e5660b7d9766553",
+    "tree": "1b318d4bcd2c3497cc3519bf4d5e099b6320649b",
+    "cases": [
+      {"id": "txt-deploy", "query": "Should we ship the app with a hosted deployment service, local-only infrastructure, or portable containers?", "current": ["docs/adr/0009-portable-container-deployment.md"], "inactive": ["docs/adr/0007-coolify-deployment-platform.md", "docs/adr/0008-local-only-deployment-scope.md"]},
+      {"id": "txt-logging", "query": "What format should services emit for logs that machines need to parse and route?", "current": ["docs/adr/0003-structured-json-logging.md"], "inactive": []}
+    ]
+  }
+]

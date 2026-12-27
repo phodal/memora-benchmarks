@@ -1,0 +1,30 @@
+[
+  {
+    "name": "backstage", "upstream": "backstage/backstage", "language": "TypeScript",
+    "head": "3e3339ea3a85d2a0d5994d9ffd78101526098c9f",
+    "tree": "6ab04bcfb886297795e0404b08adb5786e40dbed",
+    "cases": [
+      {"id": "backstage-fetch", "query": "What HTTP client should server code and command-line tools use after the runtime gained a built-in client?", "current": ["docs/architecture-decisions/adr014-use-fetch.md"], "inactive": ["docs/architecture-decisions/adr013-use-node-fetch.md"]},
+      {"id": "backstage-component", "query": "How should new UI components declare their props when children should be optional and need explicit typing?", "current": ["docs/architecture-decisions/adr006-avoid-react-fc.md"], "inactive": []},
+      {"id": "backstage-time", "query": "Which library should plugins use for relative times and calendar calculations beyond the platform date object?", "current": ["docs/architecture-decisions/adr010-luxon-date-library.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "actions-runner", "upstream": "actions/runner", "language": "C#",
+    "head": "55f52e57985ab40b2bce0e5747564787525abaae",
+    "tree": "fb367c218762cfcadce05ae4834bfeed80a01f1e",
+    "cases": [
+      {"id": "runner-step-status", "query": "How does a later workflow step tell that an earlier allowed-to-fail step actually failed?", "current": ["docs/adrs/0274-step-outcome-and-conclusion.md"], "inactive": []},
+      {"id": "runner-diagnostics", "query": "How can build tools turn compiler messages into annotated issues with a source location?", "current": ["docs/adrs/0276-problem-matchers.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "semantic-kernel", "upstream": "microsoft/semantic-kernel", "language": "C#",
+    "head": "f63e0ed87184485933684c2178660f161731f73e",
+    "tree": "64984bcc9da3a172102b237251fe7ec0cb2ff434",
+    "cases": [
+      {"id": "sk-service-default", "query": "If a rendered prompt could be handled by a dialogue model or a plain text generator, which one should the kernel try first?", "current": ["docs/decisions/0038-completion-service-selection.md"], "inactive": ["docs/decisions/0015-completion-service-selection.md"]},
+      {"id": "sk-result-shape", "query": "How can callers receive a typed function output and per-invocation metadata without exposing pipeline state?", "current": ["docs/decisions/0011-function-and-kernel-result-types.md"], "inactive": []}
+    ]
+  }
+]

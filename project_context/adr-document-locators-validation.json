@@ -1,0 +1,131 @@
+[
+  {
+    "name": "pico-ioc",
+    "upstream": "dperezcabrera/pico-ioc",
+    "language": "Python",
+    "head": "de82db2426a25e4b493edf61d776c5c074a08628",
+    "tree": "851eb9bfa16316394e50baf3f016da280448949d",
+    "cases": [
+      {
+        "id": "pico-ioc-startup-deps",
+        "query": "What does container initialization do when a required provider is missing for a non-lazy component?",
+        "current": [
+          "docs/adr/adr-0006-eager-validation.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/adr-0006-eager-validation.md",
+          15
+        ],
+        "quote_lines": [
+          15,
+          18
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "pico-ioc-live-config",
+        "query": "After refreshing configuration, which component resolutions see the new values and how can already-created components respond?",
+        "current": [
+          "docs/adr/adr-0013-hot-config-refresh.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/adr-0013-hot-config-refresh.md",
+          37
+        ],
+        "quote_lines": [
+          37,
+          43
+        ],
+        "status_line": 3
+      }
+    ]
+  },
+  {
+    "name": "nr-pies",
+    "upstream": "bcgov/nr-pies",
+    "language": "TypeScript",
+    "head": "ab7e24598bd8c52e9ccc9a631d9d149a040136cc",
+    "tree": "42bb5541133ed0aa27a22e10e7e5cfc3813a3720",
+    "cases": [
+      {
+        "id": "nr-pies-event-time",
+        "query": "What time standard and timezone convention apply to event timestamps, and may one event mix date and datetime properties?",
+        "current": [
+          "docs/adr/ADR_003.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/ADR_003.md",
+          23
+        ],
+        "quote_lines": [
+          23,
+          27
+        ],
+        "status_line": 7
+      },
+      {
+        "id": "nr-pies-message-kinds",
+        "query": "Which top-level message kinds are separate contracts rather than variants of a single record type?",
+        "current": [
+          "docs/adr/ADR_005.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/adr/ADR_005.md",
+          23
+        ],
+        "quote_lines": [
+          23,
+          26
+        ],
+        "status_line": 7
+      }
+    ]
+  },
+  {
+    "name": "openfoundry",
+    "upstream": "CapTrix/openfoundry",
+    "language": "Rust",
+    "head": "090e3f19b6b90fb77c23d779a318957c937067b2",
+    "tree": "8a95ac02a175e3822d3cb6b5aab46a87ed94df69",
+    "cases": [
+      {
+        "id": "openfoundry-recurring-pipelines",
+        "query": "What replaces the custom pipeline scheduler and the workflow service recurring trigger loop?",
+        "current": [
+          "docs/architecture/adr/ADR-0025-eliminate-custom-scheduler.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/architecture/adr/ADR-0025-eliminate-custom-scheduler.md",
+          102
+        ],
+        "quote_lines": [
+          102,
+          110
+        ],
+        "status_line": 3
+      },
+      {
+        "id": "openfoundry-search-profiles",
+        "query": "Which search engine is required in production and which one runs in development and CI?",
+        "current": [
+          "docs/architecture/adr/ADR-0028-search-backend-abstraction.md"
+        ],
+        "inactive": [],
+        "clause": [
+          "docs/architecture/adr/ADR-0028-search-backend-abstraction.md",
+          132
+        ],
+        "quote_lines": [
+          132,
+          138
+        ],
+        "status_line": 3
+      }
+    ]
+  }
+]

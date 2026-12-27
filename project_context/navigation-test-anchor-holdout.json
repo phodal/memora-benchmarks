@@ -1,0 +1,131 @@
+[
+  {
+    "name": "flask",
+    "upstream": "pallets/flask",
+    "language": "Python",
+    "head": "49943b5a94413a530761350f04e896f76e8d620e",
+    "tree": "6751ab7eae06e6f97a157860470fd588920a734b",
+    "cases": [
+      {
+        "id": "flask-flashes",
+        "family": "test mapping",
+        "query": "Find the test for `get_flashed_messages` that confirms that multiple queued notifications are returned in insertion order and the session is marked changed.",
+        "path": "tests/test_basic.py",
+        "anchor": "def test_flashes("
+      },
+      {
+        "id": "flask-stream-close",
+        "family": "test mapping",
+        "query": "Find the test for `stream_with_context` that uses a wrapper with a close callback and checks that the callback is invoked.",
+        "path": "tests/test_helpers.py",
+        "anchor": "def test_streaming_with_context_and_custom_close("
+      }
+    ]
+  },
+  {
+    "name": "requests",
+    "upstream": "psf/requests",
+    "language": "Python",
+    "head": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+    "tree": "a8f1d6ead92f7257e9312909e23406609acfdc49",
+    "cases": [
+      {
+        "id": "requests-drop-header",
+        "family": "test mapping",
+        "query": "Find the test for `Session.prepare_request` that omits a default header deliberately set to a missing value.",
+        "path": "tests/test_requests.py",
+        "anchor": "def test_headers_on_session_with_None_are_not_sent("
+      },
+      {
+        "id": "requests-override-hook",
+        "family": "test mapping",
+        "query": "Find the test for `Session.prepare_request` checking that a request-level response callback replaces the session callback.",
+        "path": "tests/test_requests.py",
+        "anchor": "def test_session_hooks_are_overridden_by_request_hooks("
+      },
+      {
+        "id": "requests-ordered-query",
+        "family": "test mapping",
+        "query": "Find the test for `Session.prepare_request` checking that positional order of an ordered parameter mapping survives serialization into the URL.",
+        "path": "tests/test_requests.py",
+        "anchor": "def test_params_original_order_is_preserved_by_default("
+      }
+    ]
+  },
+  {
+    "name": "flock",
+    "upstream": "gofrs/flock",
+    "language": "Go",
+    "head": "6a19f861b07941c3f2b7f9ba438043166e55f84f",
+    "tree": "e1d96b24df13cb048a3417c5f317c79d52204c06",
+    "cases": [
+      {
+        "id": "flock-write-timeout",
+        "family": "test mapping",
+        "query": "Find the test for `Flock.TryLockContext` checking both a canceled request and a context whose deadline expires while an exclusive lock is held.",
+        "path": "flock_test.go",
+        "anchor": "func (s *TestSuite) TestFlock_TryLockContext()"
+      },
+      {
+        "id": "flock-read-timeout",
+        "family": "test mapping",
+        "query": "Find the test for `Flock.TryRLockContext` checking that a shared attempt can expire while an exclusive lock is held.",
+        "path": "flock_test.go",
+        "anchor": "func (s *TestSuite) TestFlock_TryRLockContext()"
+      }
+    ]
+  },
+  {
+    "name": "p-map",
+    "upstream": "sindresorhus/p-map",
+    "language": "JavaScript",
+    "head": "0efc93a561d6b6953153eca1b610d3cf3488a95d",
+    "tree": "41a39779c2234a117efb3f18a3a6ffd56e75e998",
+    "cases": [
+      {
+        "id": "p-map-queued-skip",
+        "family": "test mapping",
+        "query": "Find the test for `pMap` where producing a skipped value before a delayed completion leaves a dense result with no entries from later pulls.",
+        "path": "test.js",
+        "anchor": "test('pMap - a `pMapSkip` in front of a `done` that lands between two elements'"
+      },
+      {
+        "id": "p-map-keyed-stop",
+        "family": "test mapping",
+        "query": "Find the test for `pMapKeyed` that keeps errors from keys before an early stop, in key order, even if their promises settle out of sequence.",
+        "path": "test.js",
+        "anchor": "test('pMapKeyed - stopOnError: false collects only the errors before a stop, in key order'"
+      },
+      {
+        "id": "p-map-foreign-map",
+        "family": "test mapping",
+        "query": "Find the test for `pMapKeyed` that accepts a map allocated in a different JavaScript realm.",
+        "path": "test.js",
+        "anchor": "test('pMapKeyed - a `Map` from another realm is used as an object'"
+      }
+    ]
+  },
+  {
+    "name": "memchr",
+    "upstream": "BurntSushi/memchr",
+    "language": "Rust",
+    "head": "9a179612d1a534ccd33546b9b21b44cc4ab3dfa6",
+    "tree": "0223ed81819d043697971ee5a2d4d7212fa75889",
+    "cases": [
+      {
+        "id": "memchr-iterator-count",
+        "family": "test mapping",
+        "query": "Find the test for `memchr_iter` that checks the number of matches for a single byte without collecting their positions.",
+        "path": "src/memchr.rs",
+        "anchor": "fn count1_iter()"
+      },
+      {
+        "id": "memchr-reverse-oneshot",
+        "family": "test mapping",
+        "query": "Find the test for `memrchr` that checks the single-byte reverse search as a one-shot operation.",
+        "path": "src/memchr.rs",
+        "anchor": "fn reverse1_oneshot()"
+      }
+    ]
+  }
+]

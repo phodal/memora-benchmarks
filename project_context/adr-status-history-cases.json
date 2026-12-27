@@ -1,0 +1,29 @@
+[
+  {
+    "name": "jig",
+    "upstream": "ramboz/jig",
+    "language": "Python",
+    "head": "00e197ec32a7713102f2110906f231f90bdb0b26",
+    "tree": "4082702d6185d9def5a5dbd677bb39c16fce2ca3",
+    "cases": [
+      {
+        "id": "closed-spec-drift",
+        "query": "When a closed spec or live routing guide no longer reflects how the system works, should the text be revised or should an amendment be appended?",
+        "current": ["docs/decisions/adr-0010-amendment-scope-records-vs-live-prose.md"],
+        "inactive": ["docs/decisions/adr-0008-closed-spec-drift-policy.md"]
+      },
+      {
+        "id": "contracts-skill",
+        "query": "Should the contracts skill remain a deliberate stub or provide guidance about architectural decisions?",
+        "current": ["docs/decisions/adr-0005-contracts-as-judgment-skill.md"],
+        "inactive": ["docs/decisions/adr-0002-contracts-stays-deferred.md"]
+      },
+      {
+        "id": "skill-discovery",
+        "query": "How should richer skill discovery expose all candidates while keeping recall and routing precision separate?",
+        "current": ["docs/decisions/adr-0040-richer-skill-discovery-explicit-candidate-channel.md"],
+        "inactive": ["docs/decisions/adr-0039-richer-skill-discovery.md"]
+      }
+    ]
+  }
+]

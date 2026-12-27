@@ -1,0 +1,33 @@
+[
+  {
+    "name": "minipass",
+    "upstream": "isaacs/minipass",
+    "tag": "v7.1.2",
+    "head": "1fc7b914533c367ac00a982051849add2169f641",
+    "tree": "10921b56242370486d0c32ba1d9ae61dcbdb577c",
+    "language": "TypeScript",
+    "cases": [
+      {
+        "id": "mp-nested-read",
+        "family": "test mapping",
+        "query": "Find the nested read test that writes two slices of a UTF-8 buffer and expects a decoded string from a paused stream.",
+        "path": "test/basic.ts",
+        "anchor": "t.test('buffer -> string'"
+      },
+      {
+        "id": "mp-test-concat",
+        "family": "test mapping",
+        "query": "Find the test where concat rejects when Minipass runs in object mode.",
+        "path": "test/collect.ts",
+        "anchor": "await t.rejects(a.concat(), new Error('cannot concat in objectMode'))"
+      },
+      {
+        "id": "mp-impl-concat",
+        "family": "implementation",
+        "query": "Locate the async concat implementation that rejects object mode before consuming the stream.",
+        "path": "src/index.ts",
+        "anchor": "async concat(): Promise<RType>"
+      }
+    ]
+  }
+]

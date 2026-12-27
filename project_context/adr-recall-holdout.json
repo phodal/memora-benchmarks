@@ -1,0 +1,20 @@
+[
+  {
+    "name": "osmates", "upstream": "osmates/osmates", "language": "Swift",
+    "head": "f076deecb1f3b0c6fa3a55bc13408d5f41b104f1",
+    "tree": "47af4614c53b5e2efc354ac53a81bc1400b7921e",
+    "cases": [
+      {"id": "osmates-reconnect", "query": "How should running virtual machines recover when the coordinating service exits and starts again?", "current": ["docs/adr/0010-workers-rejoin-a-restarted-daemon.md"], "inactive": []},
+      {"id": "osmates-save", "query": "How can we save disk and memory from an active guest without rebooting it?", "current": ["docs/adr/0013-live-snapshots.md"], "inactive": []}
+    ]
+  },
+  {
+    "name": "hatos", "upstream": "OpenHATOS/hatos", "language": "C",
+    "head": "c107f96592f88ef5c77d3f21891d28759a7c99cd",
+    "tree": "748dd718ae9cffb82978cb936b87e546bb14f5c5",
+    "cases": [
+      {"id": "hatos-proposed-browser", "query": "What project decision controls whether the Firefox browser ships in the immutable base image or as a separate Hat Rack package?", "current": [], "inactive": ["docs/adr/0004-firefox-as-a-hat-rack-package-outside-the-atomic-base.md"]},
+      {"id": "hatos-proposed-launcher", "query": "What project decision controls whether installed Hat Rack applications create launcher entries for the desktop?", "current": [], "inactive": ["docs/adr/0009-publish-hat-rack-desktop-entries-from-the-store.md"]}
+    ]
+  }
+]
