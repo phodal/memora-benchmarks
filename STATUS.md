@@ -63,3 +63,25 @@ not support declaring the overall acceptance goal complete. The remaining
 work is to validate natural task quality, independent decision recall, and
 cross-session state restoration with paired tasks that represent real session
 transitions while keeping private data and credentials out of the repository.
+
+## Qoder handoff pilot
+
+A paid pilot was run on December 27, 2026 using the clean PR binary at
+`0c6d5dca`, Qoder CLI with `DeepSeek-Flash`, and five public repositories across
+Python, Go, and JavaScript. Each repository had one full and one brief successor
+run. The sanitized numeric rows are in
+[`agent-continuity-qoder-2026-12-27.tsv`](project_context/agent-continuity-qoder-2026-12-27.tsv).
+
+- 9/10 strict end-to-end rows passed.
+- Recovery scored 107/110 required fields, or 97.3%.
+- Full handoff mode scored 52/55, or 94.5%.
+- Brief mode scored 55/55.
+- One full Kleur row failed because the predecessor captured only 6/9 required
+  fields. The successor still recovered 8/11 fields and found the current line.
+- Qoder reported no usable input or output token totals in these rows. Tool
+  bytes and provider context ratios remain separate measurements.
+
+This is a five-repository pilot, not a 100-session study. It is stronger than the
+offline preflight because an independent successor model session used the
+handoff tool, but the sample is too small to establish a general end-to-end
+success gate by itself.
