@@ -28,8 +28,7 @@ python3 /path/to/memora-benchmarks/project_context/navigation_structural.py \
 The script checks source locations against pinned public repository revisions.
 It may clone those revisions when no local fixture directory is supplied. Use
 `--fixtures` for an existing local fixture cache. The run emits TSV to stdout.
-The checked-in `navigation-repository-holdout.tsv` is the earlier baseline and
-`navigation-repository-holdout-after.tsv` records the current parser fix.
+The checked-in `navigation-repository-holdout.tsv` is the frozen replay result.
 
 ## Reproducing session-pair projections
 
