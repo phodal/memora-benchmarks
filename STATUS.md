@@ -108,26 +108,44 @@ success gate by itself.
 
 ## Qoder repeated-run cohort
 
-A follow-up run repeated the same five public repositories and two handoff modes
-for ten cohorts on December 27, 2026. The result is 100 independent predecessor
-and successor task pairs. The task notes are synthetic and the repository
-transitions are public. This is repeated execution evidence, not 100 naturally
-occurring user conversations.
+On December 27, 2026, Qoder CLI with DeepSeek-Flash ran ten repetitions of
+five public repository snapshots in two Memora handoff modes. This produced
+100 planned predecessor-to-successor trials. The runner started 100 predecessor
+sessions and 95 successor sessions, with 195 unique session IDs. Five trials
+ended before a handoff could be created and remain in the scoring denominator.
+The task notes and one-line changes between sessions are synthetic. This cohort
+measures repeatability on five scenarios.
 
-The sanitized rows are in
-[`agent-continuity-qoder-100-2026-12-27.tsv`](project_context/agent-continuity-qoder-100-2026-12-27.tsv).
+The [sanitized TSV](project_context/agent-continuity-qoder-100-2026-12-27.tsv)
+uses Memora commit `6e0fd969dc6a7cb87de6d2dc7205fcae6f7e3233`. To reproduce the
+procedure, build that revision and run the command below ten times from this
+repository with a fresh output directory each time. The command spends Qoder
+credits. Use Python 3.10 or later. Keep event files local.
 
-- 68/100 rows passed the strict end-to-end predicate.
-- Recovery scored 960/1,100 required fields, or 87.3%.
-- Full mode scored 483/550 recovery fields, or 87.8%. Brief mode scored
-  477/550, or 86.7%.
-- 99/100 predecessor captures were grounded. 89/100 successors recovered the
-  current source line and 91/100 recovered the validation status.
-- The measured tool-result bytes were 820,180 for predecessors and 1,881,938
-  for successors. Resume-tool output accounted for 349,905 successor bytes.
-- All 100 rows lack provider input and output token totals. These bytes are
-  transport measurements and cannot support a token-savings claim.
+```sh
+python3 project_context/agent_continuity.py \
+  --binary /path/to/memora/target/debug/memora \
+  --run-paid --out /tmp/memora-qoder-cohort-01
+```
 
-The cohort remains below the 90% critical recovery gate. The strict failures
-are useful for diagnosing prompt and handoff robustness, while the repeated
-public-repository setup still does not establish natural-session quality.
+| Mode | Strictly passed | Recovered fields | Successor tool-result bytes | Resume payload bytes |
+| --- | ---: | ---: | ---: | ---: |
+| Full handoff | 32/50 | 483/550 | 1,265,290 | 246,643 |
+| Brief handoff | 36/50 | 477/550 | 616,648 | 103,262 |
+| Total | 68/100 | 960/1,100 | 1,881,938 | 349,905 |
+
+- The 87.3% overall field recovery falls below the 90% gate. The current
+  source line was recovered in 89/100 trials and the validation status in
+  91/100. No successor explicitly reported the old validation as current.
+- Among parsed successor answers, 41 mismatches in progress, failed attempts,
+  and validation contained the expected text with extra material. In 36 of
+  those cases the only difference was the field label from the handoff summary.
+  The strict scores above retain those failures.
+- Brief mode emitted 51.3% fewer successor tool-result bytes in aggregate,
+  with slightly lower field recall. The 22 cohort-and-repository pairs where
+  both modes passed used 55.2% fewer successor tool-result bytes in brief mode
+  (257,141 vs. 573,843). This subset is selected after scoring and is a
+  diagnostic, so it cannot establish comparable-quality savings for the suite.
+- All trials lack usable provider input and output token totals. This study
+  compares two Memora modes. Establishing an end-to-end gain requires a
+  separately paired baseline with the same built-in tools and task state.
