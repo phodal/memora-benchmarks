@@ -170,3 +170,36 @@ python3 project_context/workitem_validation.py \
   --binary /path/to/memora/target/debug/memora \
   --fixtures /tmp/workitem-fixtures --fetch --failed-approaches
 ```
+
+## Navigation with a fixed response budget
+
+The [offline replay](project_context/navigation-equal-budget-pr288.tsv) uses
+the frozen navigation repository holdout and the PR #288 binary at
+`6e0fd969`. Both modes now have the same 4 KiB cap.
+
+| Mode | Top-3 | Response bytes |
+| --- | ---: | ---: |
+| Full source | 8/15 | 60,687 |
+| Source locations | 11/15 | 58,519 |
+
+Three of the four location misses were returned beyond rank 3. The remaining
+miss was present in the planned ranges but removed during budget selection.
+Increasing the location cap from 2 to 4 KiB recovered one Top-3 case. The
+combination of higher coverage and 3.6% fewer tool-result bytes at the same
+cap remains below both acceptance thresholds.
+
+```sh
+python3 project_context/navigation_structural.py \
+  --binary /path/to/memora/target/debug/memora \
+  --manifest project_context/navigation-repository-holdout.json \
+  --full-cap 4096 --location-cap 4096 --diagnose-tests --trace
+```
+
+Test whether the order in which the planner presents already selected ranges
+preserves the ranking of structural evidence. Keep the same ranges and caps
+first so the experiment isolates ordering. Check unrelated frozen navigation
+families before keeping a change. For project knowledge, measure supported
+current decisions and explicitly retired clauses separately from document
+retrieval. For continuity, compare the structured WorkItem payload with an
+equivalent baseline carrying the same predecessor facts, using a separate
+successor session and the same built-in tools in each arm.
