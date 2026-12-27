@@ -105,3 +105,29 @@ This is a five-repository pilot, not a 100-session study. It is stronger than th
 offline preflight because an independent successor model session used the
 handoff tool, but the sample is too small to establish a general end-to-end
 success gate by itself.
+
+## Qoder repeated-run cohort
+
+A follow-up run repeated the same five public repositories and two handoff modes
+for ten cohorts on December 27, 2026. The result is 100 independent predecessor
+and successor task pairs. The task notes are synthetic and the repository
+transitions are public. This is repeated execution evidence, not 100 naturally
+occurring user conversations.
+
+The sanitized rows are in
+[`agent-continuity-qoder-100-2026-12-27.tsv`](project_context/agent-continuity-qoder-100-2026-12-27.tsv).
+
+- 68/100 rows passed the strict end-to-end predicate.
+- Recovery scored 960/1,100 required fields, or 87.3%.
+- Full mode scored 483/550 recovery fields, or 87.8%. Brief mode scored
+  477/550, or 86.7%.
+- 99/100 predecessor captures were grounded. 89/100 successors recovered the
+  current source line and 91/100 recovered the validation status.
+- The measured tool-result bytes were 820,180 for predecessors and 1,881,938
+  for successors. Resume-tool output accounted for 349,905 successor bytes.
+- All 100 rows lack provider input and output token totals. These bytes are
+  transport measurements and cannot support a token-savings claim.
+
+The cohort remains below the 90% critical recovery gate. The strict failures
+are useful for diagnosing prompt and handoff robustness, while the repeated
+public-repository setup still does not establish natural-session quality.
