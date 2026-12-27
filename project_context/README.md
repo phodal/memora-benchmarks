@@ -185,6 +185,28 @@ transitions, and mismatched revisions. Keep the private metrics ledger, session
 ledger, and inference traces outside the repository. Share the report, which
 contains no session IDs or generated answers.
 
+### Deterministic current-source range replay
+
+The production handoff brief can derive current Git hunk coordinates without a
+model call. This replay creates a synthetic predecessor handoff for every
+published timeline, advances the checkout to the pinned successor commit, and
+checks that the brief contains the successor line for the changed task path.
+It sends no source text to a model and writes only numeric or public fixture
+coordinates.
+
+```sh
+python3 project_context/current_source_range_replay.py \
+  --binary /path/to/memora/target/debug/memora \
+  --manifest project_context/continuity-history-100.json \
+  --fixtures /path/to/continuity-public-history \
+  --output /tmp/current-source-range-replay.tsv
+```
+
+This is a locator check. It does not measure whether an agent performs the
+follow-up native read or whether the final task answer is correct.
+The checked-in [replay rows](current-source-range-replay.tsv) record the
+public scenario, expected current line, and hit flag without source text.
+
 The [completed run](continuity-history-100-summary.tsv) verified 300 distinct
 model sessions across the 100 timelines. The exact Read audit matched each
 native tool response to the pinned path, line, and quote. It reproduced the
