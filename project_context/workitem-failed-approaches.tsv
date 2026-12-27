@@ -1,0 +1,16 @@
+repository	language	phase	changing_input	stable_input	page_bytes	comparison_bytes	failed_approaches	progress_bytes
+log	Rust	clean_original	matching_committed_inputs	matching_committed_inputs	894	133	2	593
+log	Rust	dirty_original	working_tree_changed	matching_committed_inputs	889	128	2	593
+log	Rust	clean_successor	committed_inputs_changed	matching_committed_inputs	891	132	2	591
+click	Python	clean_original	matching_committed_inputs	matching_committed_inputs	908	133	2	600
+click	Python	dirty_original	working_tree_changed	matching_committed_inputs	903	128	2	600
+click	Python	clean_successor	committed_inputs_changed	matching_committed_inputs	905	132	2	598
+p-limit	JavaScript	clean_original	matching_committed_inputs	matching_committed_inputs	896	133	2	594
+p-limit	JavaScript	dirty_original	working_tree_changed	matching_committed_inputs	891	128	2	594
+p-limit	JavaScript	clean_successor	committed_inputs_changed	matching_committed_inputs	893	132	2	592
+qs	JavaScript	clean_original	matching_committed_inputs	matching_committed_inputs	890	133	2	591
+qs	JavaScript	dirty_original	working_tree_changed	matching_committed_inputs	885	128	2	591
+qs	JavaScript	clean_successor	committed_inputs_changed	matching_committed_inputs	887	132	2	589
+testify	Go	clean_original	matching_committed_inputs	matching_committed_inputs	928	133	2	610
+testify	Go	dirty_original	working_tree_changed	matching_committed_inputs	923	128	2	610
+testify	Go	clean_successor	committed_inputs_changed	matching_committed_inputs	925	132	2	608

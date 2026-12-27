@@ -149,3 +149,24 @@ python3 project_context/agent_continuity.py \
 - All trials lack usable provider input and output token totals. This study
   compares two Memora modes. Establishing an end-to-end gain requires a
   separately paired baseline with the same built-in tools and task state.
+
+## Structured WorkItem progress replay
+
+Memora [PR #289](https://github.com/phodal/memora/pull/289) delivers failed
+approaches and optional reasons through the existing immutable progress
+section. The PR adds no repository-specific retrieval rules. Its replay uses
+five pinned public repositories in four languages and synthetic predecessor
+notes. The five repositories overlap with the Qoder cohort only at Click.
+For each repository, the successor reads at the original commit, with a
+dirty captured input, and at the pinned successor commit.
+
+The [offline TSV](project_context/workitem-failed-approaches.tsv) records 30/30
+attempt entries preserved across 15 states. The two validation source states
+in each row matched the PR #288 control. The progress page ranged from 589 to
+610 bytes. No agent or hosted model was involved in this replay.
+
+```sh
+python3 project_context/workitem_validation.py \
+  --binary /path/to/memora/target/debug/memora \
+  --fixtures /tmp/workitem-fixtures --fetch --failed-approaches
+```
