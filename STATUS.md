@@ -69,6 +69,13 @@ contained the expected chain definitions. It is not a critical task-state
 recovery score. The checked-in artifacts therefore do not demonstrate the 90%
 critical task-state recovery gate.
 
+The separate `continuity-history-100` replay is stronger in execution count. It
+used 100 pinned public Git transitions and launched 300 distinct loopback model
+sessions, with 100 predecessor captures and two successors per timeline. The
+public commits and workspace transitions are real, while the task notes remain
+synthetic. This proves repeatable independent session execution, but it is not
+a study of 100 naturally occurring user conversations.
+
 ## Acceptance interpretation
 
 The current artifacts support reproducibility and failure analysis. They do
