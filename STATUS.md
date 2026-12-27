@@ -195,11 +195,44 @@ python3 project_context/navigation_structural.py \
   --full-cap 4096 --location-cap 4096 --diagnose-tests --trace
 ```
 
-Test whether the order in which the planner presents already selected ranges
-preserves the ranking of structural evidence. Keep the same ranges and caps
-first so the experiment isolates ordering. Check unrelated frozen navigation
-families before keeping a change. For project knowledge, measure supported
-current decisions and explicitly retired clauses separately from document
-retrieval. For continuity, compare the structured WorkItem payload with an
-equivalent baseline carrying the same predecessor facts, using a separate
-successor session and the same built-in tools in each arm.
+### Reordering the same ranges
+
+The [ordering replay](project_context/navigation-order-pr288.tsv) scores 36
+queries in both formats at 4 KiB, using the same PR #288 binary. For each
+response, the selected source intervals and their contents stay fixed. The
+replay changes only their order. Verification byte counts from the baseline
+are outside this comparison.
+
+| Suite | Full Top-3 | Locations Top-3 |
+| --- | ---: | ---: |
+| Structural development | 9/15 | 11/15 |
+| Repository holdout replay | 8/15 | 11/15 |
+| Go and TypeScript validation | 4/6 | 5/6 |
+
+The baseline matched planner priority for every labeled target. Giving
+definitions priority or fusing their ranks with the original order recovered
+no new Top-3 results. Prioritizing the first range per file lost one Top-3
+result in each format on development and recovered none. Keep the existing
+order.
+
+Of the nine location misses, eight reached the response below rank three,
+including five test mapping queries. One target was lost during packing.
+Full source had 13 misses at packing and two after it. Start with the test
+candidate scorer and distinguish direct evidence in the test from shared
+suite vocabulary. Earlier whole-test lexical ranking and body-only rank
+fusion did not generalize.
+
+```sh
+for suite in structural-cases repository-holdout adr-repositories-validation; do
+  python3 project_context/navigation_structural.py \
+    --binary /path/to/memora/target/debug/memora \
+    --manifest "project_context/navigation-$suite.json" \
+    --full-cap 4096 --location-cap 4096 --diagnose-order
+done
+```
+
+For project knowledge, measure supported current decisions and explicitly
+retired clauses separately from document retrieval. For continuity, compare
+the structured WorkItem payload with an equivalent baseline carrying the same
+predecessor facts, using a separate successor session and the same built-in
+tools in each arm.

@@ -13,9 +13,13 @@ import tempfile
 
 from lifecycle import checkout
 from adr_recall import checkout as checkout_revision
-from navigation import call, check_locations, inspect_response, rank, stage, task_server
+from navigation import (
+    call, check_locations, inspect_response, location_rank_diagnostics, priority_rank,
+    rank, stage, task_server,
+)
 
 MANIFEST = Path(__file__).with_name('navigation-structural-cases.json')
+ORDER_COLUMNS = ('planner_order_rank', 'definition_first_rank', 'fused_rank', 'distinct_first_rank')
 
 
 def anchored_cases(project, repo):
@@ -84,7 +88,7 @@ def test_search(binary, project, database, home, case, env):
     return {'target_in_indexed_test': indexed, 'lexical_search_rank': search_rank}
 
 
-def trace_rank(reader, case, position):
+def trace_rank(reader, case, position, payload=None):
     traces = [json.loads(line.removeprefix('memora.task ')) for line in reader
               if line.startswith('memora.task ')]
     if len(traces) != 1:
@@ -98,10 +102,19 @@ def trace_rank(reader, case, position):
          if trace['paths'][file] == case['path'] and start <= case['start'] <= end),
         0,
     )
-    return {'planner_stage': reached, 'planner_definition_rank': definition_rank}
+    result = {'planner_stage': reached, 'planner_definition_rank': definition_rank}
+    if payload is not None:
+        result['planner_order_rank'] = priority_rank(trace, payload['evidence'], case)
+        diagnostics = location_rank_diagnostics(trace, payload, case)
+        for key in ('definition_first_rank', 'fused_rank', 'distinct_first_rank'):
+            result[key] = diagnostics[key]
+        if any(bool(result[key]) != bool(position) for key in ORDER_COLUMNS):
+            raise ValueError(f'ordering changed target availability for {case["id"]}')
+    return result
 
 
-def replay(binary, project, root, cases, budgets, env, diagnose_tests, trace=False):
+def replay(binary, project, root, cases, budgets, env, diagnose_tests, trace=False,
+           diagnose_order=False):
     db, home = root / 'index.sqlite', root / 'home'
     with ExitStack() as files:
         options = {}
@@ -130,7 +143,8 @@ def replay(binary, project, root, cases, budgets, env, diagnose_tests, trace=Fal
                                rank=position, response_bytes=size, elapsed_ms=elapsed,
                                verified_top_three=verified, verification_bytes=read_bytes)
                     if trace:
-                        row.update(trace_rank(reader, case, position))
+                        row.update(trace_rank(reader, case, position,
+                                              payload if diagnose_order else None))
                     if diagnose_tests and case['family'] == 'test mapping':
                         if case['id'] not in diagnostics:
                             diagnostics[case['id']] = test_search(binary, project, db, home, case, env)
@@ -154,7 +168,10 @@ def main():
                         help='Compare test targets with the local index and lexical CLI search')
     parser.add_argument('--trace', action='store_true',
                         help='Record the planner stage and definition rank separately from wire rank')
+    parser.add_argument('--diagnose-order', action='store_true',
+                        help='Rank the same evidence ranges under alternative orders, without new retrieval')
     args = parser.parse_args()
+    args.trace |= args.diagnose_order
     encoded = args.manifest.read_bytes()
     digest = hashlib.sha256(encoded).hexdigest()
     columns = ['repo', 'language', 'head', 'manifest_sha256', 'case', 'family', 'mode', 'cap',
@@ -163,6 +180,8 @@ def main():
         columns.extend(['target_in_indexed_test', 'lexical_search_rank'])
     if args.trace:
         columns.extend(['planner_stage', 'planner_definition_rank'])
+    if args.diagnose_order:
+        columns.extend(ORDER_COLUMNS)
     writer = csv.DictWriter(sys.stdout, fieldnames=columns, delimiter='\t', lineterminator='\n')
     writer.writeheader()
     count = 0
@@ -180,7 +199,8 @@ def main():
             cases = list(anchored_cases(project, entry))
             count += len(cases)
             for row in replay(args.binary.resolve(), project, root, cases,
-                              (args.full_cap, args.location_cap), env, args.diagnose_tests, args.trace):
+                              (args.full_cap, args.location_cap), env, args.diagnose_tests,
+                              args.trace, args.diagnose_order):
                 writer.writerow(dict(repo=entry['name'], language=entry['language'],
                                      head=entry['head'], manifest_sha256=digest, **row))
                 sys.stdout.flush()

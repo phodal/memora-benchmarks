@@ -1,0 +1,7 @@
+suite	manifest_sha256	mode	cases	cap	response_bytes	baseline_top3	planner_order_top3	definition_first_top3	fused_top3	distinct_first_top3	budget_misses	selected_misses
+structural-cases	a4d8ebd3d82d34c42240c88768ce5fcf7871e8de3401f457f948995f57d72faf	full	15	4096	60370	9	9	9	9	8	6	0
+structural-cases	a4d8ebd3d82d34c42240c88768ce5fcf7871e8de3401f457f948995f57d72faf	locations	15	4096	58685	11	11	11	11	10	0	4
+repository-holdout	cc49c6335342b2dd92a2a490ce664a5e495f997e3a153f0e7c454378bd523328	full	15	4096	60687	8	8	8	8	8	5	2
+repository-holdout	cc49c6335342b2dd92a2a490ce664a5e495f997e3a153f0e7c454378bd523328	locations	15	4096	58519	11	11	11	11	11	1	3
+adr-repositories-validation	5e649bd633893bc605529ecd4c137751963b26a6ddb1e3d04d7d45bcaacfd8a6	full	6	4096	24127	4	4	4	4	4	2	0
+adr-repositories-validation	5e649bd633893bc605529ecd4c137751963b26a6ddb1e3d04d7d45bcaacfd8a6	locations	6	4096	22979	5	5	5	5	5	0	1
