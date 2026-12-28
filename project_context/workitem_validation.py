@@ -40,7 +40,7 @@ def load_fixture(case, fixtures, fetch):
     return repo
 
 
-def measure(binary, fixture, case, root, newline_overlay=None):
+def measure(binary, fixture, case, root, newline_overlay=None, *, failed_approaches=False):
     repo, db, home = root / "repo", root / "project.db", root / "home"
     git(root, "clone", "--quiet", "--shared", "--no-checkout", "--", fixture, repo)
     before, after = case["before"], case["after"]
@@ -52,11 +52,18 @@ def measure(binary, fixture, case, root, newline_overlay=None):
          "execution_ref": f"inspection-{i}", "source_commit": before, "input_paths": [path]}
         for i, path in enumerate((case["changed"], case["unchanged"]), start=1)
     ]
+    # Synthetic predecessor notes using only paths available at the capture snapshot.
+    attempts = [
+        {"approach": f"Review {case['changed']} in isolation",
+         "reason": "The review also covers a second file"},
+        {"approach": f"Use the earlier review of {case['unchanged']} as a substitute"},
+    ] if failed_approaches else []
+    progress = {"progress": {"failed_approaches": attempts}} if attempts else {}
     with server(binary, repo, db, home, *OPTIONS) as capture:
         prepared, _ = capture(
             "handoff.prepare", reason="agent_switch",
             work_item={"title": "Resume source inspection", "goal": "Recover prior check scope"},
-            context_request={"include_memory": False}, historical_validation=reports,
+            context_request={"include_memory": False}, historical_validation=reports, **progress,
         )
     immutable_content = [{"reported_at_handoff": row} for row in reports]
     handoff_id = prepared["handoff_id"]
@@ -66,6 +73,13 @@ def measure(binary, fixture, case, root, newline_overlay=None):
             started = time.perf_counter()
             reply, size = call("handoff.context", handoff_id=handoff_id, section="verification")
             elapsed_ms = round(1000 * (time.perf_counter() - started), 2)
+            progress_metrics = {}
+            if attempts:
+                page, progress_bytes = call("handoff.context", handoff_id=handoff_id, section="progress")
+                assert page["digest"] == prepared["context_pack"]["digest"]
+                assert page["content"]["provenance"] == "declared"
+                assert page["content"]["failed_approaches"] == attempts
+                progress_metrics = dict(failed_approaches=len(attempts), progress_bytes=progress_bytes)
         assert reply["digest"] == prepared["context_pack"]["digest"], reply
         assert reply["content"] == immutable_content, reply
         states = reply.pop("validation_sources")
@@ -76,7 +90,7 @@ def measure(binary, fixture, case, root, newline_overlay=None):
         return dict(repository=case["name"], language=case["language"], phase=phase,
                     changing_input=expected[0], stable_input=expected[1],
                     page_bytes=size, comparison_bytes=len(b',"validation_sources":') + len(field_only),
-                    elapsed_ms=elapsed_ms)
+                    elapsed_ms=elapsed_ms, **progress_metrics)
 
     matching = "matching_committed_inputs"
     assert git(repo, "rev-parse", "HEAD") == before and not git(repo, "status", "--porcelain")
@@ -129,6 +143,8 @@ def main():
     parser.add_argument("--fetch", action="store_true")
     parser.add_argument("--newline-overlay", choices=("legacy", "raw"),
                         help="Exercise a Git-clean CRLF checkout and check the selected comparator")
+    parser.add_argument("--failed-approaches", action="store_true",
+                        help="Also verify delivery of synthetic failed approaches in progress")
     args = parser.parse_args()
     if args.fetch:
         args.fixtures.mkdir(parents=True, exist_ok=True)
@@ -140,7 +156,7 @@ def main():
         fixture = load_fixture(case, args.fixtures.resolve(), args.fetch)
         with tempfile.TemporaryDirectory(prefix=f"memora-workitem-{case['name']}-") as tmp:
             results.extend(measure(args.binary.resolve(), fixture, case, Path(tmp).resolve(),
-                                   args.newline_overlay))
+                                   args.newline_overlay, failed_approaches=args.failed_approaches))
     writer = csv.DictWriter(sys.stdout, fieldnames=list(results[0]), delimiter="\t", lineterminator="\n")
     writer.writeheader()
     writer.writerows(results)
