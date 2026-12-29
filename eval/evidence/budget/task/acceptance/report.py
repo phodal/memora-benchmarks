@@ -123,7 +123,7 @@ def summarize(folder):
                             "avg_tokens": round(
                                 statistics.mean(int(r["tokens"]) for r in group), 1
                             ),
-                            "p50_ms": statistics.median(times),
+                            "p50_ms": round(statistics.median(times), 2),
                             "p95_ms": percentile(times, 0.95),
                         }
                     )
@@ -193,7 +193,7 @@ def timing(folder):
                         "arm": arm,
                         "run": run,
                         "n": len(selected),
-                        "p50_ms": statistics.median(times),
+                        "p50_ms": round(statistics.median(times), 2),
                         "p95_ms": percentile(times, 0.95),
                     }
                 )

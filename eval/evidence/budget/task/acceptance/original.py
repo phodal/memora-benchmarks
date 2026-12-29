@@ -17,7 +17,7 @@ PROMPT = (
 )
 
 
-def run(binary, repo, folder):
+def run(binary, repo, folder, output_limit=384):
     folder.mkdir(exist_ok=True)
     case = next(
         r for r in check.read(HERE.parent.parent / "cases.tsv") if r["id"] == "11"
@@ -28,7 +28,9 @@ def run(binary, repo, folder):
     ):
         file = folder / (arm + ".json")
         if not file.exists():
-            data = session(binary, repo, arm, 4096, PROMPT, 18985)
+            data = session(
+                binary, repo, arm, 4096, PROMPT, 18985, output_limit=output_limit
+            )
             file.write_text(json.dumps(data, ensure_ascii=False))
         data = json.loads(file.read_text())
         assert len(data["reads"]) <= 1
@@ -57,4 +59,4 @@ def run(binary, repo, folder):
 
 
 if __name__ == "__main__":
-    run(*[Path(arg).resolve() for arg in sys.argv[1:]])
+    run(*[Path(arg).resolve() for arg in sys.argv[1:4]], *map(int, sys.argv[4:]))

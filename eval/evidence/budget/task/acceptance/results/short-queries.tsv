@@ -1,0 +1,22 @@
+query	arm	hits	stages	tokens
+"""隐藏文件过滤经过哪些选项？"""	base	000	BBC	4094
+"""隐藏文件过滤 hidden file filter ignore hidden files option"""	base	111	+++	4093
+"""隐藏文件过滤 hidden file filter options"""	base	111	+++	4063
+"""hidden file filtering options hidden files filter"""	base	111	+++	4055
+"""hidden file filter options"""	base	111	+++	4047
+"""隐藏文件过滤"""	base	000	BBC	4094
+"""hidden file filtering options"""	base	111	+++	4096
+"""隐藏文件过滤经过哪些选项？"""	full	000	BBC	4094
+"""隐藏文件过滤 hidden file filter ignore hidden files option"""	full	111	+++	4093
+"""隐藏文件过滤 hidden file filter options"""	full	111	+++	4065
+"""hidden file filtering options hidden files filter"""	full	111	+++	4064
+"""hidden file filter options"""	full	111	+++	4078
+"""隐藏文件过滤"""	full	000	BBC	4094
+"""hidden file filtering options"""	full	111	+++	4096
+"""隐藏文件过滤经过哪些选项？"""	links-guard	000	BBC	4094
+"""隐藏文件过滤 hidden file filter ignore hidden files option"""	links-guard	111	+++	4093
+"""隐藏文件过滤 hidden file filter options"""	links-guard	111	+++	4063
+"""hidden file filtering options hidden files filter"""	links-guard	111	+++	4055
+"""hidden file filter options"""	links-guard	111	+++	4047
+"""隐藏文件过滤"""	links-guard	000	BBC	4094
+"""hidden file filtering options"""	links-guard	111	+++	4096

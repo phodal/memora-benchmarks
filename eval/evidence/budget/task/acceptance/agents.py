@@ -23,7 +23,7 @@ INSTRUCTION = {
 }
 
 
-def session(binary, repo, arm, first, prompt, port):
+def session(binary, repo, arm, first, prompt, port, *, output_limit=384):
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         home = root / "home"
@@ -46,7 +46,7 @@ def session(binary, repo, arm, first, prompt, port):
                     "models": {
                         MODEL: {
                             "name": MODEL,
-                            "limit": {"context": 24576, "output": 384},
+                            "limit": {"context": 24576, "output": output_limit},
                             "tool_call": True,
                         }
                     },
