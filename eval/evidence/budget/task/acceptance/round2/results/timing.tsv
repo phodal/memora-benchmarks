@@ -1,0 +1,1553 @@
+variant	key	kind	hits	ms	tokens	bytes	ranges	paths	source_lines	repo	arm	block	repeat
+task-4096	ignore1en	S	11	413.1	4084	15439	30	8	307	ignore	base	0	1
+task-4096	ignore1zh	S	11	253.7	4094	15493	39	8	273	ignore	base	0	1
+task-4096	ignore2en	S	11	256.1	4093	14491	38	8	259	ignore	base	0	1
+task-4096	ignore2zh	S	11	257.1	4090	14684	36	7	270	ignore	base	0	1
+task-4096	ignore3en	S	11	238.9	4096	14765	24	7	306	ignore	base	0	1
+task-4096	ignore3zh	S	00	256.7	4095	14541	40	7	246	ignore	base	0	1
+task-4096	ignore4en	S	11	236.5	4090	15015	38	7	252	ignore	base	0	1
+task-4096	ignore4zh	S	00	297.1	4085	14360	29	8	274	ignore	base	0	1
+task-4096	ignore5en	S	11	233.5	4094	14679	41	8	260	ignore	base	0	1
+task-4096	ignore5zh	S	11	268.9	4093	14765	42	7	250	ignore	base	0	1
+task-4096	ignore6en	S	11	239.6	4056	14685	43	5	256	ignore	base	0	1
+task-4096	ignore6zh	S	11	264.7	4096	14745	44	8	256	ignore	base	0	1
+task-4096	ignore7en	S	11	265.0	4083	14826	34	7	270	ignore	base	0	1
+task-4096	ignore7zh	S	11	261.4	4085	14510	39	7	243	ignore	base	0	1
+task-4096	ignore8en	S	00	258.1	4092	15572	29	6	319	ignore	base	0	1
+task-4096	ignore8zh	S	00	262.8	4092	14934	33	7	285	ignore	base	0	1
+task-4096	ignore9en	S	11	227.4	4088	14604	40	7	265	ignore	base	0	1
+task-4096	ignore9zh	S	11	239.8	4071	14752	37	5	272	ignore	base	0	1
+task-4096	ignore10en	S	11	224.5	4025	15163	32	6	298	ignore	base	0	1
+task-4096	ignore10zh	S	00	286.7	4058	15017	38	7	259	ignore	base	0	1
+task-4096	ignore11en	X	111	349.2	4055	14606	32	7	264	ignore	base	0	1
+task-4096	ignore11zh	X	110	235.2	4095	14721	43	8	233	ignore	base	0	1
+task-4096	ignore12en	C	111	220.1	4046	14239	43	8	222	ignore	base	0	1
+task-4096	ignore12zh	C	011	241.1	4086	14852	44	7	230	ignore	base	0	1
+task-4096	ignore13en	X	001	225.2	4074	15258	34	7	264	ignore	base	0	1
+task-4096	ignore13zh	X	001	244.8	4091	15180	41	8	257	ignore	base	0	1
+task-4096	ignore14en	C	011	207.1	4053	14699	43	6	216	ignore	base	0	1
+task-4096	ignore14zh	C	011	231.1	4064	14846	43	7	239	ignore	base	0	1
+task-4096	ignore15en	X	111	210.8	4094	14807	46	7	228	ignore	base	0	1
+task-4096	ignore15zh	X	111	287.7	4094	14843	47	8	232	ignore	base	0	1
+task-4096	ignore16en	C	111	259.1	4095	14644	45	8	220	ignore	base	0	1
+task-4096	ignore16zh	C	111	288.1	4095	14907	45	7	231	ignore	base	0	1
+task-4096	ignore17en	X	111	259.4	4093	15011	40	6	242	ignore	base	0	1
+task-4096	ignore17zh	X	111	279.7	4096	15156	40	7	251	ignore	base	0	1
+task-4096	ignore18en	C	111	413.5	4096	15170	41	6	242	ignore	base	0	1
+task-4096	ignore18zh	C	111	228.1	4088	15292	42	7	244	ignore	base	0	1
+task-4096	ignore19en	X	000	237.7	4074	15165	33	6	272	ignore	base	0	1
+task-4096	ignore19zh	X	111	379.4	4094	14738	48	7	229	ignore	base	0	1
+task-4096	ignore20en	C	011	288.0	4096	14811	43	6	235	ignore	base	0	1
+task-4096	ignore20zh	C	111	393.2	4091	14935	47	7	228	ignore	base	0	1
+task-4096	ignore21en	X	111	727.1	4093	15324	39	5	257	ignore	base	0	1
+task-4096	ignore21zh	X	000	1090.8	4021	14688	38	8	250	ignore	base	0	1
+task-4096	ignore22en	C	111	549.7	4082	14936	44	6	210	ignore	base	0	1
+task-4096	ignore22zh	C	011	1257.2	4079	15001	41	7	241	ignore	base	0	1
+task-4096	ignore23en	X	111	569.3	4053	14790	39	7	235	ignore	base	0	1
+task-4096	ignore23zh	X	000	293.0	4056	14862	41	8	245	ignore	base	0	1
+task-4096	ignore24en	C	111	569.3	4092	14589	45	7	214	ignore	base	0	1
+task-4096	ignore24zh	C	011	626.4	4077	15135	42	7	251	ignore	base	0	1
+task-4096	ignore25en	X	111	1202.7	4092	15448	44	7	245	ignore	base	0	1
+task-4096	ignore25zh	X	000	818.9	4093	14940	47	8	232	ignore	base	0	1
+task-4096	ignore26en	C	111	520.8	4094	14904	47	7	232	ignore	base	0	1
+task-4096	ignore26zh	C	010	314.3	4094	15069	44	7	242	ignore	base	0	1
+task-4096	ignore27en	X	001	532.9	4093	15265	38	7	244	ignore	base	0	1
+task-4096	ignore27zh	X	111	564.2	4089	14940	44	8	241	ignore	base	0	1
+task-4096	ignore28en	C	011	323.4	4096	15023	44	5	223	ignore	base	0	1
+task-4096	ignore28zh	C	111	688.7	4086	15111	38	8	259	ignore	base	0	1
+task-4096	ignore29en	X	111	296.4	4096	15291	31	6	296	ignore	base	0	1
+task-4096	ignore29zh	X	111	327.0	4089	15325	35	8	283	ignore	base	0	1
+task-4096	ignore30en	X	111	249.8	4095	14876	39	7	247	ignore	base	0	1
+task-4096	ignore30zh	X	111	246.4	4095	14559	41	6	229	ignore	base	0	1
+task-4096	ignore31en	X	001	247.3	4091	14901	42	8	241	ignore	base	0	1
+task-4096	ignore31zh	X	001	289.8	4091	14467	44	8	230	ignore	base	0	1
+task-4096	ignore32en	X	111	276.3	4096	14660	37	6	241	ignore	base	0	1
+task-4096	ignore32zh	X	001	477.0	4093	14560	43	8	231	ignore	base	0	1
+task-4096	ignore33en	X	111	359.1	4037	14688	40	8	264	ignore	base	0	1
+task-4096	ignore33zh	X	110	585.5	4096	14517	40	6	242	ignore	base	0	1
+task-4096	ignore34en	X	000	510.6	4092	15195	35	6	267	ignore	base	0	1
+task-4096	ignore34zh	X	000	395.6	4093	14641	37	6	250	ignore	base	0	1
+task-4096	ignore35en	X	111	745.0	4092	15025	40	8	275	ignore	base	0	1
+task-4096	ignore35zh	X	000	1055.5	4065	14344	32	7	279	ignore	base	0	1
+task-4096	ignore36en	X	111	612.5	4087	14865	37	8	271	ignore	base	0	1
+task-4096	ignore36zh	X	101	733.3	4092	15689	38	8	251	ignore	base	0	1
+task-4096	ignore37en	X	111	1166.0	4092	14655	45	6	244	ignore	base	0	1
+task-4096	ignore37zh	X	111	977.8	4095	14518	44	7	242	ignore	base	0	1
+task-4096	ignore38en	X	110	895.1	4096	14736	46	6	235	ignore	base	0	1
+task-4096	ignore38zh	X	110	1463.7	4096	14904	43	9	244	ignore	base	0	1
+task-4096	ignore39en	X	011	640.1	4079	14491	38	7	260	ignore	base	0	1
+task-4096	ignore39zh	X	011	389.8	4095	14963	37	7	278	ignore	base	0	1
+task-4096	ignore40en	C	111	430.6	4060	15174	39	7	274	ignore	base	0	1
+task-4096	ignore40zh	C	010	333.2	4065	15214	39	6	260	ignore	base	0	1
+task-4096	ignore41en	I	111	214.5	4095	14303	37	7	278	ignore	base	0	1
+task-4096	ignore41zh	I	111	332.9	4081	14716	40	6	254	ignore	base	0	1
+task-4096	ignore42en	I	111	220.7	4066	14137	40	7	267	ignore	base	0	1
+task-4096	ignore42zh	I	111	665.4	4060	14563	39	6	260	ignore	base	0	1
+task-4096	ignore43en	I	111	310.5	4065	14585	31	7	309	ignore	base	0	1
+task-4096	ignore43zh	I	111	547.6	4062	14698	35	6	274	ignore	base	0	1
+task-4096	ignore44en	I	111	1000.1	4096	14487	34	7	293	ignore	base	0	1
+task-4096	ignore44zh	I	111	814.1	4092	14404	37	6	281	ignore	base	0	1
+task-4096	ignore45en	I	111	506.0	4090	14702	31	7	294	ignore	base	0	1
+task-4096	ignore45zh	I	111	352.5	4095	14537	34	7	290	ignore	base	0	1
+task-4096	ignore46en	I	111	280.1	4057	14359	41	7	252	ignore	base	0	1
+task-4096	ignore46zh	I	111	307.6	4029	14460	39	5	253	ignore	base	0	1
+task-4096	ignore47en	I	111	348.9	4050	14047	43	7	251	ignore	base	0	1
+task-4096	ignore47zh	I	111	316.5	4092	14680	40	6	272	ignore	base	0	1
+task-4096	ignore48en	I	111	379.0	4067	14352	32	8	293	ignore	base	0	1
+task-4096	ignore48zh	I	011	977.6	4090	14471	41	8	256	ignore	base	0	1
+task-4096	ignore49en	I	111	289.3	4089	15114	39	7	273	ignore	base	0	1
+task-4096	ignore49zh	I	111	776.2	4094	15164	37	8	287	ignore	base	0	1
+task-4096	ignore50en	I	111	465.6	4053	15123	31	7	294	ignore	base	0	1
+task-4096	ignore50zh	I	110	367.2	4095	15577	33	8	297	ignore	base	0	1
+task-4096	ignore51en	T	111	1108.5	4091	14925	33	8	279	ignore	base	0	1
+task-4096	ignore51zh	T	111	748.8	4074	14569	24	9	303	ignore	base	0	1
+task-4096	ignore52en	T	111	895.2	4089	15130	32	8	285	ignore	base	0	1
+task-4096	ignore52zh	T	111	783.4	4062	14586	25	10	295	ignore	base	0	1
+task-4096	ignore53en	T	111	225.8	4091	14489	37	8	277	ignore	base	0	1
+task-4096	ignore53zh	T	111	322.6	4094	14222	29	8	278	ignore	base	0	1
+task-4096	ignore54en	T	111	449.6	4054	13859	28	7	262	ignore	base	0	1
+task-4096	ignore54zh	T	111	395.8	4083	13848	30	8	254	ignore	base	0	1
+task-4096	ignore55en	T	111	323.3	4086	14315	33	9	257	ignore	base	0	1
+task-4096	ignore55zh	T	111	773.1	4095	14338	29	9	280	ignore	base	0	1
+task-4096	ignore56en	T	111	1156.7	4067	14659	35	8	275	ignore	base	0	1
+task-4096	ignore56zh	T	011	696.2	4072	13923	26	7	255	ignore	base	0	1
+task-4096	ignore57en	T	111	429.4	4094	14937	39	7	239	ignore	base	0	1
+task-4096	ignore57zh	T	000	352.0	4092	14297	35	8	259	ignore	base	0	1
+task-4096	ignore58en	T	011	232.8	4095	14838	43	8	230	ignore	base	0	1
+task-4096	ignore58zh	T	000	261.0	4094	14688	42	8	232	ignore	base	0	1
+task-4096	ignore59en	T	011	194.7	4088	14702	28	6	290	ignore	base	0	1
+task-4096	ignore59zh	T	011	291.8	4079	15493	25	6	327	ignore	base	0	1
+task-4096	ignore60en	T	011	1036.2	4096	14354	33	7	249	ignore	base	0	1
+task-4096	ignore60zh	T	011	488.2	4071	14560	25	8	288	ignore	base	0	1
+task-4096	ignore61en	T	111	288.3	4095	14504	40	8	240	ignore	base	0	1
+task-4096	ignore61zh	T	111	405.7	4096	14556	44	8	222	ignore	base	0	1
+task-4096	ignore62en	T	111	246.9	4092	14761	43	9	244	ignore	base	0	1
+task-4096	ignore62zh	T	011	314.4	4096	14182	43	6	212	ignore	base	0	1
+task-4096	ignore63en	T	011	327.5	4090	14408	40	9	226	ignore	base	0	1
+task-4096	ignore63zh	T	000	417.6	4081	14651	32	8	274	ignore	base	0	1
+task-4096	ignore64en	T	011	270.0	4069	13802	16	6	286	ignore	base	0	1
+task-4096	ignore64zh	T	011	330.1	4054	13681	19	5	275	ignore	base	0	1
+task-4096	ignore65en	T	011	245.7	4094	15283	28	9	308	ignore	base	0	1
+task-4096	ignore65zh	T	011	297.3	4092	15031	28	9	314	ignore	base	0	1
+task-4096	ignore66en	H	1111	234.8	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore66zh	H	1110	231.1	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore67en	H	1111	213.1	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore67zh	H	1000	238.0	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore68en	H	1010	211.4	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore68zh	H	1001	226.3	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore69en	H	1100	210.1	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore69zh	H	1000	264.4	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore70en	H	1100	249.5	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore70zh	H	1000	301.6	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore71en	H	1110	334.2	4094	14850	39	8	257	ignore	base	0	1
+task-4096	ignore71zh	H	1000	264.2	4094	14862	40	6	248	ignore	base	0	1
+task-4096	ignore72en	H	1111	230.4	4092	14539	39	8	245	ignore	base	0	1
+task-4096	ignore72zh	H	-000	213.4	4095	15165	31	6	267	ignore	base	0	1
+task-4096	ignore73en	H	1111	232.0	4096	14626	37	8	275	ignore	base	0	1
+task-4096	ignore73zh	H	0000	254.3	4095	15129	35	7	276	ignore	base	0	1
+task-4096	ignore74en	H	1110	262.5	4055	14945	34	6	275	ignore	base	0	1
+task-4096	ignore74zh	H	1000	282.3	4095	15225	41	7	256	ignore	base	0	1
+task-4096	ignore75en	H	0111	336.4	4094	15191	32	6	297	ignore	base	0	1
+task-4096	ignore75zh	H	0011	304.4	4095	15333	36	8	287	ignore	base	0	1
+task-4096	ignore76en	N		318.2	4037	15189	34	8	267	ignore	base	0	1
+task-4096	ignore76zh	N		261.9	4096	14996	36	6	259	ignore	base	0	1
+task-4096	ignore77en	N		281.6	4085	14563	41	7	229	ignore	base	0	1
+task-4096	ignore77zh	N		265.4	4066	14732	42	6	236	ignore	base	0	1
+task-4096	ignore78en	N		263.0	4034	14310	34	8	232	ignore	base	0	1
+task-4096	ignore78zh	N		267.0	4092	14880	40	7	245	ignore	base	0	1
+task-4096	ignore79en	N		238.5	4061	14611	35	6	258	ignore	base	0	1
+task-4096	ignore79zh	N		368.7	4046	15095	36	5	260	ignore	base	0	1
+task-4096	ignore80en	N		305.0	4069	15064	35	7	259	ignore	base	0	1
+task-4096	ignore80zh	N		282.2	4096	14800	34	4	253	ignore	base	0	1
+task-4096	ignore1en	S	11	335.0	4094	14607	27	8	260	ignore	full	1	1
+task-4096	ignore1zh	S	11	565.3	4091	14320	38	7	216	ignore	full	1	1
+task-4096	ignore2en	S	11	470.8	4096	13706	30	8	233	ignore	full	1	1
+task-4096	ignore2zh	S	11	553.4	4071	13727	27	7	239	ignore	full	1	1
+task-4096	ignore3en	S	11	271.3	4090	13781	23	6	250	ignore	full	1	1
+task-4096	ignore3zh	S	00	367.2	4093	13814	36	7	213	ignore	full	1	1
+task-4096	ignore4en	S	11	411.2	4093	14354	32	7	225	ignore	full	1	1
+task-4096	ignore4zh	S	00	279.2	4071	13521	25	8	237	ignore	full	1	1
+task-4096	ignore5en	S	11	290.4	4095	14055	37	7	219	ignore	full	1	1
+task-4096	ignore5zh	S	11	544.4	4092	13917	40	6	199	ignore	full	1	1
+task-4096	ignore6en	S	11	340.6	4055	13921	37	5	222	ignore	full	1	1
+task-4096	ignore6zh	S	11	291.1	4096	13895	40	8	214	ignore	full	1	1
+task-4096	ignore7en	S	11	285.0	4086	13963	28	7	241	ignore	full	1	1
+task-4096	ignore7zh	S	11	253.8	4089	13679	36	6	202	ignore	full	1	1
+task-4096	ignore8en	S	00	228.0	4095	14416	29	6	248	ignore	full	1	1
+task-4096	ignore8zh	S	00	260.0	4093	14252	29	7	240	ignore	full	1	1
+task-4096	ignore9en	S	11	203.2	4093	13734	33	7	229	ignore	full	1	1
+task-4096	ignore9zh	S	11	275.3	4093	13772	33	5	224	ignore	full	1	1
+task-4096	ignore10en	S	11	222.6	4070	14313	28	6	245	ignore	full	1	1
+task-4096	ignore10zh	S	00	279.4	4058	13761	36	7	207	ignore	full	1	1
+task-4096	ignore11en	X	111	341.2	4049	13752	27	7	222	ignore	full	1	1
+task-4096	ignore11zh	X	111	611.1	4094	14219	46	8	179	ignore	full	1	1
+task-4096	ignore12en	C	111	1351.3	4048	13700	34	8	200	ignore	full	1	1
+task-4096	ignore12zh	C	011	415.6	4080	14126	39	7	199	ignore	full	1	1
+task-4096	ignore13en	X	111	241.0	4088	14447	38	6	206	ignore	full	1	1
+task-4096	ignore13zh	X	111	245.6	4082	14563	44	8	199	ignore	full	1	1
+task-4096	ignore14en	C	011	221.0	4093	14253	40	6	183	ignore	full	1	1
+task-4096	ignore14zh	C	111	397.5	4070	14287	38	7	209	ignore	full	1	1
+task-4096	ignore15en	X	111	545.1	4096	14160	40	7	196	ignore	full	1	1
+task-4096	ignore15zh	X	111	331.9	4096	14232	42	8	195	ignore	full	1	1
+task-4096	ignore16en	C	111	468.5	4093	13966	40	8	188	ignore	full	1	1
+task-4096	ignore16zh	C	111	712.8	4058	14141	38	7	203	ignore	full	1	1
+task-4096	ignore17en	X	111	881.3	4077	14212	37	6	202	ignore	full	1	1
+task-4096	ignore17zh	X	111	619.0	4071	14299	39	7	201	ignore	full	1	1
+task-4096	ignore18en	C	111	280.6	4090	14242	38	6	200	ignore	full	1	1
+task-4096	ignore18zh	C	111	695.0	4078	14498	36	7	213	ignore	full	1	1
+task-4096	ignore19en	X	111	316.1	4036	14189	38	5	202	ignore	full	1	1
+task-4096	ignore19zh	X	111	340.6	4096	14180	45	7	191	ignore	full	1	1
+task-4096	ignore20en	C	111	236.5	4088	14245	39	6	199	ignore	full	1	1
+task-4096	ignore20zh	C	111	415.1	4095	14396	41	7	201	ignore	full	1	1
+task-4096	ignore21en	X	111	462.6	4062	14450	37	5	208	ignore	full	1	1
+task-4096	ignore21zh	X	111	1149.5	4075	14391	42	8	199	ignore	full	1	1
+task-4096	ignore22en	C	111	818.7	4096	14470	39	6	199	ignore	full	1	1
+task-4096	ignore22zh	C	111	903.5	4096	14441	38	7	210	ignore	full	1	1
+task-4096	ignore23en	X	111	468.4	4092	14386	39	7	207	ignore	full	1	1
+task-4096	ignore23zh	X	111	358.0	4087	14424	44	8	199	ignore	full	1	1
+task-4096	ignore24en	C	111	277.0	4096	14163	43	7	179	ignore	full	1	1
+task-4096	ignore24zh	C	111	443.0	4053	14222	40	7	207	ignore	full	1	1
+task-4096	ignore25en	X	111	633.8	4072	14720	36	7	219	ignore	full	1	1
+task-4096	ignore25zh	X	000	365.0	4095	14138	42	8	199	ignore	full	1	1
+task-4096	ignore26en	C	111	223.8	4089	14234	45	7	188	ignore	full	1	1
+task-4096	ignore26zh	C	010	520.3	4058	14274	38	7	206	ignore	full	1	1
+task-4096	ignore27en	X	000	722.7	4092	14406	32	7	217	ignore	full	1	1
+task-4096	ignore27zh	X	111	485.7	4068	14223	38	8	211	ignore	full	1	1
+task-4096	ignore28en	C	011	268.7	4095	14409	35	5	206	ignore	full	1	1
+task-4096	ignore28zh	C	111	269.7	4075	14195	38	8	210	ignore	full	1	1
+task-4096	ignore29en	X	110	306.5	3988	13914	35	6	219	ignore	full	1	1
+task-4096	ignore29zh	X	110	276.1	4084	14804	41	8	214	ignore	full	1	1
+task-4096	ignore30en	X	110	216.5	4096	13966	37	7	196	ignore	full	1	1
+task-4096	ignore30zh	X	111	225.6	4094	13849	35	6	203	ignore	full	1	1
+task-4096	ignore31en	X	101	312.2	4092	14137	38	8	206	ignore	full	1	1
+task-4096	ignore31zh	X	001	312.9	4096	13958	41	7	194	ignore	full	1	1
+task-4096	ignore32en	X	101	202.4	4096	13865	36	6	191	ignore	full	1	1
+task-4096	ignore32zh	X	001	256.5	4090	13892	34	8	217	ignore	full	1	1
+task-4096	ignore33en	X	111	339.0	4091	14162	36	8	227	ignore	full	1	1
+task-4096	ignore33zh	X	110	535.0	4084	14154	36	5	208	ignore	full	1	1
+task-4096	ignore34en	X	000	576.4	4091	14373	35	6	212	ignore	full	1	1
+task-4096	ignore34zh	X	000	354.9	4092	13846	32	6	221	ignore	full	1	1
+task-4096	ignore35en	X	111	286.0	4095	14275	37	8	230	ignore	full	1	1
+task-4096	ignore35zh	X	000	323.6	4034	13346	29	7	234	ignore	full	1	1
+task-4096	ignore36en	X	111	281.6	4095	14054	33	8	235	ignore	full	1	1
+task-4096	ignore36zh	X	101	264.7	4094	14170	37	8	214	ignore	full	1	1
+task-4096	ignore37en	X	111	255.2	4094	13991	39	6	209	ignore	full	1	1
+task-4096	ignore37zh	X	111	284.0	4096	13847	37	6	219	ignore	full	1	1
+task-4096	ignore38en	X	110	240.0	4092	14038	39	6	208	ignore	full	1	1
+task-4096	ignore38zh	X	110	283.0	4094	14178	39	9	207	ignore	full	1	1
+task-4096	ignore39en	X	011	265.9	4092	13800	36	7	218	ignore	full	1	1
+task-4096	ignore39zh	X	011	348.4	4095	14108	33	7	227	ignore	full	1	1
+task-4096	ignore40en	C	111	326.1	4090	14365	34	7	238	ignore	full	1	1
+task-4096	ignore40zh	C	110	266.8	4039	14100	36	6	216	ignore	full	1	1
+task-4096	ignore41en	I	111	273.5	4091	13464	32	7	233	ignore	full	1	1
+task-4096	ignore41zh	I	111	267.6	4091	13861	37	6	214	ignore	full	1	1
+task-4096	ignore42en	I	111	257.7	4064	13415	34	7	226	ignore	full	1	1
+task-4096	ignore42zh	I	111	437.9	4091	13904	33	6	235	ignore	full	1	1
+task-4096	ignore43en	I	111	596.9	4096	13662	29	7	243	ignore	full	1	1
+task-4096	ignore43zh	I	111	458.4	4068	13869	30	6	232	ignore	full	1	1
+task-4096	ignore44en	I	111	377.3	4087	13614	29	7	242	ignore	full	1	1
+task-4096	ignore44zh	I	111	285.6	4088	13698	29	6	246	ignore	full	1	1
+task-4096	ignore45en	I	111	225.8	4094	13925	27	7	251	ignore	full	1	1
+task-4096	ignore45zh	I	111	300.6	4081	13778	29	7	245	ignore	full	1	1
+task-4096	ignore46en	I	111	316.3	4092	13757	38	7	212	ignore	full	1	1
+task-4096	ignore46zh	I	111	444.7	4084	13774	36	5	208	ignore	full	1	1
+task-4096	ignore47en	I	111	406.9	4094	13449	37	7	220	ignore	full	1	1
+task-4096	ignore47zh	I	111	375.6	4072	13839	33	6	238	ignore	full	1	1
+task-4096	ignore48en	I	111	327.7	4090	13341	28	8	248	ignore	full	1	1
+task-4096	ignore48zh	I	011	551.8	4086	13605	33	8	230	ignore	full	1	1
+task-4096	ignore49en	I	111	238.9	4086	14092	31	7	237	ignore	full	1	1
+task-4096	ignore49zh	I	100	280.9	4096	14284	31	8	248	ignore	full	1	1
+task-4096	ignore50en	I	111	269.6	4089	14195	24	7	258	ignore	full	1	1
+task-4096	ignore50zh	I	110	300.9	4086	14479	26	8	258	ignore	full	1	1
+task-4096	ignore51en	T	111	677.4	4089	14026	30	8	235	ignore	full	1	1
+task-4096	ignore51zh	T	111	1073.0	4077	13686	24	9	254	ignore	full	1	1
+task-4096	ignore52en	T	111	470.6	4079	13967	27	8	237	ignore	full	1	1
+task-4096	ignore52zh	T	111	585.8	4077	13683	23	9	251	ignore	full	1	1
+task-4096	ignore53en	T	111	262.2	4070	13670	26	8	262	ignore	full	1	1
+task-4096	ignore53zh	T	111	423.2	4069	13158	18	7	257	ignore	full	1	1
+task-4096	ignore54en	T	111	261.4	4089	13463	27	7	227	ignore	full	1	1
+task-4096	ignore54zh	T	111	336.8	4090	13232	26	8	228	ignore	full	1	1
+task-4096	ignore55en	T	111	436.2	4090	13421	30	8	214	ignore	full	1	1
+task-4096	ignore55zh	T	111	407.5	4090	13261	25	8	238	ignore	full	1	1
+task-4096	ignore56en	T	111	468.0	4073	13870	32	8	231	ignore	full	1	1
+task-4096	ignore56zh	T	011	427.0	4081	13130	24	7	215	ignore	full	1	1
+task-4096	ignore57en	T	011	260.0	4091	14234	36	7	199	ignore	full	1	1
+task-4096	ignore57zh	T	000	260.6	4094	13648	30	6	222	ignore	full	1	1
+task-4096	ignore58en	T	011	217.7	4049	13875	39	8	187	ignore	full	1	1
+task-4096	ignore58zh	T	000	264.8	4093	14008	38	8	198	ignore	full	1	1
+task-4096	ignore59en	T	011	281.0	4091	14139	27	6	244	ignore	full	1	1
+task-4096	ignore59zh	T	011	250.8	4088	14491	20	6	281	ignore	full	1	1
+task-4096	ignore60en	T	011	287.4	4096	13557	30	7	212	ignore	full	1	1
+task-4096	ignore60zh	T	011	283.0	4076	13576	22	8	242	ignore	full	1	1
+task-4096	ignore61en	T	111	269.0	4095	13721	36	8	199	ignore	full	1	1
+task-4096	ignore61zh	T	111	348.8	4093	13836	38	8	196	ignore	full	1	1
+task-4096	ignore62en	T	111	244.8	4088	14090	39	9	202	ignore	full	1	1
+task-4096	ignore62zh	T	011	300.1	4095	13688	39	6	188	ignore	full	1	1
+task-4096	ignore63en	T	011	263.3	4096	13778	36	9	196	ignore	full	1	1
+task-4096	ignore63zh	T	000	325.2	4086	13860	29	8	228	ignore	full	1	1
+task-4096	ignore64en	T	011	265.8	4081	12892	14	6	229	ignore	full	1	1
+task-4096	ignore64zh	T	011	249.7	4096	13000	17	5	224	ignore	full	1	1
+task-4096	ignore65en	T	011	230.7	4095	14404	20	9	280	ignore	full	1	1
+task-4096	ignore65zh	T	011	271.6	4072	14003	24	9	265	ignore	full	1	1
+task-4096	ignore66en	H	1110	545.8	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore66zh	H	1110	381.1	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore67en	H	1111	289.4	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore67zh	H	1000	368.7	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore68en	H	1000	313.9	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore68zh	H	1001	360.4	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore69en	H	1111	459.7	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore69zh	H	1000	373.2	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore70en	H	1000	275.6	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore70zh	H	1000	376.4	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore71en	H	1110	261.7	4094	13998	36	8	208	ignore	full	1	1
+task-4096	ignore71zh	H	1000	278.8	4088	14209	36	6	214	ignore	full	1	1
+task-4096	ignore72en	H	1111	266.2	4096	14014	37	8	212	ignore	full	1	1
+task-4096	ignore72zh	H	-000	254.7	4090	14267	29	6	221	ignore	full	1	1
+task-4096	ignore73en	H	1111	313.9	4096	13843	33	8	231	ignore	full	1	1
+task-4096	ignore73zh	H	0000	260.6	4096	14311	30	7	236	ignore	full	1	1
+task-4096	ignore74en	H	1110	425.1	4093	14144	31	6	229	ignore	full	1	1
+task-4096	ignore74zh	H	0000	337.5	4073	14236	35	7	215	ignore	full	1	1
+task-4096	ignore75en	H	0111	260.1	4086	14353	28	6	252	ignore	full	1	1
+task-4096	ignore75zh	H	0011	276.9	4088	14197	32	7	240	ignore	full	1	1
+task-4096	ignore76en	N		190.9	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore76zh	N		203.3	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore77en	N		466.6	4094	13795	37	7	195	ignore	full	1	1
+task-4096	ignore77zh	N		358.0	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore78en	N		413.4	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore78zh	N		241.5	85	260	0	0	0	ignore	full	1	1
+task-4096	ignore79en	N		342.0	4071	13706	27	6	223	ignore	full	1	1
+task-4096	ignore79zh	N		236.7	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore80en	N		272.5	4084	14011	36	7	195	ignore	full	1	1
+task-4096	ignore80zh	N		174.7	85	258	0	0	0	ignore	full	1	1
+task-4096	ignore80en	N		393.6	4084	14011	36	7	195	ignore	full	2	2
+task-4096	ignore80zh	N		276.3	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore79en	N		326.6	4071	13706	27	6	223	ignore	full	2	2
+task-4096	ignore79zh	N		187.4	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore78en	N		166.8	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore78zh	N		179.9	85	260	0	0	0	ignore	full	2	2
+task-4096	ignore77en	N		205.0	4094	13795	37	7	195	ignore	full	2	2
+task-4096	ignore77zh	N		138.6	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore76en	N		128.3	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore76zh	N		137.2	85	258	0	0	0	ignore	full	2	2
+task-4096	ignore75en	H	0111	208.5	4086	14353	28	6	252	ignore	full	2	2
+task-4096	ignore75zh	H	0011	214.4	4088	14197	32	7	240	ignore	full	2	2
+task-4096	ignore74en	H	1110	204.9	4093	14144	31	6	229	ignore	full	2	2
+task-4096	ignore74zh	H	0000	229.5	4073	14236	35	7	215	ignore	full	2	2
+task-4096	ignore73en	H	1111	448.8	4096	13843	33	8	231	ignore	full	2	2
+task-4096	ignore73zh	H	0000	454.8	4096	14311	30	7	236	ignore	full	2	2
+task-4096	ignore72en	H	1111	391.0	4096	14014	37	8	212	ignore	full	2	2
+task-4096	ignore72zh	H	-000	710.3	4090	14267	29	6	221	ignore	full	2	2
+task-4096	ignore71en	H	1110	487.7	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore71zh	H	1000	246.4	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore70en	H	1000	214.8	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore70zh	H	1000	249.8	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore69en	H	1111	363.5	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore69zh	H	1000	354.7	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore68en	H	1000	1886.3	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore68zh	H	1001	1335.4	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore67en	H	1111	999.5	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore67zh	H	1000	447.7	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore66en	H	1110	608.5	4094	13998	36	8	208	ignore	full	2	2
+task-4096	ignore66zh	H	1110	542.2	4088	14209	36	6	214	ignore	full	2	2
+task-4096	ignore65en	T	011	728.8	4095	14404	20	9	280	ignore	full	2	2
+task-4096	ignore65zh	T	011	841.6	4072	14003	24	9	265	ignore	full	2	2
+task-4096	ignore64en	T	011	530.1	4081	12892	14	6	229	ignore	full	2	2
+task-4096	ignore64zh	T	011	369.5	4096	13000	17	5	224	ignore	full	2	2
+task-4096	ignore63en	T	011	271.2	4096	13778	36	9	196	ignore	full	2	2
+task-4096	ignore63zh	T	000	261.2	4086	13860	29	8	228	ignore	full	2	2
+task-4096	ignore62en	T	111	282.1	4088	14090	39	9	202	ignore	full	2	2
+task-4096	ignore62zh	T	011	277.7	4095	13688	39	6	188	ignore	full	2	2
+task-4096	ignore61en	T	111	398.4	4095	13721	36	8	199	ignore	full	2	2
+task-4096	ignore61zh	T	111	311.0	4093	13836	38	8	196	ignore	full	2	2
+task-4096	ignore60en	T	011	685.2	4096	13557	30	7	212	ignore	full	2	2
+task-4096	ignore60zh	T	011	661.3	4076	13576	22	8	242	ignore	full	2	2
+task-4096	ignore59en	T	011	611.6	4091	14139	27	6	244	ignore	full	2	2
+task-4096	ignore59zh	T	011	825.2	4088	14491	20	6	281	ignore	full	2	2
+task-4096	ignore58en	T	011	598.7	4049	13875	39	8	187	ignore	full	2	2
+task-4096	ignore58zh	T	000	399.7	4093	14008	38	8	198	ignore	full	2	2
+task-4096	ignore57en	T	011	245.4	4091	14234	36	7	199	ignore	full	2	2
+task-4096	ignore57zh	T	000	611.5	4094	13648	30	6	222	ignore	full	2	2
+task-4096	ignore56en	T	111	238.2	4073	13870	32	8	231	ignore	full	2	2
+task-4096	ignore56zh	T	011	388.9	4081	13130	24	7	215	ignore	full	2	2
+task-4096	ignore55en	T	111	309.6	4090	13421	30	8	214	ignore	full	2	2
+task-4096	ignore55zh	T	111	414.0	4090	13261	25	8	238	ignore	full	2	2
+task-4096	ignore54en	T	111	407.7	4089	13463	27	7	227	ignore	full	2	2
+task-4096	ignore54zh	T	111	450.6	4090	13232	26	8	228	ignore	full	2	2
+task-4096	ignore53en	T	111	255.9	4070	13670	26	8	262	ignore	full	2	2
+task-4096	ignore53zh	T	111	493.1	4069	13158	18	7	257	ignore	full	2	2
+task-4096	ignore52en	T	111	448.6	4079	13967	27	8	237	ignore	full	2	2
+task-4096	ignore52zh	T	111	359.1	4077	13683	23	9	251	ignore	full	2	2
+task-4096	ignore51en	T	111	264.4	4089	14026	30	8	235	ignore	full	2	2
+task-4096	ignore51zh	T	111	255.3	4077	13686	24	9	254	ignore	full	2	2
+task-4096	ignore50en	I	111	213.1	4089	14195	24	7	258	ignore	full	2	2
+task-4096	ignore50zh	I	110	254.6	4086	14479	26	8	258	ignore	full	2	2
+task-4096	ignore49en	I	111	274.1	4086	14092	31	7	237	ignore	full	2	2
+task-4096	ignore49zh	I	100	330.5	4096	14284	31	8	248	ignore	full	2	2
+task-4096	ignore48en	I	111	254.4	4090	13341	28	8	248	ignore	full	2	2
+task-4096	ignore48zh	I	011	423.5	4086	13605	33	8	230	ignore	full	2	2
+task-4096	ignore47en	I	111	473.7	4094	13449	37	7	220	ignore	full	2	2
+task-4096	ignore47zh	I	111	290.9	4072	13839	33	6	238	ignore	full	2	2
+task-4096	ignore46en	I	111	343.0	4092	13757	38	7	212	ignore	full	2	2
+task-4096	ignore46zh	I	111	842.0	4084	13774	36	5	208	ignore	full	2	2
+task-4096	ignore45en	I	111	282.0	4094	13925	27	7	251	ignore	full	2	2
+task-4096	ignore45zh	I	111	291.5	4081	13778	29	7	245	ignore	full	2	2
+task-4096	ignore44en	I	111	404.4	4087	13614	29	7	242	ignore	full	2	2
+task-4096	ignore44zh	I	111	297.6	4088	13698	29	6	246	ignore	full	2	2
+task-4096	ignore43en	I	111	259.2	4096	13662	29	7	243	ignore	full	2	2
+task-4096	ignore43zh	I	111	271.0	4068	13869	30	6	232	ignore	full	2	2
+task-4096	ignore42en	I	111	302.5	4064	13415	34	7	226	ignore	full	2	2
+task-4096	ignore42zh	I	111	311.5	4091	13904	33	6	235	ignore	full	2	2
+task-4096	ignore41en	I	111	623.1	4091	13464	32	7	233	ignore	full	2	2
+task-4096	ignore41zh	I	111	564.4	4091	13861	37	6	214	ignore	full	2	2
+task-4096	ignore40en	C	111	317.7	4090	14365	34	7	238	ignore	full	2	2
+task-4096	ignore40zh	C	110	400.1	4039	14100	36	6	216	ignore	full	2	2
+task-4096	ignore39en	X	011	358.4	4092	13800	36	7	218	ignore	full	2	2
+task-4096	ignore39zh	X	011	337.9	4095	14108	33	7	227	ignore	full	2	2
+task-4096	ignore38en	X	110	302.2	4092	14038	39	6	208	ignore	full	2	2
+task-4096	ignore38zh	X	110	341.0	4094	14178	39	9	207	ignore	full	2	2
+task-4096	ignore37en	X	111	372.0	4094	13991	39	6	209	ignore	full	2	2
+task-4096	ignore37zh	X	111	296.7	4096	13847	37	6	219	ignore	full	2	2
+task-4096	ignore36en	X	111	457.0	4095	14054	33	8	235	ignore	full	2	2
+task-4096	ignore36zh	X	101	452.3	4094	14170	37	8	214	ignore	full	2	2
+task-4096	ignore35en	X	111	288.3	4095	14275	37	8	230	ignore	full	2	2
+task-4096	ignore35zh	X	000	463.9	4034	13346	29	7	234	ignore	full	2	2
+task-4096	ignore34en	X	000	226.7	4091	14373	35	6	212	ignore	full	2	2
+task-4096	ignore34zh	X	000	325.4	4092	13846	32	6	221	ignore	full	2	2
+task-4096	ignore33en	X	111	272.8	4091	14162	36	8	227	ignore	full	2	2
+task-4096	ignore33zh	X	110	539.8	4084	14154	36	5	208	ignore	full	2	2
+task-4096	ignore32en	X	101	718.9	4096	13865	36	6	191	ignore	full	2	2
+task-4096	ignore32zh	X	001	671.9	4090	13892	34	8	217	ignore	full	2	2
+task-4096	ignore31en	X	101	448.3	4092	14137	38	8	206	ignore	full	2	2
+task-4096	ignore31zh	X	001	259.3	4096	13958	41	7	194	ignore	full	2	2
+task-4096	ignore30en	X	110	226.8	4096	13966	37	7	196	ignore	full	2	2
+task-4096	ignore30zh	X	111	242.0	4094	13849	35	6	203	ignore	full	2	2
+task-4096	ignore29en	X	110	227.2	3988	13914	35	6	219	ignore	full	2	2
+task-4096	ignore29zh	X	110	330.8	4084	14804	41	8	214	ignore	full	2	2
+task-4096	ignore28en	C	011	517.5	4095	14409	35	5	206	ignore	full	2	2
+task-4096	ignore28zh	C	111	419.7	4075	14195	38	8	210	ignore	full	2	2
+task-4096	ignore27en	X	000	304.1	4092	14406	32	7	217	ignore	full	2	2
+task-4096	ignore27zh	X	111	408.4	4068	14223	38	8	211	ignore	full	2	2
+task-4096	ignore26en	C	111	282.4	4089	14234	45	7	188	ignore	full	2	2
+task-4096	ignore26zh	C	010	309.5	4058	14274	38	7	206	ignore	full	2	2
+task-4096	ignore25en	X	111	238.1	4072	14720	36	7	219	ignore	full	2	2
+task-4096	ignore25zh	X	000	441.8	4095	14138	42	8	199	ignore	full	2	2
+task-4096	ignore24en	C	111	257.8	4096	14163	43	7	179	ignore	full	2	2
+task-4096	ignore24zh	C	111	234.2	4053	14222	40	7	207	ignore	full	2	2
+task-4096	ignore23en	X	111	254.7	4092	14386	39	7	207	ignore	full	2	2
+task-4096	ignore23zh	X	111	309.1	4087	14424	44	8	199	ignore	full	2	2
+task-4096	ignore22en	C	111	269.5	4096	14470	39	6	199	ignore	full	2	2
+task-4096	ignore22zh	C	111	464.5	4096	14441	38	7	210	ignore	full	2	2
+task-4096	ignore21en	X	111	300.3	4062	14450	37	5	208	ignore	full	2	2
+task-4096	ignore21zh	X	111	269.3	4075	14391	42	8	199	ignore	full	2	2
+task-4096	ignore20en	C	111	256.6	4088	14245	39	6	199	ignore	full	2	2
+task-4096	ignore20zh	C	111	348.9	4095	14396	41	7	201	ignore	full	2	2
+task-4096	ignore19en	X	111	305.3	4036	14189	38	5	202	ignore	full	2	2
+task-4096	ignore19zh	X	111	294.3	4096	14180	45	7	191	ignore	full	2	2
+task-4096	ignore18en	C	111	211.7	4090	14242	38	6	200	ignore	full	2	2
+task-4096	ignore18zh	C	111	293.5	4078	14498	36	7	213	ignore	full	2	2
+task-4096	ignore17en	X	111	301.7	4077	14212	37	6	202	ignore	full	2	2
+task-4096	ignore17zh	X	111	460.5	4071	14299	39	7	201	ignore	full	2	2
+task-4096	ignore16en	C	111	286.6	4093	13966	40	8	188	ignore	full	2	2
+task-4096	ignore16zh	C	111	341.9	4058	14141	38	7	203	ignore	full	2	2
+task-4096	ignore15en	X	111	276.9	4096	14160	40	7	196	ignore	full	2	2
+task-4096	ignore15zh	X	111	307.9	4096	14232	42	8	195	ignore	full	2	2
+task-4096	ignore14en	C	011	261.7	4093	14253	40	6	183	ignore	full	2	2
+task-4096	ignore14zh	C	111	371.5	4070	14287	38	7	209	ignore	full	2	2
+task-4096	ignore13en	X	111	468.1	4088	14447	38	6	206	ignore	full	2	2
+task-4096	ignore13zh	X	111	431.1	4082	14563	44	8	199	ignore	full	2	2
+task-4096	ignore12en	C	111	349.4	4048	13700	34	8	200	ignore	full	2	2
+task-4096	ignore12zh	C	011	311.6	4080	14126	39	7	199	ignore	full	2	2
+task-4096	ignore11en	X	111	244.4	4049	13752	27	7	222	ignore	full	2	2
+task-4096	ignore11zh	X	111	242.8	4094	14219	46	8	179	ignore	full	2	2
+task-4096	ignore10en	S	11	208.1	4070	14313	28	6	245	ignore	full	2	2
+task-4096	ignore10zh	S	00	258.3	4058	13761	36	7	207	ignore	full	2	2
+task-4096	ignore9en	S	11	228.4	4093	13734	33	7	229	ignore	full	2	2
+task-4096	ignore9zh	S	11	279.2	4093	13772	33	5	224	ignore	full	2	2
+task-4096	ignore8en	S	00	376.1	4095	14416	29	6	248	ignore	full	2	2
+task-4096	ignore8zh	S	00	528.7	4093	14252	29	7	240	ignore	full	2	2
+task-4096	ignore7en	S	11	280.1	4086	13963	28	7	241	ignore	full	2	2
+task-4096	ignore7zh	S	11	318.8	4089	13679	36	6	202	ignore	full	2	2
+task-4096	ignore6en	S	11	219.4	4055	13921	37	5	222	ignore	full	2	2
+task-4096	ignore6zh	S	11	244.0	4096	13895	40	8	214	ignore	full	2	2
+task-4096	ignore5en	S	11	212.1	4095	14055	37	7	219	ignore	full	2	2
+task-4096	ignore5zh	S	11	299.1	4092	13917	40	6	199	ignore	full	2	2
+task-4096	ignore4en	S	11	204.8	4093	14354	32	7	225	ignore	full	2	2
+task-4096	ignore4zh	S	00	243.7	4071	13521	25	8	237	ignore	full	2	2
+task-4096	ignore3en	S	11	216.3	4090	13781	23	6	250	ignore	full	2	2
+task-4096	ignore3zh	S	00	231.1	4093	13814	36	7	213	ignore	full	2	2
+task-4096	ignore2en	S	11	219.9	4096	13706	30	8	233	ignore	full	2	2
+task-4096	ignore2zh	S	11	245.3	4071	13727	27	7	239	ignore	full	2	2
+task-4096	ignore1en	S	11	389.3	4094	14607	27	8	260	ignore	full	2	2
+task-4096	ignore1zh	S	11	341.7	4091	14320	38	7	216	ignore	full	2	2
+task-4096	ignore80en	N		301.1	4069	15064	35	7	259	ignore	base	3	2
+task-4096	ignore80zh	N		403.9	4096	14800	34	4	253	ignore	base	3	2
+task-4096	ignore79en	N		347.2	4061	14611	35	6	258	ignore	base	3	2
+task-4096	ignore79zh	N		367.3	4046	15095	36	5	260	ignore	base	3	2
+task-4096	ignore78en	N		242.3	4034	14310	34	8	232	ignore	base	3	2
+task-4096	ignore78zh	N		333.3	4092	14880	40	7	245	ignore	base	3	2
+task-4096	ignore77en	N		411.9	4085	14563	41	7	229	ignore	base	3	2
+task-4096	ignore77zh	N		614.8	4066	14732	42	6	236	ignore	base	3	2
+task-4096	ignore76en	N		372.9	4037	15189	34	8	267	ignore	base	3	2
+task-4096	ignore76zh	N		399.9	4096	14996	36	6	259	ignore	base	3	2
+task-4096	ignore75en	H	0111	671.7	4094	15191	32	6	297	ignore	base	3	2
+task-4096	ignore75zh	H	0011	786.6	4095	15333	36	8	287	ignore	base	3	2
+task-4096	ignore74en	H	1110	607.5	4055	14945	34	6	275	ignore	base	3	2
+task-4096	ignore74zh	H	1000	803.7	4095	15225	41	7	256	ignore	base	3	2
+task-4096	ignore73en	H	1111	798.6	4096	14626	37	8	275	ignore	base	3	2
+task-4096	ignore73zh	H	0000	772.9	4095	15129	35	7	276	ignore	base	3	2
+task-4096	ignore72en	H	1111	668.6	4092	14539	39	8	245	ignore	base	3	2
+task-4096	ignore72zh	H	-000	580.9	4095	15165	31	6	267	ignore	base	3	2
+task-4096	ignore71en	H	1110	866.9	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore71zh	H	1000	336.2	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore70en	H	1100	315.3	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore70zh	H	1000	277.1	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore69en	H	1100	335.8	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore69zh	H	1000	248.3	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore68en	H	1010	237.8	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore68zh	H	1001	546.2	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore67en	H	1111	334.5	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore67zh	H	1000	346.3	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore66en	H	1111	1481.7	4094	14850	39	8	257	ignore	base	3	2
+task-4096	ignore66zh	H	1110	954.4	4094	14862	40	6	248	ignore	base	3	2
+task-4096	ignore65en	T	011	583.3	4094	15283	28	9	308	ignore	base	3	2
+task-4096	ignore65zh	T	011	543.9	4092	15031	28	9	314	ignore	base	3	2
+task-4096	ignore64en	T	011	656.5	4069	13802	16	6	286	ignore	base	3	2
+task-4096	ignore64zh	T	011	430.6	4054	13681	19	5	275	ignore	base	3	2
+task-4096	ignore63en	T	011	572.5	4090	14408	40	9	226	ignore	base	3	2
+task-4096	ignore63zh	T	000	295.6	4081	14651	32	8	274	ignore	base	3	2
+task-4096	ignore62en	T	111	230.9	4092	14761	43	9	244	ignore	base	3	2
+task-4096	ignore62zh	T	011	242.2	4096	14182	43	6	212	ignore	base	3	2
+task-4096	ignore61en	T	111	208.1	4095	14504	40	8	240	ignore	base	3	2
+task-4096	ignore61zh	T	111	231.0	4096	14556	44	8	222	ignore	base	3	2
+task-4096	ignore60en	T	011	223.1	4096	14354	33	7	249	ignore	base	3	2
+task-4096	ignore60zh	T	011	231.4	4071	14560	25	8	288	ignore	base	3	2
+task-4096	ignore59en	T	011	276.7	4088	14702	28	6	290	ignore	base	3	2
+task-4096	ignore59zh	T	011	371.9	4079	15493	25	6	327	ignore	base	3	2
+task-4096	ignore58en	T	011	691.3	4095	14838	43	8	230	ignore	base	3	2
+task-4096	ignore58zh	T	000	480.4	4094	14688	42	8	232	ignore	base	3	2
+task-4096	ignore57en	T	111	220.0	4094	14937	39	7	239	ignore	base	3	2
+task-4096	ignore57zh	T	000	565.3	4092	14297	35	8	259	ignore	base	3	2
+task-4096	ignore56en	T	111	320.1	4067	14659	35	8	275	ignore	base	3	2
+task-4096	ignore56zh	T	011	333.1	4072	13923	26	7	255	ignore	base	3	2
+task-4096	ignore55en	T	111	308.1	4086	14315	33	9	257	ignore	base	3	2
+task-4096	ignore55zh	T	111	285.3	4095	14338	29	9	280	ignore	base	3	2
+task-4096	ignore54en	T	111	255.0	4054	13859	28	7	262	ignore	base	3	2
+task-4096	ignore54zh	T	111	346.7	4083	13848	30	8	254	ignore	base	3	2
+task-4096	ignore53en	T	111	530.8	4091	14489	37	8	277	ignore	base	3	2
+task-4096	ignore53zh	T	111	472.2	4094	14222	29	8	278	ignore	base	3	2
+task-4096	ignore52en	T	111	509.6	4089	15130	32	8	285	ignore	base	3	2
+task-4096	ignore52zh	T	111	345.7	4062	14586	25	10	295	ignore	base	3	2
+task-4096	ignore51en	T	111	265.0	4091	14925	33	8	279	ignore	base	3	2
+task-4096	ignore51zh	T	111	358.0	4074	14569	24	9	303	ignore	base	3	2
+task-4096	ignore50en	I	111	355.0	4053	15123	31	7	294	ignore	base	3	2
+task-4096	ignore50zh	I	110	362.8	4095	15577	33	8	297	ignore	base	3	2
+task-4096	ignore49en	I	111	270.8	4089	15114	39	7	273	ignore	base	3	2
+task-4096	ignore49zh	I	111	425.8	4094	15164	37	8	287	ignore	base	3	2
+task-4096	ignore48en	I	111	273.3	4067	14352	32	8	293	ignore	base	3	2
+task-4096	ignore48zh	I	011	257.7	4090	14471	41	8	256	ignore	base	3	2
+task-4096	ignore47en	I	111	292.3	4050	14047	43	7	251	ignore	base	3	2
+task-4096	ignore47zh	I	111	270.6	4092	14680	40	6	272	ignore	base	3	2
+task-4096	ignore46en	I	111	263.8	4057	14359	41	7	252	ignore	base	3	2
+task-4096	ignore46zh	I	111	414.5	4029	14460	39	5	253	ignore	base	3	2
+task-4096	ignore45en	I	111	336.0	4090	14702	31	7	294	ignore	base	3	2
+task-4096	ignore45zh	I	111	301.1	4095	14537	34	7	290	ignore	base	3	2
+task-4096	ignore44en	I	111	514.1	4096	14487	34	7	293	ignore	base	3	2
+task-4096	ignore44zh	I	111	974.4	4092	14404	37	6	281	ignore	base	3	2
+task-4096	ignore43en	I	111	962.1	4065	14585	31	7	309	ignore	base	3	2
+task-4096	ignore43zh	I	111	341.2	4062	14698	35	6	274	ignore	base	3	2
+task-4096	ignore42en	I	111	230.5	4066	14137	40	7	267	ignore	base	3	2
+task-4096	ignore42zh	I	111	244.4	4060	14563	39	6	260	ignore	base	3	2
+task-4096	ignore41en	I	111	326.4	4095	14303	37	7	278	ignore	base	3	2
+task-4096	ignore41zh	I	111	395.4	4081	14716	40	6	254	ignore	base	3	2
+task-4096	ignore40en	C	111	339.9	4060	15174	39	7	274	ignore	base	3	2
+task-4096	ignore40zh	C	010	581.2	4065	15214	39	6	260	ignore	base	3	2
+task-4096	ignore39en	X	011	970.4	4079	14491	38	7	260	ignore	base	3	2
+task-4096	ignore39zh	X	011	661.4	4095	14963	37	7	278	ignore	base	3	2
+task-4096	ignore38en	X	110	606.9	4096	14736	46	6	235	ignore	base	3	2
+task-4096	ignore38zh	X	110	318.0	4096	14904	43	9	244	ignore	base	3	2
+task-4096	ignore37en	X	111	378.6	4092	14655	45	6	244	ignore	base	3	2
+task-4096	ignore37zh	X	111	409.7	4095	14518	44	7	242	ignore	base	3	2
+task-4096	ignore36en	X	111	466.0	4087	14865	37	8	271	ignore	base	3	2
+task-4096	ignore36zh	X	101	954.2	4092	15689	38	8	251	ignore	base	3	2
+task-4096	ignore35en	X	111	690.2	4092	15025	40	8	275	ignore	base	3	2
+task-4096	ignore35zh	X	000	822.7	4065	14344	32	7	279	ignore	base	3	2
+task-4096	ignore34en	X	000	604.3	4092	15195	35	6	267	ignore	base	3	2
+task-4096	ignore34zh	X	000	367.1	4093	14641	37	6	250	ignore	base	3	2
+task-4096	ignore33en	X	111	351.9	4037	14688	40	8	264	ignore	base	3	2
+task-4096	ignore33zh	X	110	284.9	4096	14517	40	6	242	ignore	base	3	2
+task-4096	ignore32en	X	111	223.4	4096	14660	37	6	241	ignore	base	3	2
+task-4096	ignore32zh	X	001	275.9	4093	14560	43	8	231	ignore	base	3	2
+task-4096	ignore31en	X	001	226.4	4091	14901	42	8	241	ignore	base	3	2
+task-4096	ignore31zh	X	001	822.3	4091	14467	44	8	230	ignore	base	3	2
+task-4096	ignore30en	X	111	430.3	4095	14876	39	7	247	ignore	base	3	2
+task-4096	ignore30zh	X	111	632.8	4095	14559	41	6	229	ignore	base	3	2
+task-4096	ignore29en	X	111	411.2	4096	15291	31	6	296	ignore	base	3	2
+task-4096	ignore29zh	X	111	332.4	4089	15325	35	8	283	ignore	base	3	2
+task-4096	ignore28en	C	011	344.1	4096	15023	44	5	223	ignore	base	3	2
+task-4096	ignore28zh	C	111	487.5	4086	15111	38	8	259	ignore	base	3	2
+task-4096	ignore27en	X	001	308.6	4093	15265	38	7	244	ignore	base	3	2
+task-4096	ignore27zh	X	111	505.4	4089	14940	44	8	241	ignore	base	3	2
+task-4096	ignore26en	C	111	315.2	4094	14904	47	7	232	ignore	base	3	2
+task-4096	ignore26zh	C	010	260.2	4094	15069	44	7	242	ignore	base	3	2
+task-4096	ignore25en	X	111	264.7	4092	15448	44	7	245	ignore	base	3	2
+task-4096	ignore25zh	X	000	337.2	4093	14940	47	8	232	ignore	base	3	2
+task-4096	ignore24en	C	111	369.0	4092	14589	45	7	214	ignore	base	3	2
+task-4096	ignore24zh	C	011	485.8	4077	15135	42	7	251	ignore	base	3	2
+task-4096	ignore23en	X	111	1002.4	4053	14790	39	7	235	ignore	base	3	2
+task-4096	ignore23zh	X	000	989.7	4056	14862	41	8	245	ignore	base	3	2
+task-4096	ignore22en	C	111	360.3	4082	14936	44	6	210	ignore	base	3	2
+task-4096	ignore22zh	C	011	350.2	4079	15001	41	7	241	ignore	base	3	2
+task-4096	ignore21en	X	111	214.3	4093	15324	39	5	257	ignore	base	3	2
+task-4096	ignore21zh	X	000	254.4	4021	14688	38	8	250	ignore	base	3	2
+task-4096	ignore20en	C	011	255.9	4096	14811	43	6	235	ignore	base	3	2
+task-4096	ignore20zh	C	111	240.0	4091	14935	47	7	228	ignore	base	3	2
+task-4096	ignore19en	X	000	383.7	4074	15165	33	6	272	ignore	base	3	2
+task-4096	ignore19zh	X	111	882.2	4094	14738	48	7	229	ignore	base	3	2
+task-4096	ignore18en	C	111	2492.1	4096	15170	41	6	242	ignore	base	3	2
+task-4096	ignore18zh	C	111	435.6	4088	15292	42	7	244	ignore	base	3	2
+task-4096	ignore17en	X	111	230.7	4093	15011	40	6	242	ignore	base	3	2
+task-4096	ignore17zh	X	111	269.3	4096	15156	40	7	251	ignore	base	3	2
+task-4096	ignore16en	C	111	394.3	4095	14644	45	8	220	ignore	base	3	2
+task-4096	ignore16zh	C	111	637.0	4095	14907	45	7	231	ignore	base	3	2
+task-4096	ignore15en	X	111	311.6	4094	14807	46	7	228	ignore	base	3	2
+task-4096	ignore15zh	X	111	378.8	4094	14843	47	8	232	ignore	base	3	2
+task-4096	ignore14en	C	011	233.4	4053	14699	43	6	216	ignore	base	3	2
+task-4096	ignore14zh	C	011	264.1	4064	14846	43	7	239	ignore	base	3	2
+task-4096	ignore13en	X	001	258.6	4074	15258	34	7	264	ignore	base	3	2
+task-4096	ignore13zh	X	001	412.1	4091	15180	41	8	257	ignore	base	3	2
+task-4096	ignore12en	C	111	246.0	4046	14239	43	8	222	ignore	base	3	2
+task-4096	ignore12zh	C	011	260.7	4086	14852	44	7	230	ignore	base	3	2
+task-4096	ignore11en	X	111	289.5	4055	14606	32	7	264	ignore	base	3	2
+task-4096	ignore11zh	X	110	296.1	4095	14721	43	8	233	ignore	base	3	2
+task-4096	ignore10en	S	11	222.2	4025	15163	32	6	298	ignore	base	3	2
+task-4096	ignore10zh	S	00	263.4	4058	15017	38	7	259	ignore	base	3	2
+task-4096	ignore9en	S	11	250.3	4088	14604	40	7	265	ignore	base	3	2
+task-4096	ignore9zh	S	11	322.1	4071	14752	37	5	272	ignore	base	3	2
+task-4096	ignore8en	S	00	230.9	4092	15572	29	6	319	ignore	base	3	2
+task-4096	ignore8zh	S	00	279.2	4092	14934	33	7	285	ignore	base	3	2
+task-4096	ignore7en	S	11	258.0	4083	14826	34	7	270	ignore	base	3	2
+task-4096	ignore7zh	S	11	297.6	4085	14510	39	7	243	ignore	base	3	2
+task-4096	ignore6en	S	11	215.4	4056	14685	43	5	256	ignore	base	3	2
+task-4096	ignore6zh	S	11	604.8	4096	14745	44	8	256	ignore	base	3	2
+task-4096	ignore5en	S	11	226.7	4094	14679	41	8	260	ignore	base	3	2
+task-4096	ignore5zh	S	11	215.4	4093	14765	42	7	250	ignore	base	3	2
+task-4096	ignore4en	S	11	198.0	4090	15015	38	7	252	ignore	base	3	2
+task-4096	ignore4zh	S	00	326.8	4085	14360	29	8	274	ignore	base	3	2
+task-4096	ignore3en	S	11	353.2	4096	14765	24	7	306	ignore	base	3	2
+task-4096	ignore3zh	S	00	598.1	4095	14541	40	7	246	ignore	base	3	2
+task-4096	ignore2en	S	11	536.3	4093	14491	38	8	259	ignore	base	3	2
+task-4096	ignore2zh	S	11	504.8	4090	14684	36	7	270	ignore	base	3	2
+task-4096	ignore1en	S	11	386.5	4084	15439	30	8	307	ignore	base	3	2
+task-4096	ignore1zh	S	11	306.0	4094	15493	39	8	273	ignore	base	3	2
+task-4096	semver1en	X	111	770.2	4095	14053	29	8	267	semver	full	0	1
+task-4096	semver1zh	X	111	524.2	4095	13846	31	8	243	semver	full	0	1
+task-4096	semver2en	X	111	208.1	4089	13992	21	8	297	semver	full	0	1
+task-4096	semver2zh	X	111	247.8	4071	13816	21	8	300	semver	full	0	1
+task-4096	semver3en	X	001	372.3	4094	14353	27	8	262	semver	full	0	1
+task-4096	semver3zh	X	110	505.4	4094	14130	26	8	266	semver	full	0	1
+task-4096	semver4en	X	111	974.3	4095	14391	27	8	284	semver	full	0	1
+task-4096	semver4zh	X	111	1565.0	4093	14250	26	7	288	semver	full	0	1
+task-4096	semver5en	X	110	518.0	4056	14007	37	7	219	semver	full	0	1
+task-4096	semver5zh	X	111	796.3	4030	14086	30	6	210	semver	full	0	1
+task-4096	semver6en	X	111	690.7	4083	14105	23	6	283	semver	full	0	1
+task-4096	semver6zh	X	111	547.4	4095	14085	23	6	278	semver	full	0	1
+task-4096	semver7en	X	111	272.8	4094	13992	30	7	252	semver	full	0	1
+task-4096	semver7zh	X	111	379.2	4095	13853	26	6	269	semver	full	0	1
+task-4096	semver8en	X	111	237.8	4010	12920	27	8	245	semver	full	0	1
+task-4096	semver8zh	X	000	303.2	4086	14282	25	8	259	semver	full	0	1
+task-4096	semver9en	N		215.0	633	2598	0	0	0	semver	full	0	1
+task-4096	semver9zh	N		349.5	81	258	0	0	0	semver	full	0	1
+task-4096	semver10en	N		362.6	81	258	0	0	0	semver	full	0	1
+task-4096	semver10zh	N		1134.6	81	258	0	0	0	semver	full	0	1
+task-4096	semver11en	N		689.7	81	258	0	0	0	semver	full	0	1
+task-4096	semver11zh	N		358.6	4083	14454	15	4	270	semver	full	0	1
+task-4096	semver12en	N		154.4	80	250	0	0	0	semver	full	0	1
+task-4096	semver12zh	N		339.0	80	250	0	0	0	semver	full	0	1
+task-4096	semver13en	N		433.4	4094	14348	29	8	258	semver	full	0	1
+task-4096	semver13zh	N		277.8	4048	13969	21	8	296	semver	full	0	1
+task-4096	semver14en	N		176.1	81	258	0	0	0	semver	full	0	1
+task-4096	semver14zh	N		295.9	81	258	0	0	0	semver	full	0	1
+task-4096	semver15en	N		281.0	4094	14383	24	6	288	semver	full	0	1
+task-4096	semver15zh	N		231.6	80	250	0	0	0	semver	full	0	1
+task-4096	semver16en	N		371.3	4044	14279	31	6	238	semver	full	0	1
+task-4096	semver16zh	N		465.8	4081	14312	23	8	286	semver	full	0	1
+task-4096	semver1en	X	111	255.7	4068	15100	27	8	350	semver	base	1	1
+task-4096	semver1zh	X	111	523.3	4087	15306	29	8	316	semver	base	1	1
+task-4096	semver2en	X	111	432.9	4094	14976	25	8	349	semver	base	1	1
+task-4096	semver2zh	X	111	355.2	4090	15054	23	8	381	semver	base	1	1
+task-4096	semver3en	X	001	321.5	4093	15214	30	8	300	semver	base	1	1
+task-4096	semver3zh	X	111	534.3	4080	15094	33	8	300	semver	base	1	1
+task-4096	semver4en	X	111	529.2	4096	15537	33	8	325	semver	base	1	1
+task-4096	semver4zh	X	111	476.9	4095	15209	34	7	330	semver	base	1	1
+task-4096	semver5en	X	111	258.3	4095	14858	40	7	276	semver	base	1	1
+task-4096	semver5zh	X	111	301.0	4064	15118	33	6	250	semver	base	1	1
+task-4096	semver6en	X	111	275.6	4045	14860	26	7	336	semver	base	1	1
+task-4096	semver6zh	X	111	238.6	4091	15129	29	6	330	semver	base	1	1
+task-4096	semver7en	X	111	279.1	4092	14903	32	7	305	semver	base	1	1
+task-4096	semver7zh	X	111	891.1	4084	14657	32	6	309	semver	base	1	1
+task-4096	semver8en	X	111	807.0	4095	13908	32	8	290	semver	base	1	1
+task-4096	semver8zh	X	100	362.3	4063	15250	28	8	307	semver	base	1	1
+task-4096	semver9en	N		999.7	4091	14607	32	8	283	semver	base	1	1
+task-4096	semver9zh	N		351.7	4067	15250	28	8	333	semver	base	1	1
+task-4096	semver10en	N		351.2	4095	15385	29	5	281	semver	base	1	1
+task-4096	semver10zh	N		253.6	4066	15109	33	6	263	semver	base	1	1
+task-4096	semver11en	N		329.4	4094	15496	17	5	330	semver	base	1	1
+task-4096	semver11zh	N		259.9	4094	15493	18	4	327	semver	base	1	1
+task-4096	semver12en	N		230.6	80	250	0	0	0	semver	base	1	1
+task-4096	semver12zh	N		348.5	80	250	0	0	0	semver	base	1	1
+task-4096	semver13en	N		295.9	4050	15256	34	8	294	semver	base	1	1
+task-4096	semver13zh	N		265.1	4095	15323	25	8	345	semver	base	1	1
+task-4096	semver14en	N		205.0	4095	15059	25	4	277	semver	base	1	1
+task-4096	semver14zh	N		219.6	4070	14467	29	8	325	semver	base	1	1
+task-4096	semver15en	N		255.8	4090	15429	24	6	364	semver	base	1	1
+task-4096	semver15zh	N		367.2	80	250	0	0	0	semver	base	1	1
+task-4096	semver16en	N		647.1	4053	15172	35	6	289	semver	base	1	1
+task-4096	semver16zh	N		498.8	4082	15505	28	8	330	semver	base	1	1
+task-4096	semver16en	N		407.3	4053	15172	35	6	289	semver	base	2	2
+task-4096	semver16zh	N		356.1	4082	15505	28	8	330	semver	base	2	2
+task-4096	semver15en	N		336.0	4090	15429	24	6	364	semver	base	2	2
+task-4096	semver15zh	N		337.8	80	250	0	0	0	semver	base	2	2
+task-4096	semver14en	N		240.2	4095	15059	25	4	277	semver	base	2	2
+task-4096	semver14zh	N		235.9	4070	14467	29	8	325	semver	base	2	2
+task-4096	semver13en	N		206.1	4050	15256	34	8	294	semver	base	2	2
+task-4096	semver13zh	N		281.0	4095	15323	25	8	345	semver	base	2	2
+task-4096	semver12en	N		159.2	80	250	0	0	0	semver	base	2	2
+task-4096	semver12zh	N		159.2	80	250	0	0	0	semver	base	2	2
+task-4096	semver11en	N		186.6	4094	15496	17	5	330	semver	base	2	2
+task-4096	semver11zh	N		257.5	4094	15493	18	4	327	semver	base	2	2
+task-4096	semver10en	N		230.9	4095	15385	29	5	281	semver	base	2	2
+task-4096	semver10zh	N		268.3	4066	15109	33	6	263	semver	base	2	2
+task-4096	semver9en	N		250.9	4091	14607	32	8	283	semver	base	2	2
+task-4096	semver9zh	N		544.0	4067	15250	28	8	333	semver	base	2	2
+task-4096	semver8en	X	111	395.6	4095	13908	32	8	290	semver	base	2	2
+task-4096	semver8zh	X	100	411.0	4063	15250	28	8	307	semver	base	2	2
+task-4096	semver7en	X	111	280.8	4092	14903	32	7	305	semver	base	2	2
+task-4096	semver7zh	X	111	272.3	4084	14657	32	6	309	semver	base	2	2
+task-4096	semver6en	X	111	309.3	4045	14860	26	7	336	semver	base	2	2
+task-4096	semver6zh	X	111	282.2	4091	15129	29	6	330	semver	base	2	2
+task-4096	semver5en	X	111	305.2	4095	14858	40	7	276	semver	base	2	2
+task-4096	semver5zh	X	111	289.2	4064	15118	33	6	250	semver	base	2	2
+task-4096	semver4en	X	111	260.8	4096	15537	33	8	325	semver	base	2	2
+task-4096	semver4zh	X	111	296.4	4095	15209	34	7	330	semver	base	2	2
+task-4096	semver3en	X	001	441.6	4093	15214	30	8	300	semver	base	2	2
+task-4096	semver3zh	X	111	386.9	4080	15094	33	8	300	semver	base	2	2
+task-4096	semver2en	X	111	381.2	4094	14976	25	8	349	semver	base	2	2
+task-4096	semver2zh	X	111	325.2	4090	15054	23	8	381	semver	base	2	2
+task-4096	semver1en	X	111	202.6	4068	15100	27	8	350	semver	base	2	2
+task-4096	semver1zh	X	111	252.3	4087	15306	29	8	316	semver	base	2	2
+task-4096	semver16en	N		332.0	4044	14279	31	6	238	semver	full	3	2
+task-4096	semver16zh	N		359.8	4081	14312	23	8	286	semver	full	3	2
+task-4096	semver15en	N		308.0	4094	14383	24	6	288	semver	full	3	2
+task-4096	semver15zh	N		413.6	80	250	0	0	0	semver	full	3	2
+task-4096	semver14en	N		219.3	81	258	0	0	0	semver	full	3	2
+task-4096	semver14zh	N		194.2	81	258	0	0	0	semver	full	3	2
+task-4096	semver13en	N		206.9	4094	14348	29	8	258	semver	full	3	2
+task-4096	semver13zh	N		209.3	4048	13969	21	8	296	semver	full	3	2
+task-4096	semver12en	N		130.0	80	250	0	0	0	semver	full	3	2
+task-4096	semver12zh	N		151.7	80	250	0	0	0	semver	full	3	2
+task-4096	semver11en	N		135.0	81	258	0	0	0	semver	full	3	2
+task-4096	semver11zh	N		286.4	4083	14454	15	4	270	semver	full	3	2
+task-4096	semver10en	N		253.1	81	258	0	0	0	semver	full	3	2
+task-4096	semver10zh	N		157.3	81	258	0	0	0	semver	full	3	2
+task-4096	semver9en	N		151.4	633	2598	0	0	0	semver	full	3	2
+task-4096	semver9zh	N		246.6	81	258	0	0	0	semver	full	3	2
+task-4096	semver8en	X	111	391.7	4010	12920	27	8	245	semver	full	3	2
+task-4096	semver8zh	X	000	356.0	4086	14282	25	8	259	semver	full	3	2
+task-4096	semver7en	X	111	408.0	4094	13992	30	7	252	semver	full	3	2
+task-4096	semver7zh	X	111	296.8	4095	13853	26	6	269	semver	full	3	2
+task-4096	semver6en	X	111	421.1	4083	14105	23	6	283	semver	full	3	2
+task-4096	semver6zh	X	111	637.7	4095	14085	23	6	278	semver	full	3	2
+task-4096	semver5en	X	110	1070.7	4056	14007	37	7	219	semver	full	3	2
+task-4096	semver5zh	X	111	1271.1	4030	14086	30	6	210	semver	full	3	2
+task-4096	semver4en	X	111	529.1	4095	14391	27	8	284	semver	full	3	2
+task-4096	semver4zh	X	111	338.6	4093	14250	26	7	288	semver	full	3	2
+task-4096	semver3en	X	001	351.9	4094	14353	27	8	262	semver	full	3	2
+task-4096	semver3zh	X	110	645.6	4094	14130	26	8	266	semver	full	3	2
+task-4096	semver2en	X	111	218.4	4089	13992	21	8	297	semver	full	3	2
+task-4096	semver2zh	X	111	231.4	4071	13816	21	8	300	semver	full	3	2
+task-4096	semver1en	X	111	265.4	4095	14053	29	8	267	semver	full	3	2
+task-4096	semver1zh	X	111	208.8	4095	13846	31	8	243	semver	full	3	2
+task-4096	base641en	X	111	610.5	4092	15542	38	10	267	base64	base	0	1
+task-4096	base641zh	X	111	415.2	4093	15389	32	7	285	base64	base	0	1
+task-4096	base642en	X	110	369.2	4087	15241	33	11	261	base64	base	0	1
+task-4096	base642zh	X	111	758.7	4033	14155	21	6	309	base64	base	0	1
+task-4096	base643en	X	111	541.0	4094	15395	43	10	257	base64	base	0	1
+task-4096	base643zh	X	111	421.2	4092	15435	36	11	278	base64	base	0	1
+task-4096	base644en	X	011	281.8	4085	15707	34	9	295	base64	base	0	1
+task-4096	base644zh	X	000	268.5	4075	15776	39	11	263	base64	base	0	1
+task-4096	base645en	N		242.2	4049	15891	32	10	292	base64	base	0	1
+task-4096	base645zh	N		550.0	4084	15980	32	10	277	base64	base	0	1
+task-4096	base646en	N		254.8	4056	15852	29	11	305	base64	base	0	1
+task-4096	base646zh	N		236.6	4093	15320	26	9	306	base64	base	0	1
+task-4096	base647en	N		194.6	4096	15430	38	10	239	base64	base	0	1
+task-4096	base647zh	N		208.5	4088	14618	36	12	237	base64	base	0	1
+task-4096	base648en	N		197.0	4088	14495	36	10	245	base64	base	0	1
+task-4096	base648zh	N		269.3	4075	15164	37	11	271	base64	base	0	1
+task-4096	base649en	N		194.6	87	250	0	0	0	base64	base	0	1
+task-4096	base649zh	N		271.7	4095	15034	30	6	293	base64	base	0	1
+task-4096	base6410en	N		252.4	4019	14906	40	10	229	base64	base	0	1
+task-4096	base6410zh	N		474.3	4092	15555	38	12	275	base64	base	0	1
+task-4096	base641en	X	111	354.9	4092	14694	32	10	237	base64	full	1	1
+task-4096	base641zh	X	111	315.9	4089	14340	28	7	230	base64	full	1	1
+task-4096	base642en	X	100	469.4	4095	14532	31	11	219	base64	full	1	1
+task-4096	base642zh	X	111	606.9	4084	13438	17	5	273	base64	full	1	1
+task-4096	base643en	X	111	239.9	4092	14575	34	10	234	base64	full	1	1
+task-4096	base643zh	X	111	321.1	4094	14613	32	11	236	base64	full	1	1
+task-4096	base644en	X	000	235.1	4060	14595	32	9	235	base64	full	1	1
+task-4096	base644zh	X	000	235.2	4094	14988	36	11	221	base64	full	1	1
+task-4096	base645en	N		210.9	4093	14966	32	10	233	base64	full	1	1
+task-4096	base645zh	N		456.0	4096	14804	29	10	230	base64	full	1	1
+task-4096	base646en	N		235.9	4096	15019	26	8	257	base64	full	1	1
+task-4096	base646zh	N		173.4	88	258	0	0	0	base64	full	1	1
+task-4096	base647en	N		222.3	4094	14655	33	10	210	base64	full	1	1
+task-4096	base647zh	N		358.2	4095	13871	35	12	193	base64	full	1	1
+task-4096	base648en	N		258.9	4073	13579	34	10	198	base64	full	1	1
+task-4096	base648zh	N		270.2	4090	14401	33	11	233	base64	full	1	1
+task-4096	base649en	N		162.6	87	250	0	0	0	base64	full	1	1
+task-4096	base649zh	N		352.1	4050	13898	25	6	243	base64	full	1	1
+task-4096	base6410en	N		743.7	4022	14090	36	9	198	base64	full	1	1
+task-4096	base6410zh	N		476.9	4094	14699	37	12	224	base64	full	1	1
+task-4096	base6410en	N		411.6	4022	14090	36	9	198	base64	full	2	2
+task-4096	base6410zh	N		281.0	4094	14699	37	12	224	base64	full	2	2
+task-4096	base649en	N		140.4	87	250	0	0	0	base64	full	2	2
+task-4096	base649zh	N		315.2	4050	13898	25	6	243	base64	full	2	2
+task-4096	base648en	N		338.2	4073	13579	34	10	198	base64	full	2	2
+task-4096	base648zh	N		260.7	4090	14401	33	11	233	base64	full	2	2
+task-4096	base647en	N		295.5	4094	14655	33	10	210	base64	full	2	2
+task-4096	base647zh	N		268.8	4095	13871	35	12	193	base64	full	2	2
+task-4096	base646en	N		272.1	4096	15019	26	8	257	base64	full	2	2
+task-4096	base646zh	N		369.8	88	258	0	0	0	base64	full	2	2
+task-4096	base645en	N		432.1	4093	14966	32	10	233	base64	full	2	2
+task-4096	base645zh	N		487.4	4096	14804	29	10	230	base64	full	2	2
+task-4096	base644en	X	000	392.9	4060	14595	32	9	235	base64	full	2	2
+task-4096	base644zh	X	000	640.2	4094	14988	36	11	221	base64	full	2	2
+task-4096	base643en	X	111	1072.0	4092	14575	34	10	234	base64	full	2	2
+task-4096	base643zh	X	111	908.3	4094	14613	32	11	236	base64	full	2	2
+task-4096	base642en	X	100	540.8	4095	14532	31	11	219	base64	full	2	2
+task-4096	base642zh	X	111	326.8	4084	13438	17	5	273	base64	full	2	2
+task-4096	base641en	X	111	227.8	4092	14694	32	10	237	base64	full	2	2
+task-4096	base641zh	X	111	209.5	4089	14340	28	7	230	base64	full	2	2
+task-4096	base6410en	N		265.5	4019	14906	40	10	229	base64	base	3	2
+task-4096	base6410zh	N		260.9	4092	15555	38	12	275	base64	base	3	2
+task-4096	base649en	N		153.6	87	250	0	0	0	base64	base	3	2
+task-4096	base649zh	N		188.2	4095	15034	30	6	293	base64	base	3	2
+task-4096	base648en	N		188.9	4088	14495	36	10	245	base64	base	3	2
+task-4096	base648zh	N		225.1	4075	15164	37	11	271	base64	base	3	2
+task-4096	base647en	N		243.4	4096	15430	38	10	239	base64	base	3	2
+task-4096	base647zh	N		235.9	4088	14618	36	12	237	base64	base	3	2
+task-4096	base646en	N		235.7	4056	15852	29	11	305	base64	base	3	2
+task-4096	base646zh	N		291.1	4093	15320	26	9	306	base64	base	3	2
+task-4096	base645en	N		338.8	4049	15891	32	10	292	base64	base	3	2
+task-4096	base645zh	N		223.9	4084	15980	32	10	277	base64	base	3	2
+task-4096	base644en	X	011	232.1	4085	15707	34	9	295	base64	base	3	2
+task-4096	base644zh	X	000	256.3	4075	15776	39	11	263	base64	base	3	2
+task-4096	base643en	X	111	222.2	4094	15395	43	10	257	base64	base	3	2
+task-4096	base643zh	X	111	371.1	4092	15435	36	11	278	base64	base	3	2
+task-4096	base642en	X	110	421.1	4087	15241	33	11	261	base64	base	3	2
+task-4096	base642zh	X	111	449.6	4033	14155	21	6	309	base64	base	3	2
+task-4096	base641en	X	111	410.7	4092	15542	38	10	267	base64	base	3	2
+task-4096	base641zh	X	111	442.2	4093	15389	32	7	285	base64	base	3	2
+task-4096	tiny01en	S	11	585.1	4095	14555	32	10	274	tiny	full	0	1
+task-4096	tiny01zh	S	11	567.9	4095	14519	34	10	256	tiny	full	0	1
+task-4096	tiny02en	S	111	470.6	4093	14886	32	10	262	tiny	full	0	1
+task-4096	tiny02zh	S	111	421.6	4049	14287	37	10	246	tiny	full	0	1
+task-4096	tiny03en	S	11	583.2	4091	14739	36	9	253	tiny	full	0	1
+task-4096	tiny03zh	S	11	766.6	4068	14608	36	10	260	tiny	full	0	1
+task-4096	tiny04en	S	111	400.5	4057	14523	34	10	254	tiny	full	0	1
+task-4096	tiny04zh	S	000	481.9	4090	14737	36	10	251	tiny	full	0	1
+task-4096	tiny05en	S	01	240.8	4092	14216	32	10	275	tiny	full	0	1
+task-4096	tiny05zh	S	01	227.5	4095	14021	31	11	275	tiny	full	0	1
+task-4096	tiny06en	S	11	424.1	4096	14763	23	6	279	tiny	full	0	1
+task-4096	tiny06zh	S	11	205.1	4074	13763	15	4	319	tiny	full	0	1
+task-4096	tiny07en	X	111	206.2	4096	14426	33	10	281	tiny	full	0	1
+task-4096	tiny07zh	X	111	221.9	4094	14438	28	10	280	tiny	full	0	1
+task-4096	tiny08en	X	111	218.6	4090	14517	31	8	276	tiny	full	0	1
+task-4096	tiny08zh	X	010	222.5	4096	14870	34	9	256	tiny	full	0	1
+task-4096	tiny01en	S	11	523.6	4095	15559	35	10	339	tiny	base	1	1
+task-4096	tiny01zh	S	11	225.5	4095	15531	35	10	329	tiny	base	1	1
+task-4096	tiny02en	S	111	213.5	4084	16068	31	10	362	tiny	base	1	1
+task-4096	tiny02zh	S	111	216.4	4095	15666	35	10	348	tiny	base	1	1
+task-4096	tiny03en	S	11	210.8	4091	15697	40	9	302	tiny	base	1	1
+task-4096	tiny03zh	S	11	221.2	4070	15586	40	10	312	tiny	base	1	1
+task-4096	tiny04en	S	111	212.6	4022	15563	36	10	307	tiny	base	1	1
+task-4096	tiny04zh	S	111	263.8	4092	15896	39	10	305	tiny	base	1	1
+task-4096	tiny05en	S	01	269.7	4095	15108	35	10	331	tiny	base	1	1
+task-4096	tiny05zh	S	01	502.7	4084	14877	37	11	318	tiny	base	1	1
+task-4096	tiny06en	S	11	500.4	4093	15649	25	8	341	tiny	base	1	1
+task-4096	tiny06zh	S	11	319.1	4033	14734	16	4	358	tiny	base	1	1
+task-4096	tiny07en	X	111	327.1	4092	15381	41	11	317	tiny	base	1	1
+task-4096	tiny07zh	X	111	413.2	4092	15546	32	10	344	tiny	base	1	1
+task-4096	tiny08en	X	111	311.6	4096	15819	34	9	330	tiny	base	1	1
+task-4096	tiny08zh	X	011	346.1	4096	16072	35	9	322	tiny	base	1	1
+task-4096	tiny08en	X	111	270.3	4096	15819	34	9	330	tiny	base	2	2
+task-4096	tiny08zh	X	011	668.5	4096	16072	35	9	322	tiny	base	2	2
+task-4096	tiny07en	X	111	281.0	4092	15381	41	11	317	tiny	base	2	2
+task-4096	tiny07zh	X	111	257.4	4092	15546	32	10	344	tiny	base	2	2
+task-4096	tiny06en	S	11	908.1	4093	15649	25	8	341	tiny	base	2	2
+task-4096	tiny06zh	S	11	271.7	4033	14734	16	4	358	tiny	base	2	2
+task-4096	tiny05en	S	01	224.5	4095	15108	35	10	331	tiny	base	2	2
+task-4096	tiny05zh	S	01	227.7	4084	14877	37	11	318	tiny	base	2	2
+task-4096	tiny04en	S	111	218.5	4022	15563	36	10	307	tiny	base	2	2
+task-4096	tiny04zh	S	111	498.7	4092	15896	39	10	305	tiny	base	2	2
+task-4096	tiny03en	S	11	911.3	4091	15697	40	9	302	tiny	base	2	2
+task-4096	tiny03zh	S	11	998.8	4070	15586	40	10	312	tiny	base	2	2
+task-4096	tiny02en	S	111	424.4	4084	16068	31	10	362	tiny	base	2	2
+task-4096	tiny02zh	S	111	279.0	4095	15666	35	10	348	tiny	base	2	2
+task-4096	tiny01en	S	11	412.8	4095	15559	35	10	339	tiny	base	2	2
+task-4096	tiny01zh	S	11	435.3	4095	15531	35	10	329	tiny	base	2	2
+task-4096	tiny08en	X	111	566.4	4090	14517	31	8	276	tiny	full	3	2
+task-4096	tiny08zh	X	010	498.6	4096	14870	34	9	256	tiny	full	3	2
+task-4096	tiny07en	X	111	401.3	4096	14426	33	10	281	tiny	full	3	2
+task-4096	tiny07zh	X	111	381.9	4094	14438	28	10	280	tiny	full	3	2
+task-4096	tiny06en	S	11	477.3	4096	14763	23	6	279	tiny	full	3	2
+task-4096	tiny06zh	S	11	421.7	4074	13763	15	4	319	tiny	full	3	2
+task-4096	tiny05en	S	01	300.2	4092	14216	32	10	275	tiny	full	3	2
+task-4096	tiny05zh	S	01	377.2	4095	14021	31	11	275	tiny	full	3	2
+task-4096	tiny04en	S	111	252.8	4057	14523	34	10	254	tiny	full	3	2
+task-4096	tiny04zh	S	000	300.9	4090	14737	36	10	251	tiny	full	3	2
+task-4096	tiny03en	S	11	367.1	4091	14739	36	9	253	tiny	full	3	2
+task-4096	tiny03zh	S	11	374.3	4068	14608	36	10	260	tiny	full	3	2
+task-4096	tiny02en	S	111	330.4	4093	14886	32	10	262	tiny	full	3	2
+task-4096	tiny02zh	S	111	261.0	4049	14287	37	10	246	tiny	full	3	2
+task-4096	tiny01en	S	11	240.6	4095	14555	32	10	274	tiny	full	3	2
+task-4096	tiny01zh	S	11	274.9	4095	14519	34	10	256	tiny	full	3	2
+task-4096	httpx1en	X	111	804.2	4092	15265	40	11	286	httpx	base	0	1
+task-4096	httpx1zh	X	111	343.1	4064	15229	39	11	281	httpx	base	0	1
+task-4096	httpx2en	X	111	335.4	4090	16013	36	11	282	httpx	base	0	1
+task-4096	httpx2zh	X	111	386.8	4095	16158	37	7	269	httpx	base	0	1
+task-4096	httpx3en	X	---	447.8	4092	16274	32	10	286	httpx	base	0	1
+task-4096	httpx3zh	X	---	526.5	4090	15934	33	8	292	httpx	base	0	1
+task-4096	httpx4en	X	--1	422.2	4081	15701	35	8	273	httpx	base	0	1
+task-4096	httpx4zh	X	--1	405.2	4084	16124	30	6	316	httpx	base	0	1
+task-4096	httpx5en	X	111	358.9	4093	15895	32	10	323	httpx	base	0	1
+task-4096	httpx5zh	X	111	319.6	4056	15836	30	6	302	httpx	base	0	1
+task-4096	httpx6en	X	--1	382.8	4071	15675	36	8	297	httpx	base	0	1
+task-4096	httpx6zh	X	--1	460.6	4090	15947	36	8	277	httpx	base	0	1
+task-4096	httpx7en	X	--1	462.2	4061	15704	34	9	265	httpx	base	0	1
+task-4096	httpx7zh	X	--1	399.1	4095	16212	31	7	303	httpx	base	0	1
+task-4096	httpx8en	X	--1	555.6	4077	15390	43	9	247	httpx	base	0	1
+task-4096	httpx8zh	X	--1	771.3	4095	15624	38	8	269	httpx	base	0	1
+task-4096	httpx9en	X	--1	636.8	4093	15036	42	11	270	httpx	base	0	1
+task-4096	httpx9zh	X	--1	492.0	4095	15078	40	12	279	httpx	base	0	1
+task-4096	httpx10en	X	1111	421.1	4094	15682	37	10	295	httpx	base	0	1
+task-4096	httpx10zh	X	1111	337.1	4092	15341	39	9	278	httpx	base	0	1
+task-4096	httpx11en	X	111	358.1	4090	15760	38	11	273	httpx	base	0	1
+task-4096	httpx11zh	X	111	903.9	4056	15615	30	6	314	httpx	base	0	1
+task-4096	httpx12en	D	11	499.7	4093	15964	33	9	297	httpx	base	0	1
+task-4096	httpx12zh	D	11	714.7	4096	15960	38	7	284	httpx	base	0	1
+task-4096	httpx13en	D	11	536.8	4096	16138	30	8	322	httpx	base	0	1
+task-4096	httpx13zh	D	11	1500.6	3992	15462	35	10	302	httpx	base	0	1
+task-4096	httpx14en	D	11	597.1	4092	16094	28	8	331	httpx	base	0	1
+task-4096	httpx14zh	D	11	574.3	4095	15457	31	7	330	httpx	base	0	1
+task-4096	httpx15en	D	00	465.8	4086	15817	32	11	314	httpx	base	0	1
+task-4096	httpx15zh	D	11	325.4	4095	15331	39	10	297	httpx	base	0	1
+task-4096	httpx16en	D	00	307.2	4069	16035	31	10	321	httpx	base	0	1
+task-4096	httpx16zh	D	11	411.5	4096	15496	36	10	309	httpx	base	0	1
+task-4096	httpx17en	S	11	578.8	4095	15314	37	7	305	httpx	base	0	1
+task-4096	httpx17zh	S	11	610.2	4096	15345	39	8	305	httpx	base	0	1
+task-4096	httpx18en	S	--	831.7	4093	16523	30	8	300	httpx	base	0	1
+task-4096	httpx18zh	S	--	643.9	4088	15657	43	7	231	httpx	base	0	1
+task-4096	httpx19en	S	1	641.3	4095	16165	32	6	301	httpx	base	0	1
+task-4096	httpx19zh	S	1	493.6	4085	15782	36	9	284	httpx	base	0	1
+task-4096	httpx20en	S	-	328.2	4095	16614	30	7	292	httpx	base	0	1
+task-4096	httpx20zh	S	-	421.4	4095	15929	41	11	266	httpx	base	0	1
+task-4096	httpx21en	S	-	338.4	4055	16235	32	8	287	httpx	base	0	1
+task-4096	httpx21zh	S	-	438.1	4077	15918	38	10	280	httpx	base	0	1
+task-4096	httpx22en	N		341.9	4070	16432	31	11	283	httpx	base	0	1
+task-4096	httpx22zh	N		549.2	4095	15085	39	10	244	httpx	base	0	1
+task-4096	httpx23en	N		971.0	4093	15715	34	8	302	httpx	base	0	1
+task-4096	httpx23zh	N		789.0	4095	15577	39	8	266	httpx	base	0	1
+task-4096	httpx24en	N		335.8	3997	14905	41	6	286	httpx	base	0	1
+task-4096	httpx24zh	N		429.3	4096	15294	45	5	275	httpx	base	0	1
+task-4096	httpx25en	N		330.0	4055	15191	35	10	307	httpx	base	0	1
+task-4096	httpx25zh	N		348.0	1270	4904	3	2	24	httpx	base	0	1
+task-4096	httpx26en	N		418.3	4061	15851	34	10	301	httpx	base	0	1
+task-4096	httpx26zh	N		470.6	4058	15701	30	6	322	httpx	base	0	1
+task-4096	httpx27en	N		372.2	4094	15704	34	10	309	httpx	base	0	1
+task-4096	httpx27zh	N		379.2	4091	15222	34	8	317	httpx	base	0	1
+task-4096	httpx28en	N		323.9	4096	16064	47	9	286	httpx	base	0	1
+task-4096	httpx28zh	N		316.3	4072	15940	43	10	278	httpx	base	0	1
+task-4096	httpx1en	X	111	427.7	4095	14206	39	12	232	httpx	full	1	1
+task-4096	httpx1zh	X	111	339.1	4095	14263	37	11	236	httpx	full	1	1
+task-4096	httpx2en	X	111	442.9	4088	15186	29	10	254	httpx	full	1	1
+task-4096	httpx2zh	X	111	376.3	4095	15359	28	6	250	httpx	full	1	1
+task-4096	httpx3en	X	---	743.9	4096	15142	33	9	219	httpx	full	1	1
+task-4096	httpx3zh	X	---	419.9	4090	14903	28	7	240	httpx	full	1	1
+task-4096	httpx4en	X	--1	358.1	4090	14871	28	8	246	httpx	full	1	1
+task-4096	httpx4zh	X	--1	337.5	4086	14698	27	6	258	httpx	full	1	1
+task-4096	httpx5en	X	111	353.7	4090	14998	29	9	265	httpx	full	1	1
+task-4096	httpx5zh	X	111	558.5	4091	15053	25	5	265	httpx	full	1	1
+task-4096	httpx6en	X	--1	648.5	4092	14704	36	8	227	httpx	full	1	1
+task-4096	httpx6zh	X	--1	652.9	4093	15001	30	7	242	httpx	full	1	1
+task-4096	httpx7en	X	--1	1043.8	4094	15072	32	9	225	httpx	full	1	1
+task-4096	httpx7zh	X	--1	462.4	4096	15186	30	7	235	httpx	full	1	1
+task-4096	httpx8en	X	--1	396.7	4080	14803	33	8	235	httpx	full	1	1
+task-4096	httpx8zh	X	--1	569.9	4095	14858	33	8	220	httpx	full	1	1
+task-4096	httpx9en	X	--1	403.4	4087	14319	36	11	235	httpx	full	1	1
+task-4096	httpx9zh	X	--1	536.3	4026	14120	34	12	240	httpx	full	1	1
+task-4096	httpx10en	X	1111	571.2	4057	14457	34	10	244	httpx	full	1	1
+task-4096	httpx10zh	X	1111	646.0	4089	14538	34	9	244	httpx	full	1	1
+task-4096	httpx11en	X	111	361.8	4075	14876	30	10	249	httpx	full	1	1
+task-4096	httpx11zh	X	111	279.4	4083	14568	27	6	265	httpx	full	1	1
+task-4096	httpx12en	D	11	300.4	4092	14926	30	8	254	httpx	full	1	1
+task-4096	httpx12zh	D	11	322.1	4060	14908	30	5	251	httpx	full	1	1
+task-4096	httpx13en	D	11	305.8	4074	14994	26	8	259	httpx	full	1	1
+task-4096	httpx13zh	D	11	288.4	4039	14358	29	9	257	httpx	full	1	1
+task-4096	httpx14en	D	11	298.1	4093	14845	21	6	285	httpx	full	1	1
+task-4096	httpx14zh	D	11	287.0	4096	14316	28	6	273	httpx	full	1	1
+task-4096	httpx15en	D	00	317.4	4055	14576	25	12	259	httpx	full	1	1
+task-4096	httpx15zh	D	11	350.4	4050	14409	29	9	265	httpx	full	1	1
+task-4096	httpx16en	D	00	340.3	4048	15217	22	9	275	httpx	full	1	1
+task-4096	httpx16zh	D	11	380.6	4044	14453	29	8	258	httpx	full	1	1
+task-4096	httpx17en	S	11	336.2	4094	14358	32	7	256	httpx	full	1	1
+task-4096	httpx17zh	S	11	493.6	4095	14311	35	8	252	httpx	full	1	1
+task-4096	httpx18en	S	--	322.9	4090	15435	27	7	256	httpx	full	1	1
+task-4096	httpx18zh	S	--	319.3	4095	14747	35	7	210	httpx	full	1	1
+task-4096	httpx19en	S	1	334.6	4093	15130	30	6	251	httpx	full	1	1
+task-4096	httpx19zh	S	1	520.3	4031	14670	32	8	237	httpx	full	1	1
+task-4096	httpx20en	S	-	550.1	4095	15675	26	7	252	httpx	full	1	1
+task-4096	httpx20zh	S	-	352.1	4093	15093	32	9	237	httpx	full	1	1
+task-4096	httpx21en	S	-	356.9	4057	15363	26	6	252	httpx	full	1	1
+task-4096	httpx21zh	S	-	382.9	4086	15134	31	9	245	httpx	full	1	1
+task-4096	httpx22en	N		352.1	4064	15366	27	10	240	httpx	full	1	1
+task-4096	httpx22zh	N		358.8	4092	14301	34	10	220	httpx	full	1	1
+task-4096	httpx23en	N		167.5	85	258	0	0	0	httpx	full	1	1
+task-4096	httpx23zh	N		312.2	4094	14723	29	7	244	httpx	full	1	1
+task-4096	httpx24en	N		174.1	85	258	0	0	0	httpx	full	1	1
+task-4096	httpx24zh	N		279.4	4068	14230	36	5	243	httpx	full	1	1
+task-4096	httpx25en	N		165.1	900	3629	0	0	0	httpx	full	1	1
+task-4096	httpx25zh	N		166.2	85	258	0	0	0	httpx	full	1	1
+task-4096	httpx26en	N		316.1	4066	14931	27	8	266	httpx	full	1	1
+task-4096	httpx26zh	N		291.2	4058	14942	28	6	263	httpx	full	1	1
+task-4096	httpx27en	N		308.8	4049	14466	32	10	243	httpx	full	1	1
+task-4096	httpx27zh	N		346.4	4076	14229	27	7	270	httpx	full	1	1
+task-4096	httpx28en	N		281.2	4066	14987	40	9	227	httpx	full	1	1
+task-4096	httpx28zh	N		296.7	4042	14487	40	9	223	httpx	full	1	1
+task-4096	httpx28en	N		333.8	4066	14987	40	9	227	httpx	full	2	2
+task-4096	httpx28zh	N		325.1	4042	14487	40	9	223	httpx	full	2	2
+task-4096	httpx27en	N		350.2	4049	14466	32	10	243	httpx	full	2	2
+task-4096	httpx27zh	N		375.1	4076	14229	27	7	270	httpx	full	2	2
+task-4096	httpx26en	N		361.6	4066	14931	27	8	266	httpx	full	2	2
+task-4096	httpx26zh	N		321.4	4058	14942	28	6	263	httpx	full	2	2
+task-4096	httpx25en	N		184.9	900	3629	0	0	0	httpx	full	2	2
+task-4096	httpx25zh	N		215.7	85	258	0	0	0	httpx	full	2	2
+task-4096	httpx24en	N		206.4	85	258	0	0	0	httpx	full	2	2
+task-4096	httpx24zh	N		389.4	4068	14230	36	5	243	httpx	full	2	2
+task-4096	httpx23en	N		176.8	85	258	0	0	0	httpx	full	2	2
+task-4096	httpx23zh	N		460.2	4094	14723	29	7	244	httpx	full	2	2
+task-4096	httpx22en	N		302.0	4064	15366	27	10	240	httpx	full	2	2
+task-4096	httpx22zh	N		325.7	4092	14301	34	10	220	httpx	full	2	2
+task-4096	httpx21en	S	-	318.4	4057	15363	26	6	252	httpx	full	2	2
+task-4096	httpx21zh	S	-	366.6	4086	15134	31	9	245	httpx	full	2	2
+task-4096	httpx20en	S	-	357.1	4095	15675	26	7	252	httpx	full	2	2
+task-4096	httpx20zh	S	-	382.3	4093	15093	32	9	237	httpx	full	2	2
+task-4096	httpx19en	S	1	328.6	4093	15130	30	6	251	httpx	full	2	2
+task-4096	httpx19zh	S	1	373.1	4031	14670	32	8	237	httpx	full	2	2
+task-4096	httpx18en	S	--	320.9	4090	15435	27	7	256	httpx	full	2	2
+task-4096	httpx18zh	S	--	308.7	4095	14747	35	7	210	httpx	full	2	2
+task-4096	httpx17en	S	11	279.6	4094	14358	32	7	256	httpx	full	2	2
+task-4096	httpx17zh	S	11	288.3	4095	14311	35	8	252	httpx	full	2	2
+task-4096	httpx16en	D	00	301.1	4048	15217	22	9	275	httpx	full	2	2
+task-4096	httpx16zh	D	11	344.5	4044	14453	29	8	258	httpx	full	2	2
+task-4096	httpx15en	D	00	343.6	4055	14576	25	12	259	httpx	full	2	2
+task-4096	httpx15zh	D	11	318.5	4050	14409	29	9	265	httpx	full	2	2
+task-4096	httpx14en	D	11	311.5	4093	14845	21	6	285	httpx	full	2	2
+task-4096	httpx14zh	D	11	272.8	4096	14316	28	6	273	httpx	full	2	2
+task-4096	httpx13en	D	11	297.3	4074	14994	26	8	259	httpx	full	2	2
+task-4096	httpx13zh	D	11	287.8	4039	14358	29	9	257	httpx	full	2	2
+task-4096	httpx12en	D	11	283.3	4092	14926	30	8	254	httpx	full	2	2
+task-4096	httpx12zh	D	11	283.7	4060	14908	30	5	251	httpx	full	2	2
+task-4096	httpx11en	X	111	297.3	4075	14876	30	10	249	httpx	full	2	2
+task-4096	httpx11zh	X	111	291.3	4083	14568	27	6	265	httpx	full	2	2
+task-4096	httpx10en	X	1111	299.5	4057	14457	34	10	244	httpx	full	2	2
+task-4096	httpx10zh	X	1111	315.5	4089	14538	34	9	244	httpx	full	2	2
+task-4096	httpx9en	X	--1	341.3	4087	14319	36	11	235	httpx	full	2	2
+task-4096	httpx9zh	X	--1	386.7	4026	14120	34	12	240	httpx	full	2	2
+task-4096	httpx8en	X	--1	351.0	4080	14803	33	8	235	httpx	full	2	2
+task-4096	httpx8zh	X	--1	343.7	4095	14858	33	8	220	httpx	full	2	2
+task-4096	httpx7en	X	--1	369.7	4094	15072	32	9	225	httpx	full	2	2
+task-4096	httpx7zh	X	--1	318.7	4096	15186	30	7	235	httpx	full	2	2
+task-4096	httpx6en	X	--1	397.0	4092	14704	36	8	227	httpx	full	2	2
+task-4096	httpx6zh	X	--1	381.9	4093	15001	30	7	242	httpx	full	2	2
+task-4096	httpx5en	X	111	325.4	4090	14998	29	9	265	httpx	full	2	2
+task-4096	httpx5zh	X	111	307.4	4091	15053	25	5	265	httpx	full	2	2
+task-4096	httpx4en	X	--1	334.4	4090	14871	28	8	246	httpx	full	2	2
+task-4096	httpx4zh	X	--1	289.0	4086	14698	27	6	258	httpx	full	2	2
+task-4096	httpx3en	X	---	299.5	4096	15142	33	9	219	httpx	full	2	2
+task-4096	httpx3zh	X	---	371.7	4090	14903	28	7	240	httpx	full	2	2
+task-4096	httpx2en	X	111	289.5	4088	15186	29	10	254	httpx	full	2	2
+task-4096	httpx2zh	X	111	305.0	4095	15359	28	6	250	httpx	full	2	2
+task-4096	httpx1en	X	111	304.2	4095	14206	39	12	232	httpx	full	2	2
+task-4096	httpx1zh	X	111	297.3	4095	14263	37	11	236	httpx	full	2	2
+task-4096	httpx28en	N		356.4	4096	16064	47	9	286	httpx	base	3	2
+task-4096	httpx28zh	N		536.7	4072	15940	43	10	278	httpx	base	3	2
+task-4096	httpx27en	N		352.3	4094	15704	34	10	309	httpx	base	3	2
+task-4096	httpx27zh	N		435.2	4091	15222	34	8	317	httpx	base	3	2
+task-4096	httpx26en	N		319.9	4061	15851	34	10	301	httpx	base	3	2
+task-4096	httpx26zh	N		296.1	4058	15701	30	6	322	httpx	base	3	2
+task-4096	httpx25en	N		249.5	4055	15191	35	10	307	httpx	base	3	2
+task-4096	httpx25zh	N		235.8	1270	4904	3	2	24	httpx	base	3	2
+task-4096	httpx24en	N		251.8	3997	14905	41	6	286	httpx	base	3	2
+task-4096	httpx24zh	N		284.5	4096	15294	45	5	275	httpx	base	3	2
+task-4096	httpx23en	N		261.9	4093	15715	34	8	302	httpx	base	3	2
+task-4096	httpx23zh	N		336.1	4095	15577	39	8	266	httpx	base	3	2
+task-4096	httpx22en	N		303.1	4070	16432	31	11	283	httpx	base	3	2
+task-4096	httpx22zh	N		371.9	4095	15085	39	10	244	httpx	base	3	2
+task-4096	httpx21en	S	-	320.6	4055	16235	32	8	287	httpx	base	3	2
+task-4096	httpx21zh	S	-	345.6	4077	15918	38	10	280	httpx	base	3	2
+task-4096	httpx20en	S	-	303.2	4095	16614	30	7	292	httpx	base	3	2
+task-4096	httpx20zh	S	-	339.5	4095	15929	41	11	266	httpx	base	3	2
+task-4096	httpx19en	S	1	295.8	4095	16165	32	6	301	httpx	base	3	2
+task-4096	httpx19zh	S	1	311.2	4085	15782	36	9	284	httpx	base	3	2
+task-4096	httpx18en	S	--	286.9	4093	16523	30	8	300	httpx	base	3	2
+task-4096	httpx18zh	S	--	293.6	4088	15657	43	7	231	httpx	base	3	2
+task-4096	httpx17en	S	11	267.0	4095	15314	37	7	305	httpx	base	3	2
+task-4096	httpx17zh	S	11	272.4	4096	15345	39	8	305	httpx	base	3	2
+task-4096	httpx16en	D	00	299.5	4069	16035	31	10	321	httpx	base	3	2
+task-4096	httpx16zh	D	11	358.9	4096	15496	36	10	309	httpx	base	3	2
+task-4096	httpx15en	D	00	377.9	4086	15817	32	11	314	httpx	base	3	2
+task-4096	httpx15zh	D	11	302.4	4095	15331	39	10	297	httpx	base	3	2
+task-4096	httpx14en	D	11	276.7	4092	16094	28	8	331	httpx	base	3	2
+task-4096	httpx14zh	D	11	270.5	4095	15457	31	7	330	httpx	base	3	2
+task-4096	httpx13en	D	11	282.2	4096	16138	30	8	322	httpx	base	3	2
+task-4096	httpx13zh	D	11	291.5	3992	15462	35	10	302	httpx	base	3	2
+task-4096	httpx12en	D	11	311.6	4093	15964	33	9	297	httpx	base	3	2
+task-4096	httpx12zh	D	11	322.9	4096	15960	38	7	284	httpx	base	3	2
+task-4096	httpx11en	X	111	320.5	4090	15760	38	11	273	httpx	base	3	2
+task-4096	httpx11zh	X	111	339.7	4056	15615	30	6	314	httpx	base	3	2
+task-4096	httpx10en	X	1111	352.4	4094	15682	37	10	295	httpx	base	3	2
+task-4096	httpx10zh	X	1111	508.7	4092	15341	39	9	278	httpx	base	3	2
+task-4096	httpx9en	X	--1	340.3	4093	15036	42	11	270	httpx	base	3	2
+task-4096	httpx9zh	X	--1	341.4	4095	15078	40	12	279	httpx	base	3	2
+task-4096	httpx8en	X	--1	462.9	4077	15390	43	9	247	httpx	base	3	2
+task-4096	httpx8zh	X	--1	321.1	4095	15624	38	8	269	httpx	base	3	2
+task-4096	httpx7en	X	--1	384.0	4061	15704	34	9	265	httpx	base	3	2
+task-4096	httpx7zh	X	--1	308.8	4095	16212	31	7	303	httpx	base	3	2
+task-4096	httpx6en	X	--1	346.7	4071	15675	36	8	297	httpx	base	3	2
+task-4096	httpx6zh	X	--1	311.8	4090	15947	36	8	277	httpx	base	3	2
+task-4096	httpx5en	X	111	286.7	4093	15895	32	10	323	httpx	base	3	2
+task-4096	httpx5zh	X	111	264.8	4056	15836	30	6	302	httpx	base	3	2
+task-4096	httpx4en	X	--1	342.3	4081	15701	35	8	273	httpx	base	3	2
+task-4096	httpx4zh	X	--1	284.1	4084	16124	30	6	316	httpx	base	3	2
+task-4096	httpx3en	X	---	307.2	4092	16274	32	10	286	httpx	base	3	2
+task-4096	httpx3zh	X	---	365.8	4090	15934	33	8	292	httpx	base	3	2
+task-4096	httpx2en	X	111	276.4	4090	16013	36	11	282	httpx	base	3	2
+task-4096	httpx2zh	X	111	298.4	4095	16158	37	7	269	httpx	base	3	2
+task-4096	httpx1en	X	111	294.5	4092	15265	40	11	286	httpx	base	3	2
+task-4096	httpx1zh	X	111	305.3	4064	15229	39	11	281	httpx	base	3	2
+task-4096	jinja29en	X	1111	397.2	4095	15018	40	12	213	jinja	full	0	1
+task-4096	jinja29zh	X	1111	330.4	4096	14729	38	9	215	jinja	full	0	1
+task-4096	jinja30en	X	1111	341.2	4095	13967	30	8	235	jinja	full	0	1
+task-4096	jinja30zh	X	1111	311.4	4093	13846	29	11	235	jinja	full	0	1
+task-4096	jinja31en	X	111	301.1	4094	15011	29	10	247	jinja	full	0	1
+task-4096	jinja31zh	X	111	309.3	4062	14150	33	7	217	jinja	full	0	1
+task-4096	jinja32en	X	1111	298.5	4093	14335	32	9	224	jinja	full	0	1
+task-4096	jinja32zh	X	1111	368.4	4065	14087	29	9	227	jinja	full	0	1
+task-4096	jinja33en	X	1111	355.5	4087	14274	27	9	253	jinja	full	0	1
+task-4096	jinja33zh	X	1100	345.6	4096	14716	29	10	225	jinja	full	0	1
+task-4096	jinja34en	X	1111	323.2	4088	14461	30	9	223	jinja	full	0	1
+task-4096	jinja34zh	X	1111	378.4	4076	14078	32	11	218	jinja	full	0	1
+task-4096	jinja35en	X	111	330.3	4096	14878	39	12	206	jinja	full	0	1
+task-4096	jinja35zh	X	111	320.6	4092	14693	39	10	210	jinja	full	0	1
+task-4096	jinja36en	X	1111	316.0	4091	14204	30	10	230	jinja	full	0	1
+task-4096	jinja36zh	X	1111	333.9	4093	14262	31	10	226	jinja	full	0	1
+task-4096	jinja37en	X	111	347.2	4095	14588	28	11	263	jinja	full	0	1
+task-4096	jinja37zh	X	111	309.5	4093	13881	27	9	259	jinja	full	0	1
+task-4096	jinja38en	X	111	299.7	4025	14022	29	7	249	jinja	full	0	1
+task-4096	jinja38zh	X	111	303.6	4089	13934	28	8	259	jinja	full	0	1
+task-4096	jinja39en	X	111	317.5	4089	14872	30	10	242	jinja	full	0	1
+task-4096	jinja39zh	X	111	295.5	4055	14558	29	8	233	jinja	full	0	1
+task-4096	jinja40en	X	111	316.9	4095	15192	27	8	246	jinja	full	0	1
+task-4096	jinja40zh	X	111	326.3	4095	15047	26	7	242	jinja	full	0	1
+task-4096	jinja41en	D	11	333.1	4088	14788	33	10	245	jinja	full	0	1
+task-4096	jinja41zh	D	11	320.1	4095	14120	43	12	212	jinja	full	0	1
+task-4096	jinja42en	D	11	320.2	4082	14124	38	11	249	jinja	full	0	1
+task-4096	jinja42zh	D	11	335.0	4094	14310	37	10	252	jinja	full	0	1
+task-4096	jinja43en	D	11	329.1	4089	14277	37	10	237	jinja	full	0	1
+task-4096	jinja43zh	D	11	334.6	4090	14372	36	10	240	jinja	full	0	1
+task-4096	jinja44en	D	01	316.0	4095	14627	35	11	233	jinja	full	0	1
+task-4096	jinja44zh	D	11	321.3	4095	14266	38	9	234	jinja	full	0	1
+task-4096	jinja45en	D	11	315.3	4096	15223	29	8	238	jinja	full	0	1
+task-4096	jinja45zh	D	11	300.0	4089	15313	25	4	253	jinja	full	0	1
+task-4096	jinja46en	S	11	328.0	4078	14616	27	8	252	jinja	full	0	1
+task-4096	jinja46zh	S	11	327.5	4060	14580	31	10	218	jinja	full	0	1
+task-4096	jinja47en	S	11	324.5	4094	14962	35	10	204	jinja	full	0	1
+task-4096	jinja47zh	S	11	316.4	4084	14762	33	5	211	jinja	full	0	1
+task-4096	jinja48en	S	1	308.9	4096	14613	29	10	251	jinja	full	0	1
+task-4096	jinja48zh	S	1	332.2	4022	14292	30	11	225	jinja	full	0	1
+task-4096	jinja49en	S	1	334.5	4083	14933	31	8	239	jinja	full	0	1
+task-4096	jinja49zh	S	1	317.6	4088	15223	25	6	256	jinja	full	0	1
+task-4096	jinja50en	N		304.5	4052	14631	33	9	215	jinja	full	0	1
+task-4096	jinja50zh	N		174.2	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja51en	N		272.9	4094	15063	31	9	233	jinja	full	0	1
+task-4096	jinja51zh	N		167.7	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja52en	N		164.4	994	4159	0	0	0	jinja	full	0	1
+task-4096	jinja52zh	N		182.0	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja53en	N		170.2	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja53zh	N		174.9	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja54en	N		163.0	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja54zh	N		169.5	83	258	0	0	0	jinja	full	0	1
+task-4096	jinja55en	N		302.3	4095	14405	37	10	202	jinja	full	0	1
+task-4096	jinja55zh	N		313.8	4089	14907	30	10	229	jinja	full	0	1
+task-4096	jinja56en	N		300.5	4093	14869	33	11	209	jinja	full	0	1
+task-4096	jinja56zh	N		324.8	4074	14967	29	9	239	jinja	full	0	1
+task-4096	jinja29en	X	1111	380.1	4096	15996	42	12	255	jinja	base	1	1
+task-4096	jinja29zh	X	1111	318.6	4091	15662	43	10	247	jinja	base	1	1
+task-4096	jinja30en	X	1111	297.2	4090	15131	35	9	276	jinja	base	1	1
+task-4096	jinja30zh	X	1111	318.7	4061	14818	35	11	271	jinja	base	1	1
+task-4096	jinja31en	X	111	294.7	4082	16090	33	11	289	jinja	base	1	1
+task-4096	jinja31zh	X	111	295.3	4054	15137	40	7	245	jinja	base	1	1
+task-4096	jinja32en	X	1111	293.4	4095	15316	37	9	266	jinja	base	1	1
+task-4096	jinja32zh	X	1111	308.1	4095	15347	31	10	290	jinja	base	1	1
+task-4096	jinja33en	X	1111	290.8	4044	15091	31	9	296	jinja	base	1	1
+task-4096	jinja33zh	X	1100	315.9	4089	15310	32	10	270	jinja	base	1	1
+task-4096	jinja34en	X	1111	302.8	4091	15613	31	9	275	jinja	base	1	1
+task-4096	jinja34zh	X	1111	318.3	4094	15061	36	11	266	jinja	base	1	1
+task-4096	jinja35en	X	111	316.9	4096	15851	42	12	243	jinja	base	1	1
+task-4096	jinja35zh	X	111	304.8	4089	15535	44	10	241	jinja	base	1	1
+task-4096	jinja36en	X	1111	336.8	4071	15387	32	10	269	jinja	base	1	1
+task-4096	jinja36zh	X	1111	336.7	4086	14948	36	10	264	jinja	base	1	1
+task-4096	jinja37en	X	111	303.8	4096	15551	34	11	302	jinja	base	1	1
+task-4096	jinja37zh	X	111	303.7	4067	14811	34	10	294	jinja	base	1	1
+task-4096	jinja38en	X	111	285.7	4070	15209	33	10	298	jinja	base	1	1
+task-4096	jinja38zh	X	111	307.9	4095	15034	32	9	307	jinja	base	1	1
+task-4096	jinja39en	X	111	306.7	4094	15758	36	11	276	jinja	base	1	1
+task-4096	jinja39zh	X	111	302.5	4069	15515	37	8	259	jinja	base	1	1
+task-4096	jinja40en	X	111	289.8	4095	15936	33	9	291	jinja	base	1	1
+task-4096	jinja40zh	X	111	291.5	4091	16011	29	7	288	jinja	base	1	1
+task-4096	jinja41en	D	11	304.2	4084	15536	40	11	282	jinja	base	1	1
+task-4096	jinja41zh	D	11	300.4	4094	14745	50	12	250	jinja	base	1	1
+task-4096	jinja42en	D	11	295.1	4095	14892	45	11	288	jinja	base	1	1
+task-4096	jinja42zh	D	11	285.2	4091	15172	42	11	304	jinja	base	1	1
+task-4096	jinja43en	D	11	316.2	4094	15066	44	11	284	jinja	base	1	1
+task-4096	jinja43zh	D	11	277.4	4079	15028	41	11	287	jinja	base	1	1
+task-4096	jinja44en	D	01	299.6	4095	15250	42	11	270	jinja	base	1	1
+task-4096	jinja44zh	D	01	328.0	4085	15062	43	10	276	jinja	base	1	1
+task-4096	jinja45en	D	11	307.9	4094	16236	33	8	279	jinja	base	1	1
+task-4096	jinja45zh	D	11	277.5	4093	16419	31	6	288	jinja	base	1	1
+task-4096	jinja46en	S	11	302.8	4094	15970	31	11	319	jinja	base	1	1
+task-4096	jinja46zh	S	11	309.7	4052	15849	32	9	274	jinja	base	1	1
+task-4096	jinja47en	S	11	332.4	4094	15743	38	11	248	jinja	base	1	1
+task-4096	jinja47zh	S	11	292.3	4092	16043	35	5	274	jinja	base	1	1
+task-4096	jinja48en	S	1	285.0	4095	15869	32	9	303	jinja	base	1	1
+task-4096	jinja48zh	S	1	305.8	4092	15806	31	10	295	jinja	base	1	1
+task-4096	jinja49en	S	1	321.8	4089	16172	33	9	290	jinja	base	1	1
+task-4096	jinja49zh	S	1	280.6	4095	16365	32	7	289	jinja	base	1	1
+task-4096	jinja50en	N		290.1	4092	15862	36	9	267	jinja	base	1	1
+task-4096	jinja50zh	N		275.7	4029	15625	36	8	234	jinja	base	1	1
+task-4096	jinja51en	N		255.7	4093	16196	36	10	270	jinja	base	1	1
+task-4096	jinja51zh	N		273.8	4081	16023	36	8	254	jinja	base	1	1
+task-4096	jinja52en	N		258.5	4096	16123	21	8	357	jinja	base	1	1
+task-4096	jinja52zh	N		274.5	4086	15735	26	10	327	jinja	base	1	1
+task-4096	jinja53en	N		265.4	4096	15793	34	10	284	jinja	base	1	1
+task-4096	jinja53zh	N		279.6	4096	15632	30	10	275	jinja	base	1	1
+task-4096	jinja54en	N		265.8	4094	15863	34	10	282	jinja	base	1	1
+task-4096	jinja54zh	N		259.9	4084	15445	31	9	304	jinja	base	1	1
+task-4096	jinja55en	N		265.6	4094	15344	38	10	261	jinja	base	1	1
+task-4096	jinja55zh	N		273.8	4093	15805	34	9	274	jinja	base	1	1
+task-4096	jinja56en	N		266.4	4094	15697	37	11	244	jinja	base	1	1
+task-4096	jinja56zh	N		284.8	4088	16031	32	9	289	jinja	base	1	1
+task-4096	jinja56en	N		302.3	4094	15697	37	11	244	jinja	base	2	2
+task-4096	jinja56zh	N		298.4	4088	16031	32	9	289	jinja	base	2	2
+task-4096	jinja55en	N		274.5	4094	15344	38	10	261	jinja	base	2	2
+task-4096	jinja55zh	N		287.5	4093	15805	34	9	274	jinja	base	2	2
+task-4096	jinja54en	N		263.0	4094	15863	34	10	282	jinja	base	2	2
+task-4096	jinja54zh	N		257.2	4084	15445	31	9	304	jinja	base	2	2
+task-4096	jinja53en	N		260.7	4096	15793	34	10	284	jinja	base	2	2
+task-4096	jinja53zh	N		270.9	4096	15632	30	10	275	jinja	base	2	2
+task-4096	jinja52en	N		238.8	4096	16123	21	8	357	jinja	base	2	2
+task-4096	jinja52zh	N		259.0	4086	15735	26	10	327	jinja	base	2	2
+task-4096	jinja51en	N		249.6	4093	16196	36	10	270	jinja	base	2	2
+task-4096	jinja51zh	N		271.8	4081	16023	36	8	254	jinja	base	2	2
+task-4096	jinja50en	N		271.0	4092	15862	36	9	267	jinja	base	2	2
+task-4096	jinja50zh	N		275.9	4029	15625	36	8	234	jinja	base	2	2
+task-4096	jinja49en	S	1	291.4	4089	16172	33	9	290	jinja	base	2	2
+task-4096	jinja49zh	S	1	264.5	4095	16365	32	7	289	jinja	base	2	2
+task-4096	jinja48en	S	1	254.8	4095	15869	32	9	303	jinja	base	2	2
+task-4096	jinja48zh	S	1	266.0	4092	15806	31	10	295	jinja	base	2	2
+task-4096	jinja47en	S	11	285.8	4094	15743	38	11	248	jinja	base	2	2
+task-4096	jinja47zh	S	11	247.1	4092	16043	35	5	274	jinja	base	2	2
+task-4096	jinja46en	S	11	259.9	4094	15970	31	11	319	jinja	base	2	2
+task-4096	jinja46zh	S	11	268.3	4052	15849	32	9	274	jinja	base	2	2
+task-4096	jinja45en	D	11	262.6	4094	16236	33	8	279	jinja	base	2	2
+task-4096	jinja45zh	D	11	245.8	4093	16419	31	6	288	jinja	base	2	2
+task-4096	jinja44en	D	01	283.6	4095	15250	42	11	270	jinja	base	2	2
+task-4096	jinja44zh	D	01	292.7	4085	15062	43	10	276	jinja	base	2	2
+task-4096	jinja43en	D	11	296.0	4094	15066	44	11	284	jinja	base	2	2
+task-4096	jinja43zh	D	11	273.6	4079	15028	41	11	287	jinja	base	2	2
+task-4096	jinja42en	D	11	276.4	4095	14892	45	11	288	jinja	base	2	2
+task-4096	jinja42zh	D	11	275.2	4091	15172	42	11	304	jinja	base	2	2
+task-4096	jinja41en	D	11	288.4	4084	15536	40	11	282	jinja	base	2	2
+task-4096	jinja41zh	D	11	293.6	4094	14745	50	12	250	jinja	base	2	2
+task-4096	jinja40en	X	111	294.5	4095	15936	33	9	291	jinja	base	2	2
+task-4096	jinja40zh	X	111	296.6	4091	16011	29	7	288	jinja	base	2	2
+task-4096	jinja39en	X	111	289.0	4094	15758	36	11	276	jinja	base	2	2
+task-4096	jinja39zh	X	111	273.6	4069	15515	37	8	259	jinja	base	2	2
+task-4096	jinja38en	X	111	285.8	4070	15209	33	10	298	jinja	base	2	2
+task-4096	jinja38zh	X	111	280.5	4095	15034	32	9	307	jinja	base	2	2
+task-4096	jinja37en	X	111	281.6	4096	15551	34	11	302	jinja	base	2	2
+task-4096	jinja37zh	X	111	274.3	4067	14811	34	10	294	jinja	base	2	2
+task-4096	jinja36en	X	1111	270.8	4071	15387	32	10	269	jinja	base	2	2
+task-4096	jinja36zh	X	1111	287.3	4086	14948	36	10	264	jinja	base	2	2
+task-4096	jinja35en	X	111	281.6	4096	15851	42	12	243	jinja	base	2	2
+task-4096	jinja35zh	X	111	275.7	4089	15535	44	10	241	jinja	base	2	2
+task-4096	jinja34en	X	1111	274.9	4091	15613	31	9	275	jinja	base	2	2
+task-4096	jinja34zh	X	1111	293.5	4094	15061	36	11	266	jinja	base	2	2
+task-4096	jinja33en	X	1111	277.7	4044	15091	31	9	296	jinja	base	2	2
+task-4096	jinja33zh	X	1100	318.9	4089	15310	32	10	270	jinja	base	2	2
+task-4096	jinja32en	X	1111	289.3	4095	15316	37	9	266	jinja	base	2	2
+task-4096	jinja32zh	X	1111	300.7	4095	15347	31	10	290	jinja	base	2	2
+task-4096	jinja31en	X	111	290.7	4082	16090	33	11	289	jinja	base	2	2
+task-4096	jinja31zh	X	111	298.9	4054	15137	40	7	245	jinja	base	2	2
+task-4096	jinja30en	X	1111	278.1	4090	15131	35	9	276	jinja	base	2	2
+task-4096	jinja30zh	X	1111	295.6	4061	14818	35	11	271	jinja	base	2	2
+task-4096	jinja29en	X	1111	287.3	4096	15996	42	12	255	jinja	base	2	2
+task-4096	jinja29zh	X	1111	275.4	4091	15662	43	10	247	jinja	base	2	2
+task-4096	jinja56en	N		296.9	4093	14869	33	11	209	jinja	full	3	2
+task-4096	jinja56zh	N		281.9	4074	14967	29	9	239	jinja	full	3	2
+task-4096	jinja55en	N		276.8	4095	14405	37	10	202	jinja	full	3	2
+task-4096	jinja55zh	N		287.3	4089	14907	30	10	229	jinja	full	3	2
+task-4096	jinja54en	N		130.8	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja54zh	N		138.1	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja53en	N		131.9	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja53zh	N		143.7	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja52en	N		134.4	994	4159	0	0	0	jinja	full	3	2
+task-4096	jinja52zh	N		144.7	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja51en	N		241.9	4094	15063	31	9	233	jinja	full	3	2
+task-4096	jinja51zh	N		143.4	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja50en	N		270.9	4052	14631	33	9	215	jinja	full	3	2
+task-4096	jinja50zh	N		143.5	83	258	0	0	0	jinja	full	3	2
+task-4096	jinja49en	S	1	288.8	4083	14933	31	8	239	jinja	full	3	2
+task-4096	jinja49zh	S	1	282.8	4088	15223	25	6	256	jinja	full	3	2
+task-4096	jinja48en	S	1	270.5	4096	14613	29	10	251	jinja	full	3	2
+task-4096	jinja48zh	S	1	278.5	4022	14292	30	11	225	jinja	full	3	2
+task-4096	jinja47en	S	11	276.8	4094	14962	35	10	204	jinja	full	3	2
+task-4096	jinja47zh	S	11	271.5	4084	14762	33	5	211	jinja	full	3	2
+task-4096	jinja46en	S	11	279.3	4078	14616	27	8	252	jinja	full	3	2
+task-4096	jinja46zh	S	11	278.0	4060	14580	31	10	218	jinja	full	3	2
+task-4096	jinja45en	D	11	307.6	4096	15223	29	8	238	jinja	full	3	2
+task-4096	jinja45zh	D	11	296.5	4089	15313	25	4	253	jinja	full	3	2
+task-4096	jinja44en	D	01	288.1	4095	14627	35	11	233	jinja	full	3	2
+task-4096	jinja44zh	D	11	289.9	4095	14266	38	9	234	jinja	full	3	2
+task-4096	jinja43en	D	11	290.3	4089	14277	37	10	237	jinja	full	3	2
+task-4096	jinja43zh	D	11	273.9	4090	14372	36	10	240	jinja	full	3	2
+task-4096	jinja42en	D	11	280.0	4082	14124	38	11	249	jinja	full	3	2
+task-4096	jinja42zh	D	11	275.1	4094	14310	37	10	252	jinja	full	3	2
+task-4096	jinja41en	D	11	277.3	4088	14788	33	10	245	jinja	full	3	2
+task-4096	jinja41zh	D	11	273.4	4095	14120	43	12	212	jinja	full	3	2
+task-4096	jinja40en	X	111	270.6	4095	15192	27	8	246	jinja	full	3	2
+task-4096	jinja40zh	X	111	279.5	4095	15047	26	7	242	jinja	full	3	2
+task-4096	jinja39en	X	111	297.2	4089	14872	30	10	242	jinja	full	3	2
+task-4096	jinja39zh	X	111	254.2	4055	14558	29	8	233	jinja	full	3	2
+task-4096	jinja38en	X	111	273.0	4025	14022	29	7	249	jinja	full	3	2
+task-4096	jinja38zh	X	111	299.4	4089	13934	28	8	259	jinja	full	3	2
+task-4096	jinja37en	X	111	280.7	4095	14588	28	11	263	jinja	full	3	2
+task-4096	jinja37zh	X	111	276.7	4093	13881	27	9	259	jinja	full	3	2
+task-4096	jinja36en	X	1111	294.0	4091	14204	30	10	230	jinja	full	3	2
+task-4096	jinja36zh	X	1111	294.6	4093	14262	31	10	226	jinja	full	3	2
+task-4096	jinja35en	X	111	300.3	4096	14878	39	12	206	jinja	full	3	2
+task-4096	jinja35zh	X	111	291.1	4092	14693	39	10	210	jinja	full	3	2
+task-4096	jinja34en	X	1111	276.8	4088	14461	30	9	223	jinja	full	3	2
+task-4096	jinja34zh	X	1111	290.2	4076	14078	32	11	218	jinja	full	3	2
+task-4096	jinja33en	X	1111	287.4	4087	14274	27	9	253	jinja	full	3	2
+task-4096	jinja33zh	X	1100	280.3	4096	14716	29	10	225	jinja	full	3	2
+task-4096	jinja32en	X	1111	283.6	4093	14335	32	9	224	jinja	full	3	2
+task-4096	jinja32zh	X	1111	320.6	4065	14087	29	9	227	jinja	full	3	2
+task-4096	jinja31en	X	111	287.7	4094	15011	29	10	247	jinja	full	3	2
+task-4096	jinja31zh	X	111	297.6	4062	14150	33	7	217	jinja	full	3	2
+task-4096	jinja30en	X	1111	279.6	4095	13967	30	8	235	jinja	full	3	2
+task-4096	jinja30zh	X	1111	296.5	4093	13846	29	11	235	jinja	full	3	2
+task-4096	jinja29en	X	1111	300.0	4095	15018	40	12	213	jinja	full	3	2
+task-4096	jinja29zh	X	1111	267.3	4096	14729	38	9	215	jinja	full	3	2
+task-4096	marshmallow57en	X	111	265.6	4095	15552	37	9	249	marshmallow	base	0	1
+task-4096	marshmallow57zh	X	111	235.0	4095	16152	30	5	289	marshmallow	base	0	1
+task-4096	marshmallow58en	X	111	221.9	4046	15417	33	9	287	marshmallow	base	0	1
+task-4096	marshmallow58zh	X	111	246.9	4071	16021	32	5	289	marshmallow	base	0	1
+task-4096	marshmallow59en	X	111	220.8	4089	15505	33	9	256	marshmallow	base	0	1
+task-4096	marshmallow59zh	X	111	220.8	4095	15814	37	9	254	marshmallow	base	0	1
+task-4096	marshmallow60en	X	111	223.4	4095	15742	36	9	269	marshmallow	base	0	1
+task-4096	marshmallow60zh	X	111	228.9	4092	15905	35	7	283	marshmallow	base	0	1
+task-4096	marshmallow61en	X	111	223.1	4094	15764	34	9	288	marshmallow	base	0	1
+task-4096	marshmallow61zh	X	111	231.9	4095	16037	37	7	288	marshmallow	base	0	1
+task-4096	marshmallow62en	X	111	218.7	4085	15959	31	10	290	marshmallow	base	0	1
+task-4096	marshmallow62zh	X	111	225.1	4094	16633	30	5	291	marshmallow	base	0	1
+task-4096	marshmallow63en	X	111	233.8	4092	15685	29	8	256	marshmallow	base	0	1
+task-4096	marshmallow63zh	X	111	239.4	4092	15828	27	5	283	marshmallow	base	0	1
+task-4096	marshmallow64en	X	111	230.6	4049	16174	25	7	327	marshmallow	base	0	1
+task-4096	marshmallow64zh	X	111	237.6	4089	16395	32	5	300	marshmallow	base	0	1
+task-4096	marshmallow65en	X	111	221.7	4089	15770	33	9	297	marshmallow	base	0	1
+task-4096	marshmallow65zh	X	111	251.2	4082	16213	32	7	297	marshmallow	base	0	1
+task-4096	marshmallow66en	X	111	247.7	4080	16283	25	7	336	marshmallow	base	0	1
+task-4096	marshmallow66zh	X	111	232.6	4095	16419	32	5	301	marshmallow	base	0	1
+task-4096	marshmallow67en	D	11	226.5	4087	15701	34	9	265	marshmallow	base	0	1
+task-4096	marshmallow67zh	D	11	234.9	4087	15645	37	5	259	marshmallow	base	0	1
+task-4096	marshmallow68en	D	1	220.7	4094	16173	34	8	266	marshmallow	base	0	1
+task-4096	marshmallow68zh	D	1	230.6	4094	16121	32	5	281	marshmallow	base	0	1
+task-4096	marshmallow69en	S	11	214.8	4090	15896	33	9	293	marshmallow	base	0	1
+task-4096	marshmallow69zh	S	11	230.9	4061	15860	32	8	295	marshmallow	base	0	1
+task-4096	marshmallow70en	S	11	223.7	4087	15586	34	9	280	marshmallow	base	0	1
+task-4096	marshmallow70zh	S	11	230.2	4089	15901	33	8	298	marshmallow	base	0	1
+task-4096	marshmallow71en	S	11	213.3	4071	15475	34	8	287	marshmallow	base	0	1
+task-4096	marshmallow71zh	S	11	241.7	4088	15478	34	8	275	marshmallow	base	0	1
+task-4096	marshmallow72en	S	11	216.9	4075	15445	34	8	273	marshmallow	base	0	1
+task-4096	marshmallow72zh	S	11	225.7	4076	15370	35	8	275	marshmallow	base	0	1
+task-4096	marshmallow73en	S	11	214.9	4074	15372	32	9	279	marshmallow	base	0	1
+task-4096	marshmallow73zh	S	11	225.6	4087	15826	33	7	287	marshmallow	base	0	1
+task-4096	marshmallow74en	S	1	216.6	4094	15714	26	7	297	marshmallow	base	0	1
+task-4096	marshmallow74zh	S	1	211.8	3968	15199	35	6	255	marshmallow	base	0	1
+task-4096	marshmallow75en	N		201.6	4093	16089	33	7	255	marshmallow	base	0	1
+task-4096	marshmallow75zh	N		220.7	4093	15563	35	8	256	marshmallow	base	0	1
+task-4096	marshmallow76en	N		227.3	4082	15370	36	10	254	marshmallow	base	0	1
+task-4096	marshmallow76zh	N		239.7	4080	16056	32	8	277	marshmallow	base	0	1
+task-4096	marshmallow77en	N		223.3	4095	15612	36	8	252	marshmallow	base	0	1
+task-4096	marshmallow77zh	N		210.5	4083	15294	31	4	278	marshmallow	base	0	1
+task-4096	marshmallow78en	N		228.3	4095	15933	31	9	264	marshmallow	base	0	1
+task-4096	marshmallow78zh	N		237.3	4096	16657	33	7	270	marshmallow	base	0	1
+task-4096	marshmallow79en	N		227.1	4095	15956	32	6	281	marshmallow	base	0	1
+task-4096	marshmallow79zh	N		219.5	4095	16218	30	5	302	marshmallow	base	0	1
+task-4096	marshmallow80en	N		205.3	4093	15858	33	8	250	marshmallow	base	0	1
+task-4096	marshmallow80zh	N		229.6	4083	16122	27	5	258	marshmallow	base	0	1
+task-4096	marshmallow57en	X	111	271.2	4092	14750	33	9	225	marshmallow	full	1	1
+task-4096	marshmallow57zh	X	111	263.4	4062	14951	30	4	236	marshmallow	full	1	1
+task-4096	marshmallow58en	X	111	232.3	4095	14706	32	8	230	marshmallow	full	1	1
+task-4096	marshmallow58zh	X	111	234.3	4093	15168	27	5	244	marshmallow	full	1	1
+task-4096	marshmallow59en	X	111	230.2	4091	14648	28	9	228	marshmallow	full	1	1
+task-4096	marshmallow59zh	X	111	238.5	4095	14934	32	9	220	marshmallow	full	1	1
+task-4096	marshmallow60en	X	111	227.2	4092	14740	32	9	233	marshmallow	full	1	1
+task-4096	marshmallow60zh	X	111	228.6	4094	14817	31	7	239	marshmallow	full	1	1
+task-4096	marshmallow61en	X	111	238.1	4055	14465	33	9	225	marshmallow	full	1	1
+task-4096	marshmallow61zh	X	111	240.8	4084	14706	30	7	247	marshmallow	full	1	1
+task-4096	marshmallow62en	X	111	225.1	4095	15042	28	9	245	marshmallow	full	1	1
+task-4096	marshmallow62zh	X	111	233.0	4095	15654	24	5	252	marshmallow	full	1	1
+task-4096	marshmallow63en	X	111	220.4	4084	14856	26	7	228	marshmallow	full	1	1
+task-4096	marshmallow63zh	X	111	232.0	4089	14801	25	5	243	marshmallow	full	1	1
+task-4096	marshmallow64en	X	111	274.3	4065	14508	28	7	250	marshmallow	full	1	1
+task-4096	marshmallow64zh	X	111	229.2	4067	14596	32	5	233	marshmallow	full	1	1
+task-4096	marshmallow65en	X	111	217.9	4095	14832	34	8	225	marshmallow	full	1	1
+task-4096	marshmallow65zh	X	111	228.7	4095	15159	29	6	249	marshmallow	full	1	1
+task-4096	marshmallow66en	X	111	219.7	4065	14508	28	7	250	marshmallow	full	1	1
+task-4096	marshmallow66zh	X	111	232.8	4095	14699	32	5	237	marshmallow	full	1	1
+task-4096	marshmallow67en	D	11	217.7	4092	14888	29	7	230	marshmallow	full	1	1
+task-4096	marshmallow67zh	D	11	238.1	4061	14892	30	5	216	marshmallow	full	1	1
+task-4096	marshmallow68en	D	1	213.9	4072	14912	31	7	224	marshmallow	full	1	1
+task-4096	marshmallow68zh	D	1	234.1	4092	15101	31	5	221	marshmallow	full	1	1
+task-4096	marshmallow69en	S	11	206.5	4084	14727	28	7	249	marshmallow	full	1	1
+task-4096	marshmallow69zh	S	11	227.6	4092	14841	27	7	252	marshmallow	full	1	1
+task-4096	marshmallow70en	S	11	229.2	4063	14544	32	9	230	marshmallow	full	1	1
+task-4096	marshmallow70zh	S	11	237.4	4087	14863	30	7	246	marshmallow	full	1	1
+task-4096	marshmallow71en	S	11	223.6	4081	14251	31	8	233	marshmallow	full	1	1
+task-4096	marshmallow71zh	S	11	240.4	4092	14584	31	7	228	marshmallow	full	1	1
+task-4096	marshmallow72en	S	11	219.5	4091	14398	30	8	231	marshmallow	full	1	1
+task-4096	marshmallow72zh	S	11	250.6	4040	14341	32	7	215	marshmallow	full	1	1
+task-4096	marshmallow73en	S	11	225.5	4094	14504	28	7	235	marshmallow	full	1	1
+task-4096	marshmallow73zh	S	11	236.3	4090	14973	29	6	236	marshmallow	full	1	1
+task-4096	marshmallow74en	S	1	236.3	4087	14607	24	7	250	marshmallow	full	1	1
+task-4096	marshmallow74zh	S	1	226.3	4053	14547	31	6	221	marshmallow	full	1	1
+task-4096	marshmallow75en	N		227.3	4082	14933	31	7	220	marshmallow	full	1	1
+task-4096	marshmallow75zh	N		149.4	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow76en	N		239.1	4092	14452	32	10	221	marshmallow	full	1	1
+task-4096	marshmallow76zh	N		157.9	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow77en	N		148.5	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow77zh	N		162.5	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow78en	N		261.2	4092	14975	26	9	230	marshmallow	full	1	1
+task-4096	marshmallow78zh	N		256.5	4087	15265	30	7	225	marshmallow	full	1	1
+task-4096	marshmallow79en	N		137.9	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow79zh	N		145.4	86	258	0	0	0	marshmallow	full	1	1
+task-4096	marshmallow80en	N		232.7	4096	15057	25	8	232	marshmallow	full	1	1
+task-4096	marshmallow80zh	N		238.6	4094	15056	21	5	234	marshmallow	full	1	1
+task-4096	marshmallow80en	N		270.9	4096	15057	25	8	232	marshmallow	full	2	2
+task-4096	marshmallow80zh	N		249.6	4094	15056	21	5	234	marshmallow	full	2	2
+task-4096	marshmallow79en	N		146.2	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow79zh	N		160.6	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow78en	N		240.7	4092	14975	26	9	230	marshmallow	full	2	2
+task-4096	marshmallow78zh	N		250.0	4087	15265	30	7	225	marshmallow	full	2	2
+task-4096	marshmallow77en	N		156.8	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow77zh	N		157.5	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow76en	N		237.8	4092	14452	32	10	221	marshmallow	full	2	2
+task-4096	marshmallow76zh	N		170.8	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow75en	N		244.5	4082	14933	31	7	220	marshmallow	full	2	2
+task-4096	marshmallow75zh	N		161.8	86	258	0	0	0	marshmallow	full	2	2
+task-4096	marshmallow74en	S	1	256.7	4087	14607	24	7	250	marshmallow	full	2	2
+task-4096	marshmallow74zh	S	1	244.7	4053	14547	31	6	221	marshmallow	full	2	2
+task-4096	marshmallow73en	S	11	238.1	4094	14504	28	7	235	marshmallow	full	2	2
+task-4096	marshmallow73zh	S	11	247.9	4090	14973	29	6	236	marshmallow	full	2	2
+task-4096	marshmallow72en	S	11	234.2	4091	14398	30	8	231	marshmallow	full	2	2
+task-4096	marshmallow72zh	S	11	256.7	4040	14341	32	7	215	marshmallow	full	2	2
+task-4096	marshmallow71en	S	11	239.7	4081	14251	31	8	233	marshmallow	full	2	2
+task-4096	marshmallow71zh	S	11	252.1	4092	14584	31	7	228	marshmallow	full	2	2
+task-4096	marshmallow70en	S	11	243.9	4063	14544	32	9	230	marshmallow	full	2	2
+task-4096	marshmallow70zh	S	11	257.7	4087	14863	30	7	246	marshmallow	full	2	2
+task-4096	marshmallow69en	S	11	237.9	4084	14727	28	7	249	marshmallow	full	2	2
+task-4096	marshmallow69zh	S	11	250.8	4092	14841	27	7	252	marshmallow	full	2	2
+task-4096	marshmallow68en	D	1	238.7	4072	14912	31	7	224	marshmallow	full	2	2
+task-4096	marshmallow68zh	D	1	264.5	4092	15101	31	5	221	marshmallow	full	2	2
+task-4096	marshmallow67en	D	11	231.5	4092	14888	29	7	230	marshmallow	full	2	2
+task-4096	marshmallow67zh	D	11	261.3	4061	14892	30	5	216	marshmallow	full	2	2
+task-4096	marshmallow66en	X	111	239.6	4065	14508	28	7	250	marshmallow	full	2	2
+task-4096	marshmallow66zh	X	111	245.8	4095	14699	32	5	237	marshmallow	full	2	2
+task-4096	marshmallow65en	X	111	239.3	4095	14832	34	8	225	marshmallow	full	2	2
+task-4096	marshmallow65zh	X	111	244.8	4095	15159	29	6	249	marshmallow	full	2	2
+task-4096	marshmallow64en	X	111	239.4	4065	14508	28	7	250	marshmallow	full	2	2
+task-4096	marshmallow64zh	X	111	249.1	4067	14596	32	5	233	marshmallow	full	2	2
+task-4096	marshmallow63en	X	111	229.0	4084	14856	26	7	228	marshmallow	full	2	2
+task-4096	marshmallow63zh	X	111	242.0	4089	14801	25	5	243	marshmallow	full	2	2
+task-4096	marshmallow62en	X	111	234.5	4095	15042	28	9	245	marshmallow	full	2	2
+task-4096	marshmallow62zh	X	111	236.0	4095	15654	24	5	252	marshmallow	full	2	2
+task-4096	marshmallow61en	X	111	247.4	4055	14465	33	9	225	marshmallow	full	2	2
+task-4096	marshmallow61zh	X	111	242.6	4084	14706	30	7	247	marshmallow	full	2	2
+task-4096	marshmallow60en	X	111	229.7	4092	14740	32	9	233	marshmallow	full	2	2
+task-4096	marshmallow60zh	X	111	241.2	4094	14817	31	7	239	marshmallow	full	2	2
+task-4096	marshmallow59en	X	111	238.8	4091	14648	28	9	228	marshmallow	full	2	2
+task-4096	marshmallow59zh	X	111	240.6	4095	14934	32	9	220	marshmallow	full	2	2
+task-4096	marshmallow58en	X	111	238.3	4095	14706	32	8	230	marshmallow	full	2	2
+task-4096	marshmallow58zh	X	111	286.9	4093	15168	27	5	244	marshmallow	full	2	2
+task-4096	marshmallow57en	X	111	242.8	4092	14750	33	9	225	marshmallow	full	2	2
+task-4096	marshmallow57zh	X	111	267.8	4062	14951	30	4	236	marshmallow	full	2	2
+task-4096	marshmallow80en	N		281.6	4093	15858	33	8	250	marshmallow	base	3	2
+task-4096	marshmallow80zh	N		260.8	4083	16122	27	5	258	marshmallow	base	3	2
+task-4096	marshmallow79en	N		232.1	4095	15956	32	6	281	marshmallow	base	3	2
+task-4096	marshmallow79zh	N		231.9	4095	16218	30	5	302	marshmallow	base	3	2
+task-4096	marshmallow78en	N		239.3	4095	15933	31	9	264	marshmallow	base	3	2
+task-4096	marshmallow78zh	N		242.8	4096	16657	33	7	270	marshmallow	base	3	2
+task-4096	marshmallow77en	N		237.5	4095	15612	36	8	252	marshmallow	base	3	2
+task-4096	marshmallow77zh	N		225.8	4083	15294	31	4	278	marshmallow	base	3	2
+task-4096	marshmallow76en	N		240.6	4082	15370	36	10	254	marshmallow	base	3	2
+task-4096	marshmallow76zh	N		251.9	4080	16056	32	8	277	marshmallow	base	3	2
+task-4096	marshmallow75en	N		252.9	4093	16089	33	7	255	marshmallow	base	3	2
+task-4096	marshmallow75zh	N		263.1	4093	15563	35	8	256	marshmallow	base	3	2
+task-4096	marshmallow74en	S	1	255.4	4094	15714	26	7	297	marshmallow	base	3	2
+task-4096	marshmallow74zh	S	1	257.8	3968	15199	35	6	255	marshmallow	base	3	2
+task-4096	marshmallow73en	S	11	225.9	4074	15372	32	9	279	marshmallow	base	3	2
+task-4096	marshmallow73zh	S	11	241.1	4087	15826	33	7	287	marshmallow	base	3	2
+task-4096	marshmallow72en	S	11	235.3	4075	15445	34	8	273	marshmallow	base	3	2
+task-4096	marshmallow72zh	S	11	257.3	4076	15370	35	8	275	marshmallow	base	3	2
+task-4096	marshmallow71en	S	11	237.1	4071	15475	34	8	287	marshmallow	base	3	2
+task-4096	marshmallow71zh	S	11	266.2	4088	15478	34	8	275	marshmallow	base	3	2
+task-4096	marshmallow70en	S	11	235.6	4087	15586	34	9	280	marshmallow	base	3	2
+task-4096	marshmallow70zh	S	11	249.5	4089	15901	33	8	298	marshmallow	base	3	2
+task-4096	marshmallow69en	S	11	240.5	4090	15896	33	9	293	marshmallow	base	3	2
+task-4096	marshmallow69zh	S	11	247.9	4061	15860	32	8	295	marshmallow	base	3	2
+task-4096	marshmallow68en	D	1	228.8	4094	16173	34	8	266	marshmallow	base	3	2
+task-4096	marshmallow68zh	D	1	243.3	4094	16121	32	5	281	marshmallow	base	3	2
+task-4096	marshmallow67en	D	11	227.1	4087	15701	34	9	265	marshmallow	base	3	2
+task-4096	marshmallow67zh	D	11	276.5	4087	15645	37	5	259	marshmallow	base	3	2
+task-4096	marshmallow66en	X	111	246.4	4080	16283	25	7	336	marshmallow	base	3	2
+task-4096	marshmallow66zh	X	111	346.7	4095	16419	32	5	301	marshmallow	base	3	2
+task-4096	marshmallow65en	X	111	359.2	4089	15770	33	9	297	marshmallow	base	3	2
+task-4096	marshmallow65zh	X	111	471.4	4082	16213	32	7	297	marshmallow	base	3	2
+task-4096	marshmallow64en	X	111	498.1	4049	16174	25	7	327	marshmallow	base	3	2
+task-4096	marshmallow64zh	X	111	335.4	4089	16395	32	5	300	marshmallow	base	3	2
+task-4096	marshmallow63en	X	111	285.8	4092	15685	29	8	256	marshmallow	base	3	2
+task-4096	marshmallow63zh	X	111	284.7	4092	15828	27	5	283	marshmallow	base	3	2
+task-4096	marshmallow62en	X	111	272.7	4085	15959	31	10	290	marshmallow	base	3	2
+task-4096	marshmallow62zh	X	111	250.2	4094	16633	30	5	291	marshmallow	base	3	2
+task-4096	marshmallow61en	X	111	246.3	4094	15764	34	9	288	marshmallow	base	3	2
+task-4096	marshmallow61zh	X	111	293.5	4095	16037	37	7	288	marshmallow	base	3	2
+task-4096	marshmallow60en	X	111	248.5	4095	15742	36	9	269	marshmallow	base	3	2
+task-4096	marshmallow60zh	X	111	258.1	4092	15905	35	7	283	marshmallow	base	3	2
+task-4096	marshmallow59en	X	111	257.6	4089	15505	33	9	256	marshmallow	base	3	2
+task-4096	marshmallow59zh	X	111	282.8	4095	15814	37	9	254	marshmallow	base	3	2
+task-4096	marshmallow58en	X	111	243.7	4046	15417	33	9	287	marshmallow	base	3	2
+task-4096	marshmallow58zh	X	111	255.3	4071	16021	32	5	289	marshmallow	base	3	2
+task-4096	marshmallow57en	X	111	230.1	4095	15552	37	9	249	marshmallow	base	3	2
+task-4096	marshmallow57zh	X	111	239.2	4095	16152	30	5	289	marshmallow	base	3	2

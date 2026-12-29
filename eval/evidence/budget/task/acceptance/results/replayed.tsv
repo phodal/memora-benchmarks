@@ -1,0 +1,81 @@
+order	id	arm	reads	built_again	without_role_boost
+0	29	full	1	same	same
+1	29	base	1	same	-
+2	64	base	1	same	-
+3	64	full	1	same	same
+4	3	full	1	same	same
+5	3	base	1	same	-
+6	62	full	2	same same	same same
+7	62	base	2	same same	-
+8	9	full	1	same	same
+9	9	base	1	same	-
+10	19	base	1	same	-
+11	19	full	1	same	different
+12	22	base	2	same same	-
+13	22	full	2	same same	different different
+14	9	full	2	same same	same same
+15	9	base	2	same same	-
+16	42	base	1	same	-
+17	42	full	1	same	same
+18	71	base	1	same	-
+19	71	full	1	same	different
+20	75	full	1	same	same
+21	75	base	1	same	-
+22	35	base	2	same same	-
+23	35	full	1	same	same
+24	25	base	1	same	-
+25	25	full	3	same same same	same same same
+26	58	base	2	same same	-
+27	58	full	2	same same	same different
+28	61	full	1	same	same
+29	61	base	1	same	-
+30	33	base	1	same	-
+31	33	full	1	same	different
+32	71	full	1	same	different
+33	71	base	1	same	-
+34	3	base	2	same same	-
+35	3	full	2	same same	same same
+36	2	full	1	same	same
+37	2	base	1	same	-
+38	35	full	1	same	same
+39	35	base	1	same	-
+40	29	full	1	same	same
+41	29	base	1	same	-
+42	25	base	1	same	-
+43	25	full	1	same	same
+44	75	base	2	same same	-
+45	75	full	2	same same	different different
+46	22	base	1	same	-
+47	22	full	1	same	different
+48	62	base	1	same	-
+49	62	full	1	same	different
+50	5	full	1	same	different
+51	5	base	1	same	-
+52	37	base	1	same	-
+53	37	full	1	same	same
+54	33	full	2	same same	different different
+55	33	base	2	same same	-
+56	2	base	1	same	-
+57	2	full	1	same	same
+58	37	full	1	same	same
+59	37	base	1	same	-
+60	42	base	1	same	-
+61	42	full	1	same	same
+62	14	base	1	same	-
+63	14	full	2	same same	same same
+64	64	base	1	same	-
+65	64	full	1	same	same
+66	58	full	1	same	same
+67	58	base	1	same	-
+68	5	full	1	same	different
+69	5	base	2	same same	-
+70	19	base	1	same	-
+71	19	full	2	same same	different different
+72	52	full	1	same	same
+73	52	base	1	same	-
+74	14	base	1	same	-
+75	14	full	1	same	same
+76	61	full	1	same	different
+77	61	base	1	same	-
+78	52	full	2	same same	same same
+79	52	base	2	same same	-

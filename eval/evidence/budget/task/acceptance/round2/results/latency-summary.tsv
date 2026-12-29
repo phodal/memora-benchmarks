@@ -1,0 +1,13 @@
+suite	arm	run	n	p50_ms	p95_ms
+frozen	base	1	228	303.0	977.8
+frozen	base	2	228	333.9	908.1
+frozen	base	all	456	318.1	954.2
+frozen	full	1	228	316.2	766.6
+frozen	full	2	228	309.55	718.9
+frozen	full	all	456	313.4	743.7
+fresh	base	1	160	302.65	643.9
+fresh	base	2	160	281.6	371.9
+fresh	base	all	320	287.1	549.2
+fresh	full	1	160	307.3	550.1
+fresh	full	2	160	279.55	371.7
+fresh	full	all	320	287.95	419.9

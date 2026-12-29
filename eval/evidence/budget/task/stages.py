@@ -145,4 +145,4 @@ if __name__ == "__main__":
     if args.trace:
         for limit in (["matched"] if args.match_auggie else LIMITS):
             bits = "".join(r["stages"] for r in rows if r["variant"] == limit)
-            print(limit, {k: bits.count(k) for k in "+CRB"})
+            print(limit, {k: bits.count(k) for k in "+CRBM"})
