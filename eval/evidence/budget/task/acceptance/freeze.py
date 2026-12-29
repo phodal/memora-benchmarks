@@ -3,6 +3,7 @@
 import ast
 import collections
 import csv
+import io
 import random
 import subprocess
 import sys
@@ -264,9 +265,12 @@ def generate(up, root):
         assert len(seen) == [21, 21, 18][i]
         for en, zh in NEG[7 * i : 7 * i + 7]:
             rows.append([repo, tree, len(rows) + 1, "N", en, zh, "", "", ""])
-    w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    output = io.StringIO()
+    w = csv.writer(output, delimiter="\t", lineterminator="\n")
     w.writerow(["repo", "tree", "id", "kind", "en", "zh", "refs", "a", "b"])
     w.writerows(rows)
+    # Preserve terminal empty fields when editors trim trailing whitespace.
+    sys.stdout.write(output.getvalue().replace("\t\n", '\t""\n'))
 
 
 if __name__ == "__main__":

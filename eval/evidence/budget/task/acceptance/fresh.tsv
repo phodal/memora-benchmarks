@@ -20,13 +20,13 @@ httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	18	S	What is the default value of
 httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	19	S	What is the default value of encoding in to_bytes and which module defines it?	to_bytes 的 encoding 默认值是什么，定义在哪个模块？	httpx/_utils.py:79	utf-8	_utils
 httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	20	S	What is the default value of http2 in print_request_headers and which module defines it?	print_request_headers 的 http2 默认值是什么，定义在哪个模块？	httpx/_main.py:147	False	_main
 httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	21	S	What is the default value of http2 in format_request_headers and which module defines it?	format_request_headers 的 http2 默认值是什么，定义在哪个模块？	httpx/_main.py:116	False	_main
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	22	N	Which Redis command persists HTTP connection statistics?	持久化 HTTP 连接统计使用哪个 Redis 命令？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	23	N	Where is Kafka retry topic retention configured?	Kafka 重试主题保留时间在哪里配置？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	24	N	Which SQLite table stores cached cookie jars?	哪个 SQLite 表保存缓存的 Cookie 容器？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	25	N	Where does the SSH transport negotiate a cipher?	SSH 传输在哪里协商加密算法？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	26	N	What is the default FTP passive port range?	FTP 被动模式的默认端口范围是多少？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	27	N	Which function performs automatic image watermarking?	哪个函数自动添加图片水印？			
-httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	28	N	How is a distributed lock renewed after a request?	请求后如何续期分布式锁？			
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	22	N	Which Redis command persists HTTP connection statistics?	持久化 HTTP 连接统计使用哪个 Redis 命令？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	23	N	Where is Kafka retry topic retention configured?	Kafka 重试主题保留时间在哪里配置？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	24	N	Which SQLite table stores cached cookie jars?	哪个 SQLite 表保存缓存的 Cookie 容器？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	25	N	Where does the SSH transport negotiate a cipher?	SSH 传输在哪里协商加密算法？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	26	N	What is the default FTP passive port range?	FTP 被动模式的默认端口范围是多少？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	27	N	Which function performs automatic image watermarking?	哪个函数自动添加图片水印？			""
+httpx	8019f3b1d4a10ef7dd58ebfb4a0a4e0e81b7ac87	28	N	How is a distributed lock renewed after a request?	请求后如何续期分布式锁？			""
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	29	X	In Environment._generate, what first argument is passed to generate, and which parameter receives it?	Environment._generate 调用 generate 时传入的第一个实参是什么，接收它的形参叫什么？	src/jinja2/environment.py:682 src/jinja2/environment.py:695 src/jinja2/compiler.py:101 src/jinja2/compiler.py:102	source	node
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	30	X	In do_map, what first argument is passed to auto_aiter, and which parameter receives it?	do_map 调用 auto_aiter 时传入的第一个实参是什么，接收它的形参叫什么？	src/jinja2/filters.py:1527 src/jinja2/filters.py:1536 src/jinja2/async_utils.py:87 src/jinja2/async_utils.py:88	value	iterable
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	31	X	In NativeCodeGenerator._output_child_to_const, what first argument is passed to has_safe_repr, and which parameter receives it?	NativeCodeGenerator._output_child_to_const 调用 has_safe_repr 时传入的第一个实参是什么，接收它的形参叫什么？	src/jinja2/nativetypes.py:62 src/jinja2/nativetypes.py:67 src/jinja2/compiler.py:125	const	value
@@ -48,13 +48,13 @@ jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	46	S	What is the default value of
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	47	S	What is the default value of shared in Template.make_module_async and which module defines it?	Template.make_module_async 的 shared 默认值是什么，定义在哪个模块？	src/jinja2/environment.py:1407 src/jinja2/environment.py:1410	False	environment
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	48	S	What is the default value of base in do_int and which module defines it?	do_int 的 base 默认值是什么，定义在哪个模块？	src/jinja2/filters.py:985	10	filters
 jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	49	S	What is the default value of n in TokenStream.skip and which module defines it?	TokenStream.skip 的 n 默认值是什么，定义在哪个模块？	src/jinja2/lexer.py:362	1	lexer
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	50	N	Where is the MongoDB template collection opened?	在哪里打开 MongoDB 模板集合？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	51	N	Which S3 bucket is used by the native template loader?	原生模板加载器使用哪个 S3 存储桶？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	52	N	What SQL query deletes expired bytecode entries?	用什么 SQL 查询删除过期字节码条目？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	53	N	Which CSS minifier runs after rendering?	渲染后运行哪个 CSS 压缩器？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	54	N	How many times does the SMTP delivery queue retry?	SMTP 投递队列重试多少次？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	55	N	How are audio samples resampled before upload?	上传前如何对音频样本重新采样？			
-jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	56	N	Where is the payment gateway signature checked?	在哪里检查支付网关签名？			
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	50	N	Where is the MongoDB template collection opened?	在哪里打开 MongoDB 模板集合？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	51	N	Which S3 bucket is used by the native template loader?	原生模板加载器使用哪个 S3 存储桶？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	52	N	What SQL query deletes expired bytecode entries?	用什么 SQL 查询删除过期字节码条目？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	53	N	Which CSS minifier runs after rendering?	渲染后运行哪个 CSS 压缩器？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	54	N	How many times does the SMTP delivery queue retry?	SMTP 投递队列重试多少次？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	55	N	How are audio samples resampled before upload?	上传前如何对音频样本重新采样？			""
+jinja	0778fc21223a84e280f4df7568973d09e4cc10ba	56	N	Where is the payment gateway signature checked?	在哪里检查支付网关签名？			""
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	57	X	In Schema.__init__, what first argument is passed to validate_unknown_parameter_value, and which parameter receives it?	Schema.__init__ 调用 validate_unknown_parameter_value 时传入的第一个实参是什么，接收它的形参叫什么？	src/marshmallow/schema.py:437 src/marshmallow/schema.py:468 src/marshmallow/utils.py:375	unknown	obj
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	58	X	In Schema._deserialize, what first argument is passed to set_value, and which parameter receives it?	Schema._deserialize 调用 set_value 时传入的第一个实参是什么，接收它的形参叫什么？	src/marshmallow/schema.py:647 src/marshmallow/schema.py:743 src/marshmallow/utils.py:304	ret_d	dct
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	59	X	In _get_fields, what first argument is passed to is_instance_or_subclass, and which parameter receives it?	_get_fields 调用 is_instance_or_subclass 时传入的第一个实参是什么，接收它的形参叫什么？	src/marshmallow/schema.py:50 src/marshmallow/schema.py:58 src/marshmallow/utils.py:67	field_value	val
@@ -73,9 +73,9 @@ marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	71	S	What is the default va
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	72	S	What is the default value of pass_many in post_dump and which module defines it?	post_dump 的 pass_many 默认值是什么，定义在哪个模块？	src/marshmallow/decorators.py:145 src/marshmallow/decorators.py:147	False	decorators
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	73	S	What is the default value of many in set_hook and which module defines it?	set_hook 的 many 默认值是什么，定义在哪个模块？	src/marshmallow/decorators.py:206 src/marshmallow/decorators.py:209	False	decorators
 marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	74	S	What is the default value of last in OrderedSet.pop and which module defines it?	OrderedSet.pop 的 last 默认值是什么，定义在哪个模块？	src/marshmallow/orderedset.py:66	True	orderedset
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	75	N	Which function pushes validation errors into Kafka?	哪个函数把验证错误推送到 Kafka？			
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	76	N	Where does the SQLite schema migration begin its transaction?	SQLite 模式迁移在哪里开启事务？			
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	77	N	Which LDAP server handles user authentication?	哪个 LDAP 服务器负责用户认证？			
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	78	N	Where are failed imports archived in Azure Blob Storage?	导入失败后归档到 Azure Blob Storage 的哪里？			
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	79	N	How is the DNS resolver cache invalidated?	如何使 DNS 解析器缓存失效？			
-marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	80	N	Where does the task scheduler select a worker process?	任务调度器在哪里选择工作进程？			
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	75	N	Which function pushes validation errors into Kafka?	哪个函数把验证错误推送到 Kafka？			""
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	76	N	Where does the SQLite schema migration begin its transaction?	SQLite 模式迁移在哪里开启事务？			""
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	77	N	Which LDAP server handles user authentication?	哪个 LDAP 服务器负责用户认证？			""
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	78	N	Where are failed imports archived in Azure Blob Storage?	导入失败后归档到 Azure Blob Storage 的哪里？			""
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	79	N	How is the DNS resolver cache invalidated?	如何使 DNS 解析器缓存失效？			""
+marshmallow	aa57ff7c23e984ebd61f0a285fbb2665cbff121b	80	N	Where does the task scheduler select a worker process?	任务调度器在哪里选择工作进程？			""
