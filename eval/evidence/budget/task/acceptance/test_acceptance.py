@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from grade import TOKENIZER, grade
+from replay import check
 
 
 def response(span):
@@ -51,6 +52,24 @@ class AcceptanceTests(unittest.TestCase):
             root = Path(d)
             (root / "model.py").write_text("def counter(limit=8):\n")
             return grade(r, c, root)
+
+    def test_numbering_checks_all_coordinates_before_scoring(self):
+        row = {
+            "path": "test.py",
+            "start": 42,
+            "end": 44,
+            "numbered_excerpt": "42|  a|b\n43|\n44|[redacted]",
+        }
+        self.assertEqual(check.decode_source(row)["excerpt"], "  a|b\n\n[redacted]")
+        for update in (
+            {"start": 41},
+            {"end": 43},
+            {"excerpt": "competing text"},
+            {"numbered_excerpt": "42|a\n42|b\n44|c"},
+            {"numbered_excerpt": "42|a\n43 b\n44|c"},
+        ):
+            with self.assertRaises(AssertionError):
+                check.decode_source(row | update)
 
     def test_strict_requires_answer_citation_and_visible_source(self):
         self.assertEqual(self.result("8 in model.py:1")["strict"], 1)

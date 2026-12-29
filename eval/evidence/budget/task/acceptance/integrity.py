@@ -9,7 +9,7 @@ from pathlib import Path
 
 import tiktoken
 
-from replay import ARMS, FLAGS
+from replay import ARMS, FLAGS, ROUND_TWO, check
 
 
 def validate(binary, root, arm):
@@ -94,12 +94,18 @@ def validate(binary, root, arm):
         )
         assert not response.get("isError")
         wire = response["content"][0]["text"]
-        assert "92756" not in wire and "denied.py" not in wire
+        assert "denied.py" not in wire
         data = json.loads(wire)
         assert data["used_bytes"] == len(wire.encode()) <= 4096
         assert len(tiktoken.get_encoding("cl100k_base").encode_ordinary(wire)) <= 1024
         assert any(e.get("path") == "api.py" for e in data["evidence"])
-        return [e for e in data["evidence"] if e.get("path") == "service.py"]
+        assert not any("92756" in row["excerpt"] for row in check.source_rows(data))
+        for row in data["evidence"]:
+            if row.get("path"):
+                assert ("numbered_excerpt" in row) == (
+                    ROUND_TWO and ARMS[arm][-1] == "1"
+                )
+        return [e for e in check.source_rows(data) if e.get("path") == "service.py"]
 
     try:
         rpc(
@@ -114,10 +120,25 @@ def validate(binary, root, arm):
         handle = row["handle"]
         read = call("code.read", handle=handle)
         assert json.loads(read["content"][0]["text"])["text"] == row["excerpt"]
+        locations = call(
+            "code.task",
+            query="Invoice.price 调用 apply_fee 时传递什么参数？",
+            lexical=True,
+            budget_tokens=1024,
+            locations_only=True,
+        )
+        assert not locations.get("isError")
+        points = json.loads(locations["content"][0]["text"])["evidence"]
+        assert any(p.get("handle") for p in points)
+        assert not any("numbered_excerpt" in p or "excerpt" in p for p in points)
+        handle = lookup()[0]["handle"]
         actor.write_text(original.replace("874", "329"))
         assert call("code.read", handle=handle)["isError"]
         updated = lookup()
-        assert "329" in str(updated) and "874" not in str(updated)
+        # Numeric handles can also contain these digits. Check the delivered source.
+        excerpts = [r["excerpt"] for r in updated]
+        assert any("return total + 329" in source for source in excerpts), excerpts
+        assert not any("874" in source for source in excerpts), excerpts
         ignore.write_text("service.py\ndenied.py\n")
         assert call("code.read", handle=updated[0]["handle"])["isError"]
         assert not lookup()

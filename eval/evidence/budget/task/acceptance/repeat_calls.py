@@ -9,10 +9,10 @@ import tempfile
 from pathlib import Path
 
 from grade import TOKENIZER
-from replay import ARMS, FLAGS, HERE, POSTHOC, check
+from replay import ARMS, FLAGS, HERE, POSTHOC, ROUND_TWO, check
 
 
-def replay(binary, repo, flags, session):
+def replay(binary, repo, flags, session, compare_case=None):
     with (
         tempfile.TemporaryDirectory() as tmp,
         subprocess.Popen(
@@ -75,14 +75,28 @@ def replay(binary, repo, flags, session):
             used = len(TOKENIZER.encode_ordinary(text))
             assert used <= limit
             left -= used
-            yield "same" if text == original else "different"
+            if compare_case is None:
+                yield "same" if text == original else "different"
+            else:
+                bits, _, _ = check.measure(text, repo, compare_case, limit, TOKENIZER)
+                count = len(check.source_rows(json.loads(text)))
+                yield f"{bits or '-'}:{used}:{count}"
         proc.stdin.close()
 
 
 def run(binary, projects, traces):
     cases = {int(r["id"]): r for r in check.read(HERE / "fresh.tsv")}
     w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
-    w.writerow(["order", "id", "arm", "reads", "built_again", "without_role_boost"])
+    w.writerow(
+        [
+            "order",
+            "id",
+            "arm",
+            "reads",
+            "built_again",
+            "plain_hits_tokens_ranges" if ROUND_TWO else "without_role_boost",
+        ]
+    )
     for f in sorted(traces.glob("*.json")):
         session = json.loads(f.read_text())
         case = cases[session["id"]]
@@ -90,7 +104,11 @@ def run(binary, projects, traces):
         flags = ARMS[session["arm"]]
         current = list(replay(binary, repo, flags, session))
         alternate = (
-            list(replay(binary, repo, POSTHOC["links-guard"], session))
+            list(
+                replay(binary, repo, ARMS["forms"], session, case)
+                if ROUND_TWO
+                else replay(binary, repo, POSTHOC["links-guard"], session)
+            )
             if session["arm"] == "full"
             else []
         )
