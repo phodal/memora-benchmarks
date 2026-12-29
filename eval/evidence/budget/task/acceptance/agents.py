@@ -10,7 +10,7 @@ import tempfile
 import time
 from pathlib import Path
 
-from replay import ARMS, FLAGS, HERE, check
+from replay import ARMS, FLAGS, HERE, POSTHOC, check
 
 sys.path.insert(0, str(HERE.parents[3] / "toolsearch/catalog"))
 from agent import MODEL, SANDBOX
@@ -69,7 +69,7 @@ def session(binary, repo, arm, first, prompt, port):
                             "TIKTOKEN_CACHE_DIR",
                             str(Path(tempfile.gettempdir()) / "data-gym-cache"),
                         ),
-                        **dict(zip(FLAGS, ARMS[arm])),
+                        **dict(zip(FLAGS, (ARMS | POSTHOC)[arm])),
                     },
                 }
             },

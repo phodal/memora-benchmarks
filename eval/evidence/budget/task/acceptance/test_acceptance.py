@@ -1,0 +1,68 @@
+"""Scoring tests keep unsupported and masked answers from receiving accidental credit."""
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from grade import TOKENIZER, grade
+
+
+def response(span):
+    line = "def counter(limit=8):"
+    data = {
+        "limit_bytes": 65536,
+        "limit_tokens": 4096,
+        "used_bytes": 0,
+        "coverage": "evidence",
+        "evidence": [
+            {"path": "model.py", "start": 1, "end": 1, "excerpt": span or line}
+        ],
+    }
+    while True:
+        text = json.dumps(data)
+        if data["used_bytes"] == len(text.encode()):
+            return text
+        data["used_bytes"] = len(text.encode())
+
+
+class AcceptanceTests(unittest.TestCase):
+    def result(self, answer, span=None, negative=False):
+        wire = response(span)
+        r = {
+            "id": 1,
+            "arm": "base",
+            "lang": "en",
+            "first": 4096,
+            "text": answer,
+            "reads": [["query", len(TOKENIZER.encode_ordinary(wire)), wire]],
+            "status": "0",
+            "calls": ["code_task"],
+            "seconds": 1,
+        }
+        c = {
+            "kind": "N" if negative else "S",
+            "a": "8",
+            "b": "model",
+            "refs": "" if negative else "model.py:1",
+            "repo": "tmp",
+        }
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "model.py").write_text("def counter(limit=8):\n")
+            return grade(r, c, root)
+
+    def test_strict_requires_answer_citation_and_visible_source(self):
+        self.assertEqual(self.result("8 in model.py:1")["strict"], 1)
+        for response in ("", "8 in model.py:2", "9 in model.py:1", "8 in other.py:1"):
+            self.assertEqual(self.result(response)["strict"], 0)
+        self.assertEqual(self.result("8 in model.py:1", "[redacted]")["strict"], 0)
+        with self.assertRaises(AssertionError):
+            self.result("8 in model.py:1", "def counter(limit=99):")
+
+    def test_negative_distinguishes_abstaining_agent_from_returned_source(self):
+        r = self.result("UNKNOWN", negative=True)
+        self.assertEqual(r["strict"], 1)
+        self.assertEqual(r["evidence"], 0)
+        self.assertEqual(self.result("", negative=True)["strict"], 0)
+        self.assertEqual(self.result("UNKNOWN model.py:1", negative=True)["strict"], 0)

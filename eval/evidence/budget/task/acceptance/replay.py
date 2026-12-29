@@ -13,6 +13,7 @@ import structure
 
 FLAGS = ["MEMORA_TASK_" + name for name in ("LINKS", "COVERAGE", "ABSTAIN")]
 ARMS = {"base": "000", "links": "100", "coverage": "010", "both": "110", "full": "111"}
+POSTHOC = {"links-guard": "101"}
 TREES = {
     "ignore": check.TREE,
     "semver": "0327a3ca1172b175670c11f781a2ed7c90e8efa1",
@@ -34,7 +35,7 @@ def suites(fresh):
 
 def run(args):
     env = {k: v for k, v in os.environ.items() if not k.startswith("MEMORA_")}
-    env.update(zip(FLAGS, ARMS[args.arm]))
+    env.update(zip(FLAGS, (ARMS | POSTHOC)[args.arm]))
     env["MEMORA_TASK_TRACE"] = str(int(args.trace))
     with args.output.open("x") as stream:
         writer = None
@@ -72,7 +73,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("binary", type=Path)
     p.add_argument("root", type=Path)
-    p.add_argument("arm", choices=ARMS)
+    p.add_argument("arm", choices=ARMS | POSTHOC)
     p.add_argument("output", type=Path)
     p.add_argument("--fresh", action="store_true")
     p.add_argument("--trace", action="store_true")
