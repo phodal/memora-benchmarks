@@ -1,0 +1,120 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 6182264d..0f80c991 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -51,4 +51,8 @@ acp = ["cli", "code", "local-model", "memora-runtime/acp"]
+ p2p = ["memora-handoff/p2p"]
+
++[[example]]
++name = "memory_recall_bench"
++required-features = ["local-model"]
++
+ [[bin]]
+ name = "memora"
+diff --git a/crates/code/Cargo.toml b/crates/code/Cargo.toml
+index 877fa2d9..c9733421 100644
+--- a/crates/code/Cargo.toml
++++ b/crates/code/Cargo.toml
+@@ -79,2 +79,18 @@ tempfile = "3"
+ [target.'cfg(unix)'.dependencies]
+ libc = "0.2"
++
++[[example]]
++name = "partial_index"
++required-features = ["partial-bench"]
++
++[[example]]
++name = "matrix_replay"
++required-features = ["local-model"]
++
++[[example]]
++name = "priority_trace"
++required-features = ["partial-bench"]
++
++[[example]]
++name = "selective"
++required-features = ["partial-bench"]
+diff --git a/crates/runtime/src/indexing.rs b/crates/runtime/src/indexing.rs
+index 3fca23e9..487e6275 100644
+--- a/crates/runtime/src/indexing.rs
++++ b/crates/runtime/src/indexing.rs
+@@ -4,4 +4,6 @@ mod budget;
+ mod changes;
+ mod eta;
++#[cfg(test)]
++mod eta_replay;
+ mod pool;
+ mod router;
+diff --git a/crates/runtime/src/indexing/budget.rs b/crates/runtime/src/indexing/budget.rs
+index 2495821a..4d48883a 100644
+--- a/crates/runtime/src/indexing/budget.rs
++++ b/crates/runtime/src/indexing/budget.rs
+@@ -10,4 +10,6 @@ pub(super) enum Policy {
+     Legacy,
+     Time,
++    #[cfg(test)]
++    Fixed(usize),
+ }
+
+@@ -135,4 +137,6 @@ impl Budget {
+             #[cfg(test)]
+             Policy::Interactive => {}
++            #[cfg(test)]
++            Policy::Fixed(bytes) => plan.bytes = bytes,
+             Policy::Time => {
+                 let ms = if interactive { 60 } else { 150 };
+diff --git a/crates/runtime/src/indexing/pool.rs b/crates/runtime/src/indexing/pool.rs
+index 5ea39efc..59f9b570 100644
+--- a/crates/runtime/src/indexing/pool.rs
++++ b/crates/runtime/src/indexing/pool.rs
+@@ -541,4 +541,8 @@ impl Pool {
+ }
+
++#[cfg(test)]
++#[path = "bench.rs"]
++mod bench;
++
+ #[cfg(test)]
+ mod tests {
+diff --git a/crates/runtime/src/models.rs b/crates/runtime/src/models.rs
+index a4e73b77..0622f8b5 100644
+--- a/crates/runtime/src/models.rs
++++ b/crates/runtime/src/models.rs
+@@ -449,2 +449,9 @@ fn weights_are_role_checked_and_external_services_cannot_be_stopped() -> Result<
+     Ok(())
+ }
++
++#[cfg(test)]
++impl Models {
++    pub(crate) fn start_embedding_for_bench(&mut self, db: &Connection, path: &str) -> Result<()> {
++        self.start(db, Role::Embed, Path::new(path))
++    }
++}
+diff --git a/src/mcp/search/tests.rs b/src/mcp/search/tests.rs
+index d2c8a7ab..edb27a11 100644
+--- a/src/mcp/search/tests.rs
++++ b/src/mcp/search/tests.rs
+@@ -270,4 +270,6 @@ fn plans_stay_bounded_and_exclude_disabled_routes() {
+ }
+
++mod quality;
++
+ #[test]
+ fn nested_schema_fields_are_searchable_but_instance_values_are_not() {
+diff --git a/tests/memory_reconciliation.rs b/tests/memory_reconciliation.rs
+index 9d1c747b..f53acf4d 100644
+--- a/tests/memory_reconciliation.rs
++++ b/tests/memory_reconciliation.rs
+@@ -407,2 +407,12 @@ fn insufficient_context_does_not_promote_a_short_name_to_a_conflict() -> Result<
+     )
+ }
++
++#[test]
++fn frozen_directive_cases_in_both_orders() -> Result<()> {
++    for line in include_str!("../eval/continuous/conflict-cases.tsv").lines() {
++        let [relation, query, left, right]: [&str; 4] =
++            line.split('\t').collect::<Vec<_>>().try_into().unwrap();
++        check_relation(left, right, query, (relation != "none").then_some(relation))?;
++    }
++    Ok(())
++}
