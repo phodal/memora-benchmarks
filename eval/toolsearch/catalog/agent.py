@@ -47,7 +47,7 @@ def settle():
 """
 
 
-def run(binary, prompt, expected, port, focus=False, *, files=None, observe=None, steps=4):
+def run(binary, prompt, expected, port, focus=False, *, files=None, observe=None, steps=4, recover=None):
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         repo = root / 'billing'
@@ -88,11 +88,27 @@ def run(binary, prompt, expected, port, focus=False, *, files=None, observe=None
                                      'run', '--format', 'json', '-m', model, prompt], cwd=repo,
                                     env=env, capture_output=True, text=True, timeout=90)
         except subprocess.TimeoutExpired as exc:
-            if observe is None:
+            if observe is None and recover is None:
                 return 'timeout', '', 0, 0, 0, 90
             result = exc
         seconds = round(time.monotonic()-start, 2)
         assert all((repo / name).read_bytes() == content for name, content in files.items())
+        if recover is not None:
+            # Use the same isolated client home, project and session. No extra tool access.
+            def resume(message):
+                cfg["permission"] = {"*": "deny"}
+                cfg["mcp"] = {}
+                (home / "config.json").write_text(json.dumps(cfg))
+                try:
+                    follow = subprocess.run(
+                        ["/usr/bin/sandbox-exec", "-p", SANDBOX, shutil.which("opencode"),
+                         "run", "--continue", "--format", "json", "-m", model, message],
+                        cwd=repo, env=env, capture_output=True, text=True, timeout=90)
+                except subprocess.TimeoutExpired as exc:
+                    follow = exc
+                assert all((repo / name).read_bytes() == content for name, content in files.items())
+                return follow, round(time.monotonic()-start, 2)
+            return recover(result, seconds, resume)
         if observe is not None:
             return observe(result, seconds)
         calls, answers, business, rounds = [], [], [], 0

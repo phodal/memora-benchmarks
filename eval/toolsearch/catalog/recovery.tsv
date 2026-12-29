@@ -1,0 +1,19 @@
+id	repo	calls	starts	finishes	stop	reasons	output_tokens	reasoning_tokens	errors	timeout	failed_tools	truncated_tools	first_completed	first_evidence	evidence	has_answer	has_file	strict	final_strict	empty	final_empty	category	seconds	resumed	follow_stop	follow_error	total_seconds	still_missing	combined_strict
+28	mem0	code_search	2	2	stop	tool-calls,stop	30,5	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	18.17	0			18.17	0	1
+60	ledger	code_search,code_read!,code_def	4	4	stop	tool-calls,tool-calls,tool-calls,stop	29,30,30,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	21.78	1	stop		34.95	0	0
+20	graphiti	code_search,code_search	3	3	stop	tool-calls,tool-calls,stop	30,29,7	0,0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	19.67	0			19.67	0	1
+38	graphify	code_search,code_context,code_read!,code_search	5	5	stop	tool-calls,tool-calls,tool-calls,tool-calls,stop	30,32,33,31,1	0,0,0,0,0		0	1	0	1	1	1	0	0	0	0	1	1	stop_empty	23.25	1	stop		35.5	0	1
+7	Agentless	code_path	2	2	stop	tool-calls,stop	43,15	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	17.75	0			17.75	0	1
+6	Agentless	code_search,code_read!,code_context	4	4	stop	tool-calls,tool-calls,tool-calls,stop	31,34,33,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	36.92	1	stop		45.83	0	0
+55	ledger	code_search,code_search,code_read!,code_context	4	4	stop	tool-calls,tool-calls,tool-calls,stop	79,30,29,1	0,0,0,0		0	1	0	1	1	1	0	0	0	0	0	1	text	31.52	1	stop		38.02	0	1
+13	graphiti	code_search,code_search	2	2	stop	tool-calls,stop	56,23	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	27.56	0			27.56	0	1
+18	graphiti	code_search	2	2	stop	tool-calls,stop	31,13	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	27.04	0			27.04	0	1
+3	Agentless	code_search	2	2	stop	tool-calls,stop	32,14	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	27.53	0			27.53	0	1
+33	graphify	code_search,code_search,code_read!	4	4	stop	tool-calls,tool-calls,tool-calls,stop	44,44,61,1	0,0,0,0		0	1	0	1	1	1	0	0	0	0	1	1	stop_empty	59.8	1	stop		75.7	0	1
+41	ledger	code_search	2	2	stop	tool-calls,stop	41,7	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	30.94	0			30.94	0	1
+8	Agentless	code_search	2	2	stop	tool-calls,stop	36,38	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	26.24	0			26.24	0	1
+23	mem0	code_search,code_context,code_search,code_read!,code_read!	6	6	stop	tool-calls,tool-calls,tool-calls,tool-calls,tool-calls,stop	29,45,41,65,51,1	0,0,0,0,0,0		0	2	0	1	1	1	0	0	0	0	1	1	stop_empty	65.31	1	stop		78.02	0	0
+32	graphify	code_search	2	2	stop	tool-calls,stop	30,20	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	20.36	0			20.36	0	1
+47	ledger	code_explain	2	2	stop	tool-calls,stop	30,7	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	27.15	0			27.15	0	1
+57	ledger	code_search,code_context,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	42,42,41,1	0,0,0,0		0	0	0	1	0	0	0	0	0	0	1	1	stop_empty	31.08	1	stop		43.49	0	0
+56	ledger	code_search,code_search,code_read!,code_read!	4	4	stop	tool-calls,tool-calls,tool-calls,stop	78,32,35,1	0,0,0,0		0	2	0	1	0	0	0	0	0	0	0	1	text	21.62	1	stop		39.31	0	0
