@@ -1,0 +1,81 @@
+order	id	arm	reads	built_again	plain_hits_tokens_ranges
+0	29	full	1	same	1111:2045:18
+1	29	base	1	same	-
+2	64	base	2	same same	-
+3	64	full	2	same same	111:1997:20 11-:2092:20
+4	3	full	1	same	---:4094:41
+5	3	base	1	same	-
+6	62	full	2	same same	111:2044:13 011:2022:20
+7	62	base	2	same same	-
+8	9	full	1	same	--1:4094:40
+9	9	base	1	same	-
+10	19	base	1	same	-
+11	19	full	1	same	1:4096:38
+12	22	base	2	same same	-
+13	22	full	2	same same	-:2025:13 -:85:0
+14	9	full	2	same same	--1:2034:22 --0:2033:18
+15	9	base	2	same same	-
+16	42	base	1	same	-
+17	42	full	1	same	11:4095:46
+18	71	base	2	same same	-
+19	71	full	1	same	11:2048:21
+20	75	full	1	same	-:4047:33
+21	75	base	1	same	-
+22	35	base	1	same	-
+23	35	full	1	same	111:2046:21
+24	25	base	1	same	-
+25	25	full	1	same	-:900:0
+26	58	base	2	same same	-
+27	58	full	2	same same	111:2043:20 011:2039:18
+28	61	full	1	same	111:2039:20
+29	61	base	1	same	-
+30	33	base	1	same	-
+31	33	full	1	same	1111:4055:27
+32	71	full	1	same	11:4071:34
+33	71	base	1	same	-
+34	3	base	2	same same	-
+35	3	full	2	same same	---:2047:21 ---:2047:21
+36	2	full	1	same	111:4089:32
+37	2	base	1	same	-
+38	35	full	1	same	111:4088:45
+39	35	base	1	same	-
+40	29	full	1	same	1111:4089:40
+41	29	base	1	same	-
+42	25	base	1	same	-
+43	25	full	1	same	-:900:0
+44	75	base	2	same same	-
+45	75	full	2	same same	-:1998:19 -:2097:20
+46	22	base	1	same	-
+47	22	full	1	same	-:4077:30
+48	62	base	1	same	-
+49	62	full	1	same	111:4095:30
+50	5	full	1	same	111:4095:31
+51	5	base	1	same	-
+52	37	base	2	same same	-
+53	37	full	2	same same	111:2042:15 11-:2012:16
+54	33	full	2	same same	1100:2042:24 0111:2027:18
+55	33	base	2	same same	-
+56	2	base	1	same	-
+57	2	full	2	same same	111:2041:16 111:2048:16
+58	37	full	1	same	111:4017:32
+59	37	base	1	same	-
+60	42	base	1	same	-
+61	42	full	1	same	11:2014:22
+62	14	base	1	same	-
+63	14	full	1	same	11:2039:19
+64	64	base	1	same	-
+65	64	full	1	same	111:4094:27
+66	58	full	1	same	111:4082:29
+67	58	base	1	same	-
+68	5	full	2	same same	111:2003:13 111:2089:17
+69	5	base	2	same same	-
+70	19	base	1	same	-
+71	19	full	1	same	1:2010:18
+72	52	full	1	same	-:994:0
+73	52	base	1	same	-
+74	14	base	1	same	-
+75	14	full	1	same	11:4092:30
+76	61	full	1	same	111:4094:38
+77	61	base	1	same	-
+78	52	full	2	same same	-:994:0 -:3078:22
+79	52	base	1	same	-

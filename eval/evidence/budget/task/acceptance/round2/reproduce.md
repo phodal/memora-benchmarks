@@ -57,6 +57,7 @@ python agents.py "$bin" "$work/fresh" "$work/paired"
 python grade.py "$work/paired" "$work/fresh" > "$out/agents.tsv"
 python agent_report.py "$out"
 python citation_report.py "$out"
+python delivered_citations.py "$work/paired" "$out/delivered-citations.tsv"
 python repeat_calls.py "$final" "$work/fresh" "$work/paired" > "$out/replayed.tsv"
 python agent_report.py "$work/paired" "$work/coords.tsv"
 python original.py "$final" "$work/frozen/ignore" "$work/short" 1024
