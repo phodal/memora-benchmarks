@@ -51,11 +51,24 @@ def expanded_wire(data):
         expanded["used_bytes"] = used
 
 
+def decode_source(row):
+    if "numbered_excerpt" not in row:
+        return row
+    assert "excerpt" not in row
+    source = []
+    for i, line in enumerate(row["numbered_excerpt"].split("\n"), row["start"]):
+        number, sep, text = line.partition("|")
+        assert sep and number == str(i)
+        source.append(text)
+    assert row["end"] == row["start"] + len(source) - 1
+    return {**row, "excerpt": "\n".join(source)}
+
+
 def source_rows(data):
     if data.get("schema") == "memora.task-evidence/v2":
         data = json.loads(expanded_wire(data))
     if data.get("schema") != "memora.task-evidence/v1":
-        return [row for row in data["evidence"] if "path" in row]
+        return [decode_source(row) for row in data["evidence"] if "path" in row]
     result = []
     for row in data["evidence"]:
         ref = row["ref"]

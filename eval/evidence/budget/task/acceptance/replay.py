@@ -14,6 +14,17 @@ import structure
 FLAGS = ["MEMORA_TASK_" + name for name in ("LINKS", "COVERAGE", "ABSTAIN")]
 ARMS = {"base": "000", "links": "100", "coverage": "010", "both": "110", "full": "111"}
 POSTHOC = {"links-guard": "101"}
+ROUND_TWO = os.environ.get("TASK_EVAL_ROUND") == "2"
+if ROUND_TWO:
+    FLAGS += ["MEMORA_TASK_LOCAL_FORMS", "MEMORA_TASK_LINE_NUMBERS"]
+    ARMS = {
+        "base": "00000",
+        "previous": "11100",
+        "forms": "10110",
+        "numbered": "10101",
+        "full": "10111",
+    }
+    POSTHOC = {"boost": "11111", "links-guard": "10100"}
 TREES = {
     "ignore": check.TREE,
     "semver": "0327a3ca1172b175670c11f781a2ed7c90e8efa1",

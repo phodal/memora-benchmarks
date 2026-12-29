@@ -10,7 +10,7 @@ import tempfile
 import time
 from pathlib import Path
 
-from replay import ARMS, FLAGS, HERE, POSTHOC, check
+from replay import ARMS, FLAGS, HERE, POSTHOC, ROUND_TWO, check
 
 sys.path.insert(0, str(HERE.parents[3] / "toolsearch/catalog"))
 from agent import MODEL, SANDBOX
@@ -169,7 +169,15 @@ def run(binary, projects, out, port=18985):
             continue
         c = cases[n]
         repo = projects / c["repo"]
-        result = session(binary, repo, arm, first, c[lang] + INSTRUCTION[lang], port)
+        result = session(
+            binary,
+            repo,
+            arm,
+            first,
+            c[lang] + INSTRUCTION[lang],
+            port,
+            output_limit=1024 if ROUND_TWO else 384,
+        )
         target.write_text(
             json.dumps(
                 dict(id=n, lang=lang, first=first, arm=arm, **result),
