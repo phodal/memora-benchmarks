@@ -1,0 +1,37 @@
+id	repo	arm	calls	starts	finishes	stop	reasons	output_tokens	reasoning_tokens	errors	timeout	failed_tools	truncated_tools	first_completed	first_evidence	evidence	has_answer	has_file	strict	final_strict	empty	final_empty	category	seconds
+28	mem0	finish	code_search,code_task	3	3	stop	tool-calls,tool-calls,stop	32,34,13	0,0,0		0	0	0	1	0	1	1	1	1	1	0	0	text	23.32
+28	mem0	focus	code_search	2	2	stop	tool-calls,stop	30,5	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	14.7
+60	ledger	finish	code_search,code_read!,code_context	4	4	stop	tool-calls,tool-calls,tool-calls,stop	29,32,32,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	14.99
+60	ledger	focus	code_search,code_read!,code_def	4	4	stop	tool-calls,tool-calls,tool-calls,stop	42,30,30,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	12.11
+20	graphiti	finish	code_search,code_read!,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	30,32,28,59	0,0,0,0		0	1	0	1	1	1	0	0	0	0	0	0	text	15.16
+20	graphiti	focus	code_search,code_context,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	45,48,43,1	0,0,0,0		0	0	0	1	0	1	0	0	0	0	1	1	stop_empty	11.48
+38	graphify	focus	code_search,code_search	3	3	stop	tool-calls,tool-calls,stop	30,29,9	0,0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	16.38
+38	graphify	finish	code_search	2	2	stop	tool-calls,stop	30,12	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	12.76
+7	Agentless	focus	code_path	2	2	stop	tool-calls,stop	43,14	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	13.37
+7	Agentless	finish	code_path	2	2	stop	tool-calls,stop	56,14	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	14.75
+6	Agentless	focus	code_search,code_callers	3	3	stop	tool-calls,tool-calls,stop	56,50,26	0,0,0		0	0	0	1	0	1	1	1	1	1	0	0	text	10.75
+6	Agentless	finish	code_callers	2	2	stop	tool-calls,stop	33,12	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	7.02
+55	ledger	finish	code_context,code_search,code_search,code_read!	4	4	stop	tool-calls,tool-calls,tool-calls,stop	43,56,35,1	0,0,0,0		0	1	0	1	0	1	0	0	0	0	1	1	stop_empty	13.21
+55	ledger	focus	code_search,code_search,code_read!,code_context	4	4	stop	tool-calls,tool-calls,tool-calls,stop	56,44,29,1	0,0,0,0		0	1	0	1	1	1	0	1	0	0	0	1	text	11.93
+13	graphiti	focus	code_search,code_search,code_read!,code_context	4	4	stop	tool-calls,tool-calls,tool-calls,stop	56,41,60,1	0,0,0,0		0	1	0	1	1	1	0	0	0	0	1	1	stop_empty	11.33
+13	graphiti	finish	code_search,code_search	2	2	stop	tool-calls,stop	56,23	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	8.64
+18	graphiti	focus	code_search	2	2	stop	tool-calls,stop	30,5	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	4.62
+18	graphiti	finish	code_search	2	2	stop	tool-calls,stop	43,7	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	5.02
+3	Agentless	finish	code_search	2	2	stop	tool-calls,stop	44,11	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	6.22
+3	Agentless	focus	code_search	2	2	stop	tool-calls,stop	45,37	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	5.75
+33	graphify	finish	code_search,code_search,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	35,31,31,152	0,0,0,0		0	0	0	1	0	1	1	1	1	1	0	0	text	13.63
+33	graphify	focus	code_search,code_search	2	2	stop	tool-calls,stop	61,16	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	8.6
+41	ledger	finish	code_search	2	2	stop	tool-calls,stop	41,7	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	3.95
+41	ledger	focus	code_search	2	2	stop	tool-calls,stop	41,7	0,0		0	0	0	1	1	1	1	1	1	1	0	0	text	9.18
+8	Agentless	finish	code_search,code_context,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	36,61,30,1	0,0,0,0		0	0	0	1	1	1	0	1	0	0	0	1	text	20.59
+8	Agentless	focus		1	1	stop	stop	15	0		0	0	0	0	0	0	0	0	0	0	0	0	text	9.67
+23	mem0	focus	code_search,code_context,code_read!,code_context	8	4	stop	tool-calls,tool-calls,tool-calls,stop	29,29,31,164	0,0,0,0		0	1	0	1	1	1	0	0	0	0	0	0	text	78.44
+23	mem0	finish	code_search,code_context,code_read!,code_read!,code_search	10	6	stop	tool-calls,tool-calls,tool-calls,tool-calls,tool-calls,stop	29,68,60,63,43,1	0,0,0,0,0,0		0	2	0	1	1	1	0	0	0	0	1	1	stop_empty	85.8
+32	graphify	focus	code_search	5	1	tool-calls	tool-calls	30	0		1	0	0	1	1	1	0	0	0	0	1	1	timeout	90.03
+32	graphify	finish		4	0	none					1	0	0	0	0	0	0	0	0	0	1	1	timeout	90.03
+47	ledger	finish		3	0	none					1	0	0	0	0	0	0	0	0	0	1	1	timeout	90.03
+47	ledger	focus		2	0	none					1	0	0	0	0	0	0	0	0	0	1	1	timeout	90.01
+57	ledger	focus	code_search,code_read!,code_search	7	4	stop	tool-calls,tool-calls,tool-calls,stop	41,30,42,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	44.39
+57	ledger	finish	code_search	4	2	stop	tool-calls,stop	41,8	0,0		0	0	0	1	0	0	0	1	0	0	0	0	text	30.5
+56	ledger	focus	code_search,code_context,code_read!	4	4	stop	tool-calls,tool-calls,tool-calls,stop	28,29,34,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	18.83
+56	ledger	finish	code_search,code_read!,code_search	4	4	stop	tool-calls,tool-calls,tool-calls,stop	28,30,28,1	0,0,0,0		0	1	0	1	0	0	0	0	0	0	1	1	stop_empty	17.29
