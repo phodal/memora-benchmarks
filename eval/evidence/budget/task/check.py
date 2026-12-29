@@ -82,7 +82,7 @@ def source_rows(data):
     return result
 
 
-def measure(text, project, case, limit, tokenizer):
+def measure(text, project, case, limit, tokenizer, *, masked=None):
     data = json.loads(text)
     size = len(text.encode())
     tokens = len(tokenizer.encode_ordinary(text))
@@ -96,10 +96,13 @@ def measure(text, project, case, limit, tokenizer):
         lines = row["excerpt"].split("\n")
         assert row["end"] == row["start"] + len(lines) - 1
         expected = (project / path).read_text().splitlines()
+        assert 1 <= row["start"] <= row["end"] <= len(expected)
         for number, line in enumerate(lines, row["start"]):
             assert (path, number) not in coords
             coords.add((path, number))
             if line == "[redacted]":
+                if masked is not None:
+                    masked.add((path, number))
                 continue  # Masked source never earns credit, even at a labelled coordinate.
             assert line.strip() == expected[number - 1].strip()
             verified.add((path, number))
@@ -186,9 +189,12 @@ def capture(project, binary, cases, *, tree=TREE, prefix="rust", semantic=False,
                     for variant in variants:
                         limit = token_caps[prefix + case["id"] + lang] if token_caps else limits[variant]
                         text, ms = query(case[lang], limit)
-                        bits, tokens, size = measure(text, project, case, limit, tokenizer)
+                        masked = set() if trace else None
+                        bits, tokens, size = measure(text, project, case, limit, tokenizer, masked=masked)
                         rows.append(dict(variant=variant, key=prefix + case["id"] + lang,
                                          kind=case["kind"], hits=bits, ms=ms, tokens=tokens, bytes=size))
+                        if trace:
+                            rows[-1]["_masked"] = masked
                         if versioned == "compact":
                             expanded = expanded_wire(json.loads(text))
                             rows[-1].update(expanded_bytes=len(expanded.encode()),
@@ -214,14 +220,16 @@ def capture(project, binary, cases, *, tree=TREE, prefix="rust", semantic=False,
                     next(pages)
                 labels = {prefix + c["id"] + lang: c["refs"] for c in cases for lang in languages}
                 for row, page in zip(rows, pages, strict=True):
-                    row["stages"] = diagnose(page, labels[row["key"]], row["hits"])
+                    row["stages"] = diagnose(page, labels[row["key"]], row["hits"], row.pop("_masked"))
     return rows
 
 
-def diagnose(page, refs, hits):
+def diagnose(page, refs, hits, masked=()):
     """Attribute each absent line to the first stage where it was lost."""
     paths = page["paths"]
     candidates = page["candidates"]
+    if "origins" in page:
+        assert len(page["origins"]) == len(candidates)
     ranked = [(paths[i], n) for i, n in page["packed"]]
     first, last = page["selected"]
     visible = set(ranked[first:last])
@@ -229,6 +237,10 @@ def diagnose(page, refs, hits):
     for ref, hit in zip(refs.split(), hits, strict=True):
         path, n = ref.rsplit(":", 1)
         coord = (path, int(n))
+        if coord in masked:
+            assert coord in visible and hit == "0"
+            stages += "M"
+            continue
         assert (coord in visible) == (hit == "1")
         if coord in visible:
             stages += "+"

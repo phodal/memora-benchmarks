@@ -109,6 +109,17 @@ class PairTest(unittest.TestCase):
                 with self.subTest(suite=suite, field=field), self.assertRaisesRegex(ValueError, "coverage"):
                     list(pair(suite, missing, missing, []))
 
+    def test_masked_stage_requires_a_delivered_file_and_a_miss(self):
+        from pair_runs import pair
+        ref = [dict(key="a", source="historical", auggie_full="11", auggie_tokens="300")]
+        row = dict(variant="matched", key="a", hits="10", stages="+M",
+                   retrieval_overrides="{}", tokens="280", cap="300")
+        result, = pair("rust", [row], [row], ref, matched=True)
+        self.assertEqual(result["candidate_stages"], "+M")
+        for hits in ("11", "1-"):
+            with self.subTest(hits=hits), self.assertRaises(ValueError):
+                list(pair("rust", [row], [dict(row, hits=hits)], ref, matched=True))
+
     def test_reject_mismatched_runs(self):
         from pair_runs import pair
         ref = [dict(key="a", source="historical", auggie_full="11", auggie_tokens="300")]

@@ -61,8 +61,9 @@ def pair(suite, base, candidate, reference, *, matched=False):
             hits, stages = row["hits"], row["stages"]
             if (json.loads(row["retrieval_overrides"]) != {} or not 0 < int(row["tokens"]) <= cap
                     or not length or len(hits) != length or len(stages) != length
-                    or set(hits) - set("01-") or set(stages) - set("+CRB")
-                    or any((h == "1") != (s == "+") for h, s in zip(hits, stages))):
+                    or set(hits) - set("01-") or set(stages) - set("+CRBM")
+                    or any((h == "1") != (s == "+") or (s == "M" and h != "0")
+                           for h, s in zip(hits, stages))):
                 raise ValueError(f"invalid default measurement for {suite}/{variant}/{key}")
         yield dict(suite=suite, variant=variant, key=key, cap=cap, base=before["hits"],
                    candidate=after["hits"], auggie=bits, base_tokens=before["tokens"],

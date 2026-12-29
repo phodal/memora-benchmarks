@@ -53,6 +53,33 @@ class AcceptanceTests(unittest.TestCase):
             (root / "model.py").write_text("def counter(limit=8):\n")
             return grade(r, c, root)
 
+    def test_trace_separates_masked_lines_from_missing_and_visible_lines(self):
+        page = {
+            "paths": ["model.py"],
+            "candidates": [[0, 1, 1]],
+            "origins": ["search"],
+            "packed": [[0, 1]],
+            "selected": [0, 1],
+        }
+        masked = set()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "model.py").write_text("value = 42\n")
+            hits, _, _ = check.measure(
+                response("[redacted]"),
+                root,
+                {"refs": "model.py:1"},
+                4096,
+                TOKENIZER,
+                masked=masked,
+            )
+        self.assertEqual(hits, "0")
+        self.assertEqual(check.diagnose(page, "model.py:1", hits, masked), "M")
+        with self.assertRaises(AssertionError):
+            check.diagnose(page, "model.py:1", hits)
+        with self.assertRaises(AssertionError):
+            check.diagnose(page | {"origins": []}, "model.py:1", "1")
+
     def test_numbering_checks_all_coordinates_before_scoring(self):
         row = {
             "path": "test.py",
