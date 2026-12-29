@@ -76,7 +76,7 @@ def measure(text, project, case, limit, tokenizer):
     assert data["limit_bytes"] == (65536 if limit else 8192)
     assert size == data["used_bytes"] <= data["limit_bytes"]
     assert data.get("limit_tokens") == limit and (not limit or tokens <= limit)
-    paths, coords = set(), set()
+    paths, coords, verified = set(), set(), set()
     for row in source_rows(data):
         path = row["path"]
         paths.add(path)
@@ -85,12 +85,15 @@ def measure(text, project, case, limit, tokenizer):
         expected = (project / path).read_text().splitlines()
         for number, line in enumerate(lines, row["start"]):
             assert (path, number) not in coords
-            assert line.strip() == expected[number - 1].strip()
             coords.add((path, number))
+            if line == "[redacted]":
+                continue  # Masked source never earns credit, even at a labelled coordinate.
+            assert line.strip() == expected[number - 1].strip()
+            verified.add((path, number))
     bits = ""
     for ref in case["refs"].split():
         path, number = ref.rsplit(":", 1)
-        bits += "1" if (path, int(number)) in coords else "0" if path in paths else "-"
+        bits += "1" if (path, int(number)) in verified else "0" if path in paths else "-"
     return bits, tokens, size
 
 
