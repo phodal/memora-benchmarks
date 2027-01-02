@@ -12,7 +12,7 @@ import re
 
 import tiktoken
 
-from benchmark_context_mcp import (anchors, aug_ranges, matches, memora_ranges, numbered_context,
+from benchmark_context_mcp import (GROUPS, anchors, aug_ranges, matches, memora_ranges, numbered_context,
                                    plan, read_rows, require, score, sha256, source_rows, union,
                                    verify_project, write_rows)
 
@@ -44,7 +44,7 @@ def messages(folder, query, arm):
         elif direction == 'out' and key in requests:
             require(key not in replies and stamp >= requests[key][0], 'Bad response id or time')
             replies[key] = stamp, msg
-    require(requests and requests.keys() == replies.keys(), 'Incomplete wire trace')
+    require(requests.keys() == replies.keys(), 'Incomplete wire trace')
     agent, visible, last = {}, {}, None
     for event in trace_rows(folder / 'events.jsonl'):
         last = event
@@ -61,6 +61,9 @@ def messages(folder, query, arm):
                 require(key in agent and key not in visible, 'Unknown or duplicate agent result ID')
                 visible[key] = None if block.get('is_error') else block['content']
     require(last and last['type'] == 'result' and not last.get('is_error'), 'Agent did not finish')
+    if not requests and not agent:
+        raise Unpaired('no_tool_calls')
+    require(requests, 'Incomplete wire trace')
     first = next(iter(requests.values()))[1]
     require(agent and next(iter(agent.values())) == first and
             Counter(agent.values()) == Counter(q for _, q in requests.values()),
@@ -97,7 +100,17 @@ def messages(folder, query, arm):
 def excerpts(text, arm, root, key, source_bytes=None):
     if arm == 'aug':
         return 'auggie', aug_ranges(text)
-    numbered = '\n' in text and 'targets' not in text.partition('\n')[0]
+    try:
+        header = json.loads(text.partition('\n')[0])
+    except json.JSONDecodeError:  # Pretty-printed JSON can span several lines.
+        header = json.loads(text)
+    require(isinstance(header, dict), 'Invalid context header')
+    numbered = not any(k in header for k in GROUPS.values())
+    if numbered:
+        require({'literal_only', 'semantic', 'offline', 'stale', 'truncated'} <= header.keys(),
+                'Incomplete numbered context header')
+    else:
+        require(all(k in header for k in GROUPS.values()), 'Incomplete JSON context')
     ctx = numbered_context(text) if numbered else json.loads(text)
     return 'memora-numbered' if numbered else 'memora', memora_ranges(ctx, root, key, source_bytes)
 
@@ -141,8 +154,19 @@ def attempt(folder, case, root, arm, encoder):
     # Some clients fail before opening an MCP connection. Inspect the terminal
     # event without copying error text (which can include private input).
     last = None
-    for event in trace_rows(events):
-        last = event
+    with events.open(encoding='utf-8') as stream:
+        for line in stream:
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError as error:
+                # A writer can be interrupted mid-record. A terminated bad row
+                # or any corruption after a result is still a trace error.
+                incomplete = error.pos == len(line) or error.msg.startswith('Unterminated string')
+                if incomplete and not line.endswith('\n') and not (last and last.get('type') == 'result'):
+                    raise Unpaired('unfinished') from None
+                raise
+            require(not last or last.get('type') != 'result', 'Event after terminal result')
+            last = event
     if not last or last.get('type') != 'result':
         raise Unpaired('unfinished')
     if last.get('is_error'):
@@ -285,7 +309,8 @@ def run(cases, checkouts, sessions, output, allow_unpaired=False, export_replay=
             write_rows(output / 'unpaired-calls.tsv', single_calls)
         print(f'{len(paired)}/{len(inputs)} complete pairs, {len(single_calls)} unpaired responses')
         require(paired, 'No valid pairs. See attempts.tsv')
-        write_rows(output / 'paired-cases.tsv', paired)
+        if export_replay:
+            write_rows(output / 'paired-cases.tsv', paired)
     if replay:
         write_rows(output / 'replay.tsv', replay)
     if reviewed:
@@ -305,7 +330,7 @@ if __name__ == '__main__':
     parser.add_argument('--allow-unpaired', action='store_true',
                         help='Report incomplete or changed-first-query attempts separately from valid pairs')
     parser.add_argument('--export-replay', action='store_true',
-                        help='Write paired successful queries to replay.tsv for --replay (private input)')
+                        help='Write private queries to replay.tsv and, with --allow-unpaired, paired-cases.tsv')
     parser.add_argument('--claims', type=Path,
                         help='Verify separate evidence groups and optional answer excerpts from private JSONL')
     run(**vars(parser.parse_args()))

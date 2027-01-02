@@ -114,8 +114,8 @@ python3 scripts/check_context_sessions.py "$D/cases.tsv" "$D/checkouts" \
   "$D/sessions" "$D/partial-audit" --allow-unpaired
 ```
 
-- `attempts.tsv` 逐题逐侧记录状态、已核验成功响应数和可用日志的指纹。`agent_error` 表示客户端以错误结束，具体原因需回看本机日志。`unfinished`、`missing_events`、`missing_wire` 和 `First query changed` 也会单列。首问失败后改问其他问题或全部调用失败，记为 `No successful verbatim first call`。
-- `paired-cases.tsv`、`calls.tsv` 和 `sessions.tsv` 只收录两侧都通过的题。仅一侧合规时，其成功响应进入 `unpaired-calls.tsv`。没有此类响应时不生成该文件。零配对时仍写尝试表和可用的单侧记录，随后以非零状态退出。
+- `attempts.tsv` 逐题逐侧记录状态、已核验成功响应数和可用日志的指纹。`agent_error` 表示客户端以错误结束，`no_tool_calls` 表示会话已结束且两份日志均无工具调用。`unfinished` 包括写到一半的末条事件。`missing_events`、`missing_wire` 和 `First query changed` 也会单列。首问失败后改问其他问题或全部调用失败，记为 `No successful verbatim first call`。
+- `calls.tsv` 和 `sessions.tsv` 只收录两侧都通过的题。仅在同时指定 `--export-replay` 时才写入含原始问题的 `paired-cases.tsv` 和 `replay.tsv`。仅一侧合规时，其成功响应进入 `unpaired-calls.tsv`。没有此类响应时不生成该文件。零配对时仍写尝试表和可用的单侧记录，随后以非零状态退出。
 - 已结束的成功会话中，重复 ID、缺失响应、工具正文错配或不符合约定的格式都会使核验失败。首问被改写也不能掩盖请求和结果不一致。仓库或标注异常同样会终止核验。
 
 报告须同时列出计划题数、有效配对数和单侧记录数。重试写入独立目录，保留原始失败记录并标注哪些结果来自补测。固定追问重放时应记录每条路径由哪侧生成，单独列出首问和累计命中。重放不能补出缺失的 Agent 原答。对同一输入反复请求在线服务可能拿到不同片段，比较版本时请固定同一份 `--reference`。

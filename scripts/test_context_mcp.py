@@ -9,7 +9,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from check_context_sessions import Unpaired, audit, messages
+from check_context_sessions import Unpaired, attempt, audit, excerpts, messages
 from benchmark_context_mcp import (anchors, check_excerpt, load_reference, numbered_context, plan, score, score_aug,
                                    score_memora, server, sha256, summarize, verify_project)
 
@@ -113,6 +113,20 @@ class Comparison(unittest.TestCase):
         result = score('auggie', text, self.refs, self.root, 'k', CharacterEncoding)
         self.assertEqual((result['files'], result['ranges'], result['lines'], result['unique_lines']),
                          (1, 3, 4, 3))
+
+    def test_session_format_uses_header_keys_even_without_source(self):
+        flags = dict(literal_only=False, semantic=False, offline=False, stale=[], truncated=False)
+        header = json.dumps(dict(flags, note='no targets'))
+        for text in (header, header + '\n'):
+            self.assertEqual(excerpts(text, 'ctx', self.root, 'k'), ('memora-numbered', []))
+        text = header + '\nPath: "a.py"\n[target #1 1-1]\n1\tone\n'
+        self.assertEqual(excerpts(text, 'ctx', self.root, 'k')[1][0]['lines'], ['one'])
+        page = dict(flags, targets=[], related_definitions=[], relevant_tests=[])
+        for indent in (None, 2):
+            self.assertEqual(excerpts(json.dumps(page, indent=indent), 'ctx', self.root, 'k'), ('memora', []))
+        for bad in ({}, dict(flags, related_definitions=[], relevant_tests=[])):
+            with self.assertRaisesRegex(ValueError, 'Incomplete'):
+                excerpts(json.dumps(bad), 'ctx', self.root, 'k')
 
     def test_original_partial_line_is_distinct_from_caps_and_other_mismatches(self):
         row = score('auggie', 'Path: a.py\n1\tone\n2\t  tw', self.refs, self.root, 'k', CharacterEncoding)
@@ -238,6 +252,32 @@ class Comparison(unittest.TestCase):
         with self.assertRaisesRegex(Unpaired, 'No successful verbatim first call'):
             messages(self.root, 'start', 'ctx')
 
+    def test_refusal_is_unpaired_only_when_both_traces_have_no_calls(self):
+        (self.root / 'wire.jsonl').write_text('')
+        events = self.root / 'events.jsonl'
+        result = json.dumps(dict(type='result', result='declined'))
+        events.write_text(result)
+        with self.assertRaisesRegex(Unpaired, 'no_tool_calls'):
+            messages(self.root, 'start', 'ctx')
+        call = dict(type='tool_use', id='a', name='mcp__engine__code_context', input=dict(query='start'))
+        events.write_text(json.dumps(dict(type='assistant', message=dict(content=[call]))) + '\n' + result)
+        with self.assertRaisesRegex(ValueError, 'Incomplete wire') as error:
+            messages(self.root, 'start', 'ctx')
+        self.assertNotIsInstance(error.exception, Unpaired)
+
+    def test_only_interrupted_last_events_are_unfinished(self):
+        events = self.root / 'events.jsonl'
+        start = '{"type":"system"}\n'
+        partial = '{"type":"res'
+        for tail in ('', partial, '{"type":'):
+            events.write_text(start + tail)
+            with self.assertRaisesRegex(Unpaired, 'unfinished'):
+                attempt(self.root, {}, self.root, 'ctx', CharacterEncoding)
+        for bad in ('\n', partial + '\n', partial + '\n' + start, 'broken', '{"type":"result"}\n' + partial):
+            events.write_text(start + bad)
+            with self.assertRaises(json.JSONDecodeError):
+                attempt(self.root, {}, self.root, 'ctx', CharacterEncoding)
+
     def test_followups_count_only_new_evidence_until_complete(self):
         from check_context_sessions import audit
         for name in ('events.jsonl', 'wire.jsonl'):
@@ -355,7 +395,9 @@ class Comparison(unittest.TestCase):
             run(cases, self.root, runs, out, allow_unpaired=True)
             self.assertEqual([x['id'] for x in read_rows(out / 'sessions.tsv')], ['first', 'first'])
             self.assertEqual([x['id'] for x in read_rows(out / 'unpaired-calls.tsv')], ['second'])
-            self.assertEqual(read_rows(out / 'paired-cases.tsv'), rows[:1])
+            self.assertFalse((out / 'paired-cases.tsv').exists())
+            for path in out.iterdir():
+                self.assertNotIn('original', path.read_text())
             self.assertEqual([x['status'] for x in read_rows(out / 'attempts.tsv')],
                              ['valid', 'valid', 'valid', 'agent_error', 'First query changed', 'missing_events'])
             self.assertFalse((out / 'replay.tsv').exists())
@@ -363,6 +405,7 @@ class Comparison(unittest.TestCase):
                 self.assertNotIn('query', read_rows(out / name)[0])
             export = self.root / 'export'
             run(cases, self.root, runs, export, allow_unpaired=True, export_replay=True)
+            self.assertEqual(read_rows(export / 'paired-cases.tsv'), rows[:1])
             routes = plan(read_rows(export / 'paired-cases.tsv'), read_rows(export / 'replay.tsv'))
             self.assertEqual(routes, {('first', arm): ['original'] for arm in ('direct', 'ctx', 'aug')})
             private = self.root / 'claims.jsonl'
@@ -372,7 +415,7 @@ class Comparison(unittest.TestCase):
                 run(cases, self.root, runs, excluded, allow_unpaired=True, claims=private)
                 review.assert_not_called()
                 self.assertFalse((excluded / 'claim-evidence.tsv').exists())
-                self.assertEqual(read_rows(excluded / 'paired-cases.tsv'), rows[:1])
+                self.assertFalse((excluded / 'paired-cases.tsv').exists())
             check.side_effect = ValueError('crossed responses')
             with self.assertRaisesRegex(ValueError, 'crossed responses'):
                 run(cases, self.root, runs, self.root / 'invalid', allow_unpaired=True)
