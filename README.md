@@ -9,6 +9,7 @@ Start with the [evaluation index](eval/README.md) or the [code search report](do
 
 | Area | Replays and observations |
 | --- | --- |
+| MCP source and session evidence | [Compare JSON and numbered responses, replay follow-ups and verify answer excerpts](docs/context-mcp-benchmark.md) |
 | Mixed code and test requests | [Evidence](eval/evidence/budget/task/mixed-evidence.tsv), [navigation](eval/evidence/budget/task/mixed-navigation.tsv), [review probes](eval/evidence/budget/task/mixed-navigation-review.tsv) |
 | Memory applicability | [Dependency review and replay](eval/memory-applicability/README.md), [five-project mutations](eval/memory-applicability/python-stress.tsv) |
 | MCP tool discovery | [Bilingual rankings](eval/toolsearch/catalog/README.md), [English OpenCode sessions and step counts](eval/toolsearch/catalog/english.md) |
