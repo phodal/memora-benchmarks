@@ -9,7 +9,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from check_context_sessions import messages
+from check_context_sessions import Unpaired, audit, messages
 from benchmark_context_mcp import (anchors, check_excerpt, load_reference, numbered_context, plan, score, score_aug,
                                    score_memora, server, sha256, summarize, verify_project)
 
@@ -41,6 +41,41 @@ class Comparison(unittest.TestCase):
         for invalid in [dict(item, end=3), dict(item, snippet='x\u0085y\nwrong')]:
             with self.assertRaises(ValueError):
                 check_excerpt(self.root, invalid, 'k')
+
+    def test_anchor_aliases_use_one_coordinate(self):
+        (self.root / 'dir').mkdir()
+        (self.root / 'dir/a.py').write_text('one\n')
+        self.assertEqual(anchors(dict(anchors='./dir//a.py:1'), self.root), {('dir/a.py', 1): 'one'})
+        with self.assertRaisesRegex(ValueError, 'Duplicate anchor'):
+            anchors(dict(anchors='dir/a.py:1 ./dir//a.py:1'), self.root)
+
+    def test_explicit_session_budget_is_checked_per_request(self):
+        source = 'x' * 3000
+        (self.root / 'long.py').write_text('\n'.join([source] * 3))
+        part = dict(path='long.py', start=1, end=3, snippet='\n'.join([source] * 3))
+        page = json.dumps(dict(literal_only=False, semantic=False, offline=False, stale=[],
+                               targets=[part], related_definitions=[], relevant_tests=[]))
+        with self.assertRaisesRegex(ValueError, 'token budget'):
+            score('memora', page, self.refs, self.root, 'k', CharacterEncoding)
+        args = dict(query='question', source_bytes=24576)
+        request = [1, 'in', dict(id=1, method='tools/call', params=dict(name='code.context', arguments=args))]
+        reply = [2, 'out', dict(id=1, result=dict(content=[dict(type='text', text=page)]))]
+        events = [dict(type='assistant', message=dict(content=[dict(type='tool_use', id='a',
+                   name='mcp__engine__code_context', input=args)])),
+                  dict(type='user', message=dict(content=[dict(type='tool_result', tool_use_id='a', content=page)])),
+                  dict(type='result', result='done')]
+        case = dict(id='sample', query='question', anchors='long.py:3')
+        for budget, error in [(24576, None), (8192, 'byte budget'), (None, 'byte budget'),
+                              (99999, 'invalid source budget')]:
+            args['source_bytes'] = budget
+            for name, rows in [('wire', [request, reply]), ('events', events)]:
+                (self.root / f'{name}.jsonl').write_text(''.join(json.dumps(r) + '\n' for r in rows))
+            if error:
+                with self.assertRaisesRegex(ValueError, error):
+                    audit(self.root, case, self.root, 'ctx', CharacterEncoding)
+            else:
+                result, rows = audit(self.root, case, self.root, 'ctx', CharacterEncoding)
+                self.assertEqual((result['first'], rows[0]['source_bytes']), ('1', 24576))
 
     def test_only_verified_numbered_lines_count(self):
         text = 'Path: a.py\n  1\tone\n 1\tone\n2\twrong\nPath: b.py\n2\ttwo\n'
@@ -195,6 +230,13 @@ class Comparison(unittest.TestCase):
                             [12, 'out', dict(id=2, result=dict(isError=True))]])
         calls, errors, _ = messages(self.root, 'start', 'ctx')
         self.assertEqual(([r['text'] for r in calls], errors), (['first'], 1))
+        stream = events(['second', 'blocked'])
+        stream[1]['message']['content'][1]['is_error'] = True
+        save('events.jsonl', stream)
+        save('wire.jsonl', [request(1, 'start'), request(2, 'more'),
+                            [11, 'out', dict(id=1, result=dict(isError=True))], response(2, 'second')])
+        with self.assertRaisesRegex(Unpaired, 'No successful verbatim first call'):
+            messages(self.root, 'start', 'ctx')
 
     def test_followups_count_only_new_evidence_until_complete(self):
         from check_context_sessions import audit

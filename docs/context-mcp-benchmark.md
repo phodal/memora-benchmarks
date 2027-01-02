@@ -67,6 +67,8 @@ python3 scripts/check_context_sessions.py "$D/cases.tsv" "$D/checkouts" \
   "$D/sessions" "$D/audit"
 ```
 
+`calls.tsv` 的 `source_bytes` 记录 Memora 请求显式传入的源码字节数。扩展请求按该值核验，不套用紧凑模式的 4,096 token 上限。重放只复制查询文字，统一使用紧凑模式。
+
 `calls.tsv` 和 `sessions.tsv` 保留逐次新增证据、重复行、失败数、首轮与并集以及原始文件和答案的指纹。MCP 按 JSON-RPC 请求 ID 配对，Agent 按 `tool_use.id` 和 `tool_result.tool_use_id` 配对。两侧比较每个查询对应的正文或失败状态及出现次数，允许并行返回次序不同。同一查询的重复调用只能核对返回集合。这个检查能发现漏页、改写和不同查询间的错配，不能证明模型使用了某一行。逐题复核时对照最终答案、工具原文和固定提交，单独记录回答遗漏、错引以及条件顺序错误。验证格式效应时使用同一工具名、同一组源码及顺序，只替换渲染方式。保留所有失败记录，并同时报告有效配对分母。
 
 ### 对照原答与多行证据
@@ -112,7 +114,7 @@ python3 scripts/check_context_sessions.py "$D/cases.tsv" "$D/checkouts" \
   "$D/sessions" "$D/partial-audit" --allow-unpaired
 ```
 
-- `attempts.tsv` 逐题逐侧记录状态、已核验成功响应数和可用日志的指纹。`agent_error` 表示客户端以错误结束，具体原因需回看本机日志。`unfinished`、`missing_events`、`missing_wire` 和 `First query changed` 也会单列。
+- `attempts.tsv` 逐题逐侧记录状态、已核验成功响应数和可用日志的指纹。`agent_error` 表示客户端以错误结束，具体原因需回看本机日志。`unfinished`、`missing_events`、`missing_wire` 和 `First query changed` 也会单列。首问失败后改问其他问题或全部调用失败，记为 `No successful verbatim first call`。
 - `paired-cases.tsv`、`calls.tsv` 和 `sessions.tsv` 只收录两侧都通过的题。仅一侧合规时，其成功响应进入 `unpaired-calls.tsv`。没有此类响应时不生成该文件。零配对时仍写尝试表和可用的单侧记录，随后以非零状态退出。
 - 已结束的成功会话中，重复 ID、缺失响应、工具正文错配或不符合约定的格式都会使核验失败。首问被改写也不能掩盖请求和结果不一致。仓库或标注异常同样会终止核验。
 

@@ -92,6 +92,7 @@ def anchors(case, root):
         n = int(n)
         require(not Path(path).is_absolute() and '..' not in Path(path).parts
                 and (root / path).resolve().is_relative_to(root), 'Invalid source path')
+        path = Path(path).as_posix()
         source = source_lines(root, path)
         require(0 < n <= len(source) and source[n-1].strip(), f'Invalid anchor {ref}')
         require((path, n) not in refs, f'Duplicate anchor {ref}')
@@ -185,12 +186,14 @@ def score_aug(text, refs):
     return matches(aug_ranges(text), refs)
 
 
-def memora_ranges(ctx, root, key):
+def memora_ranges(ctx, root, key, source_bytes=None):
+    budget = 8192 if source_bytes is None else source_bytes
+    require(type(budget) is int and 1024 <= budget <= 24576, f'{key} invalid source budget')
     require(not any(ctx[k] for k in ('literal_only', 'semantic', 'offline', 'stale')),
             f'{key} did not use the current lexical index')
     parts = [e for group in GROUPS.values() for e in ctx[group]]
     require(len({e['path'] for e in ctx['targets']}) <= 4, f'{key} exceeds file budget')
-    require(sum(len(e['snippet'].encode()) for e in parts) <= 8192, f'{key} exceeds byte budget')
+    require(sum(len(e['snippet'].encode()) for e in parts) <= budget, f'{key} exceeds byte budget')
     for item in parts:
         require((root / item['path']).resolve().is_relative_to(root), 'Excerpt outside checkout')
         item['lines'] = check_excerpt(root, item, key)
@@ -238,12 +241,13 @@ def structure(parts, root, encoder):
                 lines=len(rows), unique_lines=len({(p, n) for p, n, _ in rows}), source_sha256=digest)
 
 
-def score(arm, text, refs, root, key, encoder):
+def score(arm, text, refs, root, key, encoder, source_bytes=None):
     tokens = encoder.encode_ordinary(text)
     if arm in ('memora', 'memora-numbered'):
-        require(len(tokens) <= CAP, f'{key} exceeds token budget')
+        if source_bytes is None:
+            require(len(tokens) <= CAP, f'{key} exceeds token budget')
         ctx = json.loads(text) if arm == 'memora' else numbered_context(text)
-        parts = memora_ranges(ctx, root, key)
+        parts = memora_ranges(ctx, root, key, source_bytes)
         paths, full = matches(parts, refs)
         capped, prefix = full, text
     else:

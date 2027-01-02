@@ -29,7 +29,7 @@ def trace_rows(path):
 def messages(folder, query, arm):
     """Join each trace by its own call IDs, then compare (query, outcome) pairs."""
     tool, arg = ('code.context', 'query') if arm == 'ctx' else ('codebase-retrieval', 'information_request')
-    requests, replies = {}, {}
+    requests, replies, budgets = {}, {}, {}
     for stamp, direction, msg in trace_rows(folder / 'wire.jsonl'):
         key = msg.get('id')
         if direction == 'in' and msg.get('method') == 'tools/call':
@@ -39,6 +39,8 @@ def messages(folder, query, arm):
             question = params['arguments'][arg]
             require(isinstance(question, str) and question.strip(), 'Empty tool query')
             requests[key] = stamp, question
+            if arm == 'ctx':
+                budgets[key] = params['arguments'].get('source_bytes')
         elif direction == 'out' and key in requests:
             require(key not in replies and stamp >= requests[key][0], 'Bad response id or time')
             replies[key] = stamp, msg
@@ -77,7 +79,8 @@ def messages(folder, query, arm):
         # Submission order is stable even if replies arrive out of order.
         pending = last_success_end is not None and stamp < last_success_end
         last_success_end = end if last_success_end is None else max(last_success_end, end)
-        actual.append(dict(query=question, prior_pending=pending, ms=round((end - stamp) / 1e6, 2),
+        actual.append(dict(query=question, source_bytes=budgets.get(key), prior_pending=pending,
+                           ms=round((end - stamp) / 1e6, 2),
                            text=blocks[0]['text'], structured='structuredContent' in result))
     require(Counter((agent[k], text) for k, text in visible.items()) == Counter(expected),
             'Agent-visible query/result pairs differ from MCP')
@@ -85,17 +88,18 @@ def messages(folder, query, arm):
     # client still agree. Never let it hide a corrupted or crossed response.
     if first != query:
         raise Unpaired('First query changed')
-    require(actual and actual[0]['query'] == query, 'No successful verbatim first call')
+    if not actual or actual[0]['query'] != query:
+        raise Unpaired('No successful verbatim first call')
     require(isinstance(last.get('result'), str) and last['result'].strip(), 'Missing final answer')
     return actual, len(requests) - len(actual), last['result']
 
 
-def excerpts(text, arm, root, key):
+def excerpts(text, arm, root, key, source_bytes=None):
     if arm == 'aug':
         return 'auggie', aug_ranges(text)
     numbered = '\n' in text and 'targets' not in text.partition('\n')[0]
     ctx = numbered_context(text) if numbered else json.loads(text)
-    return 'memora-numbered' if numbered else 'memora', memora_ranges(ctx, root, key)
+    return 'memora-numbered' if numbered else 'memora', memora_ranges(ctx, root, key, source_bytes)
 
 
 def audit(folder, case, root, arm, encoder):
@@ -104,11 +108,13 @@ def audit(folder, case, root, arm, encoder):
     seen, found, rows = set(), set(), []
     for i, call in enumerate(calls, 1):
         text = call['text']
-        engine, parts = excerpts(text, arm, root, case['id'])
-        info = score(engine, text, refs, root, case['id'], encoder)
+        budget = call.get('source_bytes')
+        engine, parts = excerpts(text, arm, root, case['id'], budget)
+        info = score(engine, text, refs, root, case['id'], encoder, budget)
         coords = {(path, n) for path, n, _ in source_rows(parts)}
         hits = {j for j, b in enumerate(info['full']) if b == '1'}
         rows.append(dict(id=case['id'], arm=arm, engine=engine, call=i, ms=call['ms'],
+                         source_bytes=budget,
                          query=call['query'], prior_pending=call['prior_pending'],
                          missing_before=len(refs) - len(found),
                          structured=call['structured'], new=len(hits - found),
@@ -183,7 +189,7 @@ def check_claims(folder, case, root, summary, groups):
     require(digest == summary['answer_sha256'] and sha256(folder / 'wire.jsonl') == summary['wire_sha256']
             and sha256(folder / 'events.jsonl') == summary['events_sha256'], 'Session changed during review')
     lines = answer.splitlines()
-    pages = [excerpts(c['text'], arm, root, case['id'])[1] for c in calls]
+    pages = [excerpts(c['text'], arm, root, case['id'], c.get('source_bytes'))[1] for c in calls]
     for group, (spec, refs) in groups.items():
         review = spec.get(arm)
         if review:
