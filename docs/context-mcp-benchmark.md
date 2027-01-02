@@ -18,9 +18,9 @@ git clone --quiet --no-local "$MEMORA" "$D/checkouts/example/repo"
 root="$D/checkouts/example/repo"
 rev=$(git -C "$root" rev-parse HEAD)
 file=crates/code/src/search/context.rs
-line=$(grep -n '^const DEFAULT_SOURCE_BYTES:' "$root/$file" | cut -d: -f1)
+line=$(grep -n '^    pub fn context_numbered(' "$root/$file" | cut -d: -f1)
 printf 'id\tproject\tsha\tquery\tanchors\n' > "$D/cases.tsv"
-printf 'q1\texample\t%s\t%s\t%s:%s\n' "$rev" 'Where is the default source byte limit defined?' "$file" "$line" >> "$D/cases.tsv"
+printf 'q1\texample\t%s\t%s\t%s:%s\n' "$rev" 'context_numbered' "$file" "$line" >> "$D/cases.tsv"
 python3 scripts/benchmark_context_mcp.py "$bin" "$D/cases.tsv" \
   "$D/checkouts" "$D/local" --compare-formats
 ```
